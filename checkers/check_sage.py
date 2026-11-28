@@ -4,14 +4,18 @@ Exact checker for two-colour Ramsey graphs avoiding K_s or K_s - e, built on Sag
 
 Method (independent of check.c and check_networkx.py):
   K_s: Graph.clique_number() (Cliquer) >= s, witness from Graph.clique_maximum().
-  J_s: Graph.subgraph_search(K_s minus an edge, induced=False), Sage's generic
-       non-induced subgraph search, i.e. the definition of containment.
+  J_s: a K_s - e has two vertices u, v (the ends of the missing edge, or any two if it is a K_s) whose
+       common neighbourhood holds a K_(s-2). Every pair u < v is tried, with Cliquer on the subgraph
+       induced by their common neighbours; no symmetry of the graph is assumed.
+       --subgraph uses Sage's generic non-induced Graph.subgraph_search instead (the definition of
+       containment, but a plain backtracking search: it ran for hours on a 256-vertex, 111-regular
+       graph with K8 - e forbidden, which the pair method settles in 20 s).
 Every witness is re-verified by counting edges on its vertex set.
 
 The graph file is read by Sage's own graph6 and adjacency-matrix readers, so this checker
 shares no code with the other two, not even file parsing.
 
-Usage (with Sage's Python):  sage -python checkers/check_sage.py graphs/K6e_K7e_n68.g6 J6 J7
+Usage (with Sage's Python):  sage -python checkers/check_sage.py graphs/K6e_K7e_n68.g6 J6 J7 [--subgraph]
 Exit status: 0 valid, 1 invalid, 2 usage or input error.
 """
 
@@ -44,15 +48,30 @@ def load_graph(path):
     return Graph(lines[0], format="graph6")
 
 
-def find_forbidden(H, kind, s):
+def find_forbidden(H, kind, s, subgraph=False):
     if kind == "K":
         if H.clique_number() < s:
             return None
         return tuple(sorted(int(v) for v in H.clique_maximum()[:s]))
-    F = graphs.CompleteGraph(s)
-    F.delete_edge(0, 1)
-    copy = H.subgraph_search(F, induced=False)
-    return None if copy is None else tuple(sorted(int(v) for v in copy.vertices(sort=True)))
+    if subgraph:
+        F = graphs.CompleteGraph(s)
+        F.delete_edge(0, 1)
+        copy = H.subgraph_search(F, induced=False)
+        return None if copy is None else tuple(sorted(int(v) for v in copy.vertices(sort=True)))
+    # K_s - e: two vertices with a K_(s-2) among their common neighbours (Cliquer on that subgraph)
+    verts = H.vertices(sort=True)
+    nbrs = {u: set(H.neighbor_iterator(u)) for u in verts}
+    for i, u in enumerate(verts):
+        for v in verts[i + 1:]:
+            common = nbrs[u] & nbrs[v]
+            if len(common) < s - 2:
+                continue
+            if s == 2:
+                return tuple(sorted((int(u), int(v))))
+            S = H.subgraph(common)
+            if S.clique_number() >= s - 2:
+                return tuple(sorted([int(u), int(v)] + [int(w) for w in S.clique_maximum()[:s - 2]]))
+    return None
 
 
 def missing_edges(H, verts):
@@ -60,9 +79,12 @@ def missing_edges(H, verts):
 
 
 def main():
-    if len(sys.argv) != 4:
+    args = [a for a in sys.argv[1:] if a != "--subgraph"]
+    subgraph = len(args) < len(sys.argv) - 1
+    if len(args) != 3:
         print(__doc__, file=sys.stderr)
         return 2
+    sys.argv[1:] = args
     path = sys.argv[1]
     try:
         forb = [parse_forbidden(sys.argv[2]), parse_forbidden(sys.argv[3])]
@@ -74,13 +96,13 @@ def main():
         print("error: graph has loops or multiple edges", file=sys.stderr)
         return 2
     n = G.order()
-    print(f"checker: check_sage.py (SageMath {version}; Sage graph6/matrix readers, "
-          f"Cliquer clique number, non-induced subgraph_search)")
+    print(f"checker: check_sage.py (SageMath {version}; Sage graph6/matrix readers, Cliquer clique number, "
+          + ("non-induced subgraph_search)" if subgraph else "Cliquer on every pair's common neighbourhood)"))
     print(f"file: {path}")
     print(f"vertices: {n}\nedges: {G.size()}")
     bad = False
     for H, (kind, s), where in ((G, forb[0], "G"), (G.complement(), forb[1], "complement")):
-        w = find_forbidden(H, kind, s)
+        w = find_forbidden(H, kind, s, subgraph)
         if w is None:
             print(f"{where} contains {kind}{s}: no")
         else:

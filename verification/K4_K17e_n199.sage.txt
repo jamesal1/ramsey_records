@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check_sage.py graphs/K4_K17e_n199.g6 K4 J17  (run on the GCP VM, 886s)
+checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
+file: new/K4_J17_n199_orbit_Z199_19___order_18.g6
+vertices: 199
+edges: 5373
+G contains K4: no
+complement contains J17: no
+result: VALID
+proves: R(K4, J17) >= 200

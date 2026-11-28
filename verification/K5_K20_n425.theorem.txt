@@ -1,0 +1,10 @@
+Xu, Shao and Radziszowski, Theorem 3 (2011), DOI: 10.1137/10080868X
+SHA-256 of witness: 6c8074fd91749b64ad83b397b6bf5d71499cfa2f88416f1300c1e7743ca39133
+Independent structural checker: OpenEvolve propagation/certify_glued.py
+CERTIFIED (given G, H): F = Theorem 3 construction, |M| = 17 (parts 7 + 10), hypothesis holds for k = 5
+=> K5_K20_n425_glue_G384_mathon_p127_xr45_24145182_m17_b94a632115.g6: a (5,20)-graph on 425 vertices, so R(5,20) >= 426, provided G is a (5,17)-graph and H a (5,4)-graph
+
+Exact seed checks (OpenEvolve propagation/kcheck):
+n=384 part 0/1: no K5 in the graph, no K17 in the complement
+n=24 part 0/1: no K5 in the graph, no K4 in the complement
+result: VALID

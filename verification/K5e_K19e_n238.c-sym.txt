@@ -1,0 +1,10 @@
+# 2026-11-29  checkers/check.c --auts graphs/K5e_K19e_n238.g6 J5 J19
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K5e_K19e_n238.g6
+vertices: 238
+edges: 7616
+symmetry: 6 permutations checked to be automorphisms; 1 vertex orbits; searched copies through one root per orbit
+G contains J5: no
+complement contains J19: no
+result: VALID
+proves: R(J5, J19) >= 239

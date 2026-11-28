@@ -1,0 +1,9 @@
+# 2026-11-29  checkers/check.c graphs/K4e_K20e_n110.g6 J4 J20
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K4e_K20e_n110.g6
+vertices: 110
+edges: 1265
+G contains J4: no
+complement contains J20: no
+result: VALID
+proves: R(J4, J20) >= 111

@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check_sage.py graphs/K5e_K11_n120.g6 J5 K11  (run on the GCP VM, 2s)
+checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
+file: new/J5_K11_n120_orbit_G120_38_aut2.g6
+vertices: 120
+edges: 2340
+G contains J5: no
+complement contains K11: no
+result: VALID
+proves: R(J5, K11) >= 121

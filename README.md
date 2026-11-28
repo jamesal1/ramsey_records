@@ -13,7 +13,25 @@ bound known without these graphs: the survey's value, or one derived from publis
 survey prints none or a derivation gives more (each page gives the source). One graph can prove
 several cells; it then appears once per cell.
 
+[Superseded records](SUPERSEDED.md)
+
 <!-- records-table:start -->
+
+## Classical Ramsey number records
+
+| Bound | Before | Upper bound | Witness | How it was found | Found |
+|---|---|---|---|---|---|
+| **R(K4, K19) ≥ 221** | 219 | – | [`K4_K19_n220.g6`](graphs/K4_K19_n220.g6) | [Circulant on Z220 (multiplier orbits)](records/K4_K19_n220.md) | 2026-11-28 |
+| **R(K5, K12) ≥ 225** | 203 | 672 [AnM3/AnM4] | [`K5_K12_n224.g6`](graphs/K5_K12_n224.g6) | [Cayley graph on Z16 × Z2 × Z7 (multiplier orbits)](records/K5_K12_n224.md) | 2026-11-24 |
+| **R(K5, K13) ≥ 238** | 233 | 860 [AnM3/AnM4] | [`K5_K13_n237.g6`](graphs/K5_K13_n237.g6) | [3-block circulant on Z79 (cubic classes)](records/K5_K13_n237.md) | 2026-11-25 |
+| **R(K5, K15) ≥ 287** | 283 | 1341 [AnM3/AnM4] | [`K5_K15_n286.g6`](graphs/K5_K15_n286.g6) | [Circulant on Z286 (multiplier orbits)](records/K5_K15_n286.md) | 2026-11-27 |
+| **R(K5, K16) ≥ 313** | 293 | – | [`K5_K16_n312.g6`](graphs/K5_K16_n312.g6) | [Circulant on Z312 (multiplier orbits)](records/K5_K16_n312.md) | 2026-11-27 |
+| **R(K5, K20) ≥ 426** | 424 | – | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 |
+| **R(K5, K21) ≥ 448** | 445 | – | [`K5_K21_n447.g6`](graphs/K5_K21_n447.g6) | [SAT gluing (384 + 42 + 21 vertices)](records/K5_K21_n447.md) | 2026-11-27 |
+| **R(K5, K23) ≥ 561** | 521 | – | [`K5_K23_n560.g6`](graphs/K5_K23_n560.g6) | [SAT gluing (224 + 224 + 112 vertices)](records/K5_K23_n560.md) | 2026-11-27 |
+
+## Records involving K − e
+
 | Bound | Before | Upper bound | Witness | How it was found | Found |
 |---|---|---|---|---|---|
 | **R(K4-e, K11) ≥ 56** | 52 | – | [`K4e_K11_n55.g6`](graphs/K4e_K11_n55.g6) | [Cayley graph on SmallGroup(55,1)](records/K4e_K11_n55.md) | 2026-11-22 |
@@ -24,6 +42,14 @@ several cells; it then appears once per cell.
 | **R(K4-e, K14) ≥ 76** | 67 | – | [`K4e_K14_n75.g6`](graphs/K4e_K14_n75.g6) | [Cayley graph on SmallGroup(75,2)](records/K4e_K14_n75.md) | 2026-11-22 |
 | **R(K4-e, K15-e) ≥ 76** | 69 | – | [`K4e_K14_n75.g6`](graphs/K4e_K14_n75.g6) | [Cayley graph on SmallGroup(75,2)](records/K4e_K14_n75.md) | 2026-11-22 |
 | **R(K4-e, K15) ≥ 81** | 74 | – | [`K4e_K15_n80.g6`](graphs/K4e_K15_n80.g6) | [Cayley graph on SmallGroup(80,3)](records/K4e_K15_n80.md) | 2026-11-22 |
+| **R(K4-e, K16) ≥ 85** | 82 | – | [`K4e_K16_n84.g6`](graphs/K4e_K16_n84.g6) | [Cayley graph on SmallGroup(84,2)](records/K4e_K16_n84.md) | 2026-11-25 |
+| **R(K4-e, K17-e) ≥ 85** | 83 | – | [`K4e_K16_n84.g6`](graphs/K4e_K16_n84.g6) | [Cayley graph on SmallGroup(84,2)](records/K4e_K16_n84.md) | 2026-11-25 |
+| **R(K4-e, K18-e) ≥ 97** | 93 | – | [`K4e_K18e_n96.g6`](graphs/K4e_K18e_n96.g6) | [Cayley graph on SmallGroup(96,204)](records/K4e_K18e_n96.md) | 2026-11-27 |
+| **R(K4-e, K19-e) ≥ 109** | 101 | – | [`K4e_K19e_n108.g6`](graphs/K4e_K19e_n108.g6) | [Cayley graph on SmallGroup(108,18)](records/K4e_K19e_n108.md) | 2026-11-27 |
+| **R(K4-e, K20-e) ≥ 111** | 106 | – | [`K4e_K20e_n110.g6`](graphs/K4e_K20e_n110.g6) | [Cayley graph on SmallGroup(110,1)](records/K4e_K20e_n110.md) | 2026-11-27 |
+| **R(K4, K16-e) ≥ 165** | 163 | – | [`K4_K16e_n164.g6`](graphs/K4_K16e_n164.g6) | [Cayley graph on SmallGroup(164,3)](records/K4_K16e_n164.md) | 2026-11-25 |
+| **R(K4, K17-e) ≥ 200** | 174 | – | [`K4_K17e_n199.g6`](graphs/K4_K17e_n199.g6) | [Circulant on Z199 (multiplier orbits)](records/K4_K17e_n199.md) | 2026-11-26 |
+| **R(K4, K20-e) ≥ 230** | 219 | – | [`K4_K20e_n229.g6`](graphs/K4_K20e_n229.g6) | [Circulant on Z229 (multiplier orbits)](records/K4_K20e_n229.md) | 2026-11-26 |
 | **R(K5-e, K8-e) ≥ 68** | 66 | 91 [BZ3] | [`K5e_K8e_n67.g6`](graphs/K5e_K8e_n67.g6) | [SAT ladder from the 66-vertex record](records/K5e_K8e_n67.md) | 2026-11-20 |
 | **R(K5-e, K8) ≥ 73** | 69 | 117 [BZ3] | [`K5e_K8_n72.g6`](graphs/K5e_K8_n72.g6) | [SAT ladder from the 71-vertex record](records/K5e_K8_n72.md) | 2026-11-20 |
 | **R(K5-e, K9-e) ≥ 77** | 71 | 136 [Ea1] | [`K5e_K9e_n76.g6`](graphs/K5e_K9e_n76.g6) | [VO64 ⊔ octahedron, then a SAT ladder](records/K5e_K9e_n76.md) | 2026-11-19 |
@@ -31,31 +57,39 @@ several cells; it then appears once per cell.
 | **R(K5-e, K10-e) ≥ 97** | 77 | 188 [BZ3] | [`K5e_K10e_n96.g6`](graphs/K5e_K10e_n96.g6) | [Cayley graph on SmallGroup(96,12)](records/K5e_K10e_n96.md) | 2026-11-21 |
 | **R(K5-e, K10) ≥ 97** | 92 | 233 [BZ3] | [`K5e_K10e_n96.g6`](graphs/K5e_K10e_n96.g6) | [Cayley graph on SmallGroup(96,12)](records/K5e_K10e_n96.md) | 2026-11-21 |
 | **R(K5-e, K11-e) ≥ 101** | 92 | 261 [BZ3] | [`K5e_K11e_n100.g6`](graphs/K5e_K11e_n100.g6) | [SmallGroup(96,12) Cayley graph + 4 vertices by SAT](records/K5e_K11e_n100.md) | 2026-11-23 |
-| **R(K5, K12) ≥ 225** | 203 | 672 [AnM3/AnM4] | [`K5_K12_n224.g6`](graphs/K5_K12_n224.g6) | [Cayley graph on Z16 × Z2 × Z7 (multiplier orbits)](records/K5_K12_n224.md) | 2026-11-24 |
+| **R(K5-e, K11) ≥ 121** | 102 | – | [`K5e_K11_n120.g6`](graphs/K5e_K11_n120.g6) | [Cayley graph on SmallGroup(120,38)](records/K5e_K11_n120.md) | 2026-11-25 |
+| **R(K5-e, K12-e) ≥ 129** | 128 | – | [`K5e_K12e_n128.g6`](graphs/K5e_K12e_n128.g6) | [Cayley graph on SmallGroup(128,874)](records/K5e_K12e_n128.md) | 2026-11-25 |
+| **R(K5-e, K12) ≥ 129** | 128 | – | [`K5e_K12e_n128.g6`](graphs/K5e_K12e_n128.g6) | [Cayley graph on SmallGroup(128,874)](records/K5e_K12e_n128.md) | 2026-11-25 |
+| **R(K5-e, K13-e) ≥ 137** | 129 | – | [`K5e_K13e_n136.g6`](graphs/K5e_K13e_n136.g6) | [Cayley graph on SmallGroup(136,14)](records/K5e_K13e_n136.md) | 2026-11-25 |
+| **R(K5-e, K13) ≥ 161** | 139 | – | [`K5e_K13_n160.g6`](graphs/K5e_K13_n160.g6) | [Cayley graph on SmallGroup(160,86)](records/K5e_K13_n160.md) | 2026-11-25 |
+| **R(K5-e, K14-e) ≥ 161** | 139 | – | [`K5e_K13_n160.g6`](graphs/K5e_K13_n160.g6) | [Cayley graph on SmallGroup(160,86)](records/K5e_K13_n160.md) | 2026-11-25 |
+| **R(K5-e, K14) ≥ 169** | 148 | – | [`K5e_K14_n168.g6`](graphs/K5e_K14_n168.g6) | [2-block voltage lift over SmallGroup(84,12)](records/K5e_K14_n168.md) | 2026-11-27 |
+| **R(K5-e, K15-e) ≥ 171** | 148 | – | [`K5e_K15e_n170.g6`](graphs/K5e_K15e_n170.g6) | [Circulant on Z170 (multiplier orbits)](records/K5e_K15e_n170.md) | 2026-11-27 |
+| **R(K5-e, K15) ≥ 177** | 163 | – | [`K5e_K15_n176.g6`](graphs/K5e_K15_n176.g6) | [Cayley graph on SmallGroup(176,20)](records/K5e_K15_n176.md) | 2026-11-25 |
+| **R(K5-e, K16-e) ≥ 177** | 163 | – | [`K5e_K15_n176.g6`](graphs/K5e_K15_n176.g6) | [Cayley graph on SmallGroup(176,20)](records/K5e_K15_n176.md) | 2026-11-25 |
+| **R(K5-e, K16) ≥ 193** | 174 | – | [`K5e_K16_n192.g6`](graphs/K5e_K16_n192.g6) | [Cayley graph on SmallGroup(192,1505)](records/K5e_K16_n192.md) | 2026-11-26 |
+| **R(K5-e, K17-e) ≥ 209** | 174 | – | [`K5e_K17e_n208.g6`](graphs/K5e_K17e_n208.g6) | [Cayley graph on SmallGroup(208,47)](records/K5e_K17e_n208.md) | 2026-11-28 |
+| **R(K5-e, K18-e) ≥ 217** | 200 | – | [`K5e_K18e_n216.g6`](graphs/K5e_K18e_n216.g6) | [Cayley graph on SmallGroup(216,79)](records/K5e_K18e_n216.md) | 2026-11-27 |
+| **R(K5-e, K19-e) ≥ 239** | 211 | – | [`K5e_K19e_n238.g6`](graphs/K5e_K19e_n238.g6) | [Circulant on Z238 (multiplier orbits)](records/K5e_K19e_n238.md) | 2026-11-27 |
+| **R(K5-e, K20-e) ≥ 253** | 219 | – | [`K5e_K20e_n252.g6`](graphs/K5e_K20e_n252.g6) | [Cayley graph on SmallGroup(252,29)](records/K5e_K20e_n252.md) | 2026-11-27 |
+| **R(K5, K14-e) ≥ 238** | 233 | – | [`K5_K13_n237.g6`](graphs/K5_K13_n237.g6) | [3-block circulant on Z79 (cubic classes)](records/K5_K13_n237.md) | 2026-11-25 |
 | **R(K6-e, K7-e) ≥ 70** | 66 | 124 [LidP] | [`K6e_K7e_n69.g6`](graphs/K6e_K7e_n69.g6) | [SAT ladder from a 68-vertex VO64 + 4 graph](records/K6e_K7e_n69.md) | 2026-11-20 |
+| **R(K6-e, K13) ≥ 238** | 233 | – | [`K5_K13_n237.g6`](graphs/K5_K13_n237.g6) | [3-block circulant on Z79 (cubic classes)](records/K5_K13_n237.md) | 2026-11-25 |
+| **R(K6-e, K14-e) ≥ 238** | 233 | – | [`K5_K13_n237.g6`](graphs/K5_K13_n237.g6) | [3-block circulant on Z79 (cubic classes)](records/K5_K13_n237.md) | 2026-11-25 |
 | **R(K6, K8-e) ≥ 117** | 115 | 353 [BZ4] | [`K6_K8e_n116.g6`](graphs/K6_K8e_n116.g6) | [Circulant on Z116](records/K6_K8e_n116.md) | 2026-11-21 |
 | **R(K6, K9-e) ≥ 146** | 135 | 615 [BZ3] | [`K6_K9e_n145.g6`](graphs/K6_K9e_n145.g6) | [Circulant on Z145 (multiplier orbits)](records/K6_K9e_n145.md) | 2026-11-24 |
-| **R(K7-e, K8-e) ≥ 117** | 115 | 432 [BZ3] | [`K6_K8e_n116.g6`](graphs/K6_K8e_n116.g6) | [Circulant on Z116](records/K6_K8e_n116.md) | 2026-11-21 |
+| **R(K7-e, K7) ≥ 117** | 115 | 364 [BZ4] | [`K7e_K7_n116.g6`](graphs/K7e_K7_n116.g6) | [Circulant on Z116 (multiplier orbits)](records/K7e_K7_n116.md) | 2026-11-25 |
+| **R(K7-e, K8-e) ≥ 126** | 115 | 432 [BZ3] | [`K7e_K8e_n125.g6`](graphs/K7e_K8e_n125.g6) | [Cayley graph on GF(125)+ = Z5^3 (field orbits)](records/K7e_K8e_n125.md) | 2026-11-25 |
 | **R(K7-e, K9-e) ≥ 146** | 135 | 761 [BZ3] | [`K6_K9e_n145.g6`](graphs/K6_K9e_n145.g6) | [Circulant on Z145 (multiplier orbits)](records/K6_K9e_n145.md) | 2026-11-24 |
+| **R(K7-e, K9) ≥ 193** | 183 | 1053 [BZ3] | [`K7e_K9_n192.g6`](graphs/K7e_K9_n192.g6) | [2-block voltage lift over SmallGroup(96,160)](records/K7e_K9_n192.md) | 2026-11-27 |
+| **R(K8-e, K9) ≥ 257** | 252 | 2293 [BZ3] | [`K8e_K9_n256.g6`](graphs/K8e_K9_n256.g6) | [Cayley graph on SmallGroup(256,5610)](records/K8e_K9_n256.md) | 2026-11-25 |
+| **R(K8-e, K10-e) ≥ 257** | 252 | – | [`K8e_K9_n256.g6`](graphs/K8e_K9_n256.g6) | [Cayley graph on SmallGroup(256,5610)](records/K8e_K9_n256.md) | 2026-11-25 |
 
-Earlier records, since superseded. Each page says how the graph was found and what replaced it.
-
-| Bound | Before | Witness | How it was found | Found | Superseded by |
-|---|---|---|---|---|---|
-| R(K5-e, K8-e) ≥ 67 | 66 | [`K5e_K8e_n66.g6`](graphs/K5e_K8e_n66.g6) | [VO64 + 2 vertices by SAT](records/K5e_K8e_n66.md) | 2026-11-19 | [≥ 68](records/K5e_K8e_n67.md) |
-| R(K5-e, K8) ≥ 72 | 69 | [`K5e_K8_n71.g6`](graphs/K5e_K8_n71.g6) | [VO64 ⊔ K4, then a SAT ladder](records/K5e_K8_n71.md) | 2026-11-20 | [≥ 73](records/K5e_K8_n72.md) |
-| R(K5-e, K8) ≥ 71 | 69 | [`K5e_K8_n70.g6`](graphs/K5e_K8_n70.g6) | [VO64 + 6 vertices by SAT](records/K5e_K8_n70.md) | 2026-11-19 | [≥ 72](records/K5e_K8_n71.md) |
-| R(K5-e, K9-e) ≥ 72 | 71 | [`K5e_K9e_n71.g6`](graphs/K5e_K9e_n71.g6) | [VO64 + 7 vertices by SAT](records/K5e_K9e_n71.md) | 2026-11-19 | [≥ 77](records/K5e_K9e_n76.md) |
-| R(K5-e, K9) ≥ 80 | 75 | [`K5e_K9_n79.g6`](graphs/K5e_K9_n79.g6) | [VO64 ⊔ 10-vertex graph, then a SAT ladder](records/K5e_K9_n79.md) | 2026-11-20 | [≥ 81](records/K5e_K9_n80.md) |
-| R(K5-e, K10-e) ≥ 81 | 77 | [`K5e_K9_n80.g6`](graphs/K5e_K9_n80.g6) | [Cayley graph on Z4 × Z4 × Z5](records/K5e_K9_n80.md) | 2026-11-20 | [≥ 97](records/K5e_K10e_n96.md) |
-| R(K5-e, K10-e) ≥ 80 | 77 | [`K5e_K9_n79.g6`](graphs/K5e_K9_n79.g6) | [VO64 ⊔ 10-vertex graph, then a SAT ladder](records/K5e_K9_n79.md) | 2026-11-20 | [≥ 81](records/K5e_K9_n80.md) |
-| R(K5-e, K11-e) ≥ 97 | 92 | [`K5e_K11e_n96.g6`](graphs/K5e_K11e_n96.g6) | [Cayley graph on Z4 × Z4 × Z2 × Z3](records/K5e_K11e_n96.md) | 2026-11-20 | [≥ 101](records/K5e_K11e_n100.md) |
-| R(K6-e, K7-e) ≥ 69 | 66 | [`K6e_K7e_n68.g6`](graphs/K6e_K7e_n68.g6) | [VO64 + 4 vertices by SAT](records/K6e_K7e_n68.md) | 2026-11-18 | [≥ 70](records/K6e_K7e_n69.md) |
 <!-- records-table:end -->
 
 ## How they were found
 
-Three kinds of search produced these graphs; the page for each record gives the details.
+The page for each record describes the search that produced it.
 
 - **Extending a published graph by SAT.** Start from a published record graph, usually
   Steven Van Overberghe's 64-vertex graph that proves R(K5 − e, K7 − e) = 65
@@ -65,8 +99,17 @@ Three kinds of search produced these graphs; the page for each record gives the 
   (`extends` in `records.json`), and `verify.py` rebuilds them from that.
 - **Cayley graphs.** Choose a group and search by SAT for a connection set. For abelian groups the
   connection set is in `records.json` (`structure`) and on the page, and `verify.py` rebuilds the
-  graph from it.
-- **A Cayley graph extended by SAT**, combining the two.
+  graph from it. Most of the larger ones require the connection set to be a union of orbits of a
+  small symmetry group (multipliers x ↦ ax for abelian groups, field multiplications and Frobenius
+  for GF(q), one group automorphism for non-abelian groups), which cuts the SAT problem to a few
+  dozen variables. Non-abelian records list their connection set on the page, in the element
+  order of GAP's `AsList(SmallGroup(n, k))` with the identity first.
+- **Block circulants**: a few copies of Z_m joined by circulant blocks (a voltage lift of a small
+  base graph), with the same SAT search and orbit restriction; the 237-vertex (5,13)-graph is one.
+- **A Cayley graph extended by SAT**, combining the first two.
+- **Gluing two graphs.** Search by SAT for a common induced subgraph and a partition that
+  meets [Xu, Shao and Radziszowski's Theorem 3](https://doi.org/10.1137/10080868X). The record
+  pages link to checks of the seed graphs, the reconstruction, and the independence bound.
 
 Claude (Anthropic's AI assistant) was used to generate the code for these searches: the SAT
 encodings, the extension and Cayley searches and the OpenEvolve set-up. It also generated the
@@ -82,8 +125,9 @@ cc -O2 -o check checkers/check.c
 ```
 
 Arguments are the graph file, what G must avoid and what its complement must avoid
-(`J6` = K6 − e, `K8` = K8). Each check takes at most a few seconds; each record's page lists the
-commands for every cell it claims.
+(`J6` = K6 − e, `K8` = K8). Each record's page lists the commands for every cell it claims.
+Direct searches on the largest glued witnesses can take substantially longer than checking the
+construction and its seeds. Their pages include the gluing verification logs.
 
 To verify every record (hashes, files, diffs from base graphs, Cayley connection sets, and the C
 checker on every claimed cell):
@@ -99,10 +143,14 @@ Three independent checkers are provided. Each one uses a different test for K_s 
 |---|---|---|
 | `checkers/check.c` | bitset clique search | an (s−2)-clique with two common neighbours |
 | `checkers/check_networkx.py` | NetworkX clique enumeration | two (s−1)-cliques sharing s−2 vertices |
-| `checkers/check_sage.py` | Sage `clique_number` (Cliquer) | Sage `subgraph_search(..., induced=False)` |
+| `checkers/check_sage.py` | Sage `clique_number` (Cliquer) | Cliquer on the common neighbourhood of every vertex pair (`--subgraph`: Sage `subgraph_search(..., induced=False)`) |
 
 Every witness a checker reports is re-verified by counting edges. The outputs from when each
-record was added are in `verification/`. NetworkX enumerates every clique and is impractical on the
+record was added are in `verification/`. The Sage checker's K_s − e test searches from vertex pairs
+with Cliquer, where `check.c` searches from (s−2)-cliques with its own bitset code. Before 2026-11-26 it
+used Sage's generic `subgraph_search`, which does not finish on large dense graphs (a 256-vertex,
+111-regular graph with K8 − e forbidden ran for hours; the pair test takes 20 s). That search is kept
+behind `--subgraph`. NetworkX enumerates every clique and is impractical on the
 largest graphs (for example the 224-vertex R(K5, K12) witness, whose complement is 140-regular).
 Records added since 2026-11-24 were checked independently when they were found (C plus NetworkX or
 Sage) and again here with the C checker; their pages and `prior_verification` in `records.json` say so.

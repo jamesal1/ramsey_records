@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check_sage.py graphs/K4e_K16_n84.g6 J4 K16  (run on the GCP VM, 1s)
+checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
+file: new/J4_K16_n84_orbit_G84_2_aut5.g6
+vertices: 84
+edges: 756
+G contains J4: no
+complement contains K16: no
+result: VALID
+proves: R(J4, K16) >= 85

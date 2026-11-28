@@ -1,0 +1,9 @@
+# 2026-11-29  checkers/check.c graphs/K4_K19_n220.g6 K4 K19
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K4_K19_n220.g6
+vertices: 220
+edges: 5940
+G contains K4: no
+complement contains K19: no
+result: VALID
+proves: R(K4, K19) >= 221

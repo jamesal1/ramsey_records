@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check_sage.py graphs/K5e_K13e_n136.g6 J5 J13  (run on the GCP VM, 18s)
+checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
+file: new/J5_J13_n136_orbit_G136_14_aut3.g6
+vertices: 136
+edges: 2720
+G contains J5: no
+complement contains J13: no
+result: VALID
+proves: R(J5, J13) >= 137

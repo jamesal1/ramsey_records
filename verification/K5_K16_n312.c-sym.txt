@@ -1,0 +1,10 @@
+# 2026-11-29  checkers/check.c --auts graphs/K5_K16_n312.g6 K5 K16
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K5_K16_n312.g6
+vertices: 312
+edges: 14352
+symmetry: 6 permutations checked to be automorphisms; 1 vertex orbits; searched copies through one root per orbit
+G contains K5: no
+complement contains K16: no
+result: VALID
+proves: R(K5, K16) >= 313

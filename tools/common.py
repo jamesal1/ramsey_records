@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 import shlex
 import shutil
 import subprocess
@@ -54,9 +55,51 @@ def _sage_cmd():
     return shlex.split(cmd)
 
 
+def _dreadnaut():
+    return os.environ.get("RAMSEY_DREADNAUT") or shutil.which("dreadnaut")
+
+
+def automorphism_file(graph_path):
+    """Write generators of Aut(G) from nauty's dreadnaut to build/auts/ and return the path.
+
+    check.c re-checks every permutation before using it, so nauty is not trusted here: a wrong
+    generator makes the check fail, a missing one only makes it slower."""
+    n, edges = load_graph(graph_path)
+    nbrs = [[] for _ in range(n)]
+    for i, j in edges:
+        nbrs[min(i, j)].append(max(i, j))
+    script = [f"n={n} g"] + [" ".join(map(str, sorted(nbrs[u]))) + (";" if u < n - 1 else ".") for u in range(n)]
+    out = subprocess.run([_dreadnaut()], input="\n".join(script) + "\nx\nq\n", capture_output=True, text=True,
+                         timeout=3600).stdout
+    gens, inside = [], False  # generators start with "("; long ones wrap onto indented lines
+    for line in out.splitlines():
+        if line.startswith("("):
+            gens.append(line.strip())
+            inside = True
+        elif inside and line[:1].isspace() and line.strip():
+            gens[-1] += " " + line.strip()
+        else:
+            inside = False
+    perms = []
+    for gen in gens[:64]:
+        p = list(range(n))
+        for cyc in re.findall(r"\(([^)]*)\)", gen):
+            pts = [int(x) for x in cyc.split()]
+            for a, b in zip(pts, pts[1:] + pts[:1]):
+                p[a] = b
+        perms.append(p)
+    os.makedirs(os.path.join(BUILD, "auts"), exist_ok=True)
+    path = os.path.join(BUILD, "auts", sha256_file(graph_path)[:16] + ".txt")
+    with open(path, "w") as f:
+        f.writelines(" ".join(map(str, p)) + "\n" for p in perms)
+    return path
+
+
 CHECKERS = {
     # name: (description, function returning the command prefix)
     "c": ("checkers/check.c", _c_binary),
+    # check.c restricted to copies through one root per automorphism orbit (generators from nauty, re-checked by check.c)
+    "c-sym": ("checkers/check.c --auts", _c_binary),
     "networkx": ("checkers/check_networkx.py", lambda: [sys.executable, os.path.join(ROOT, "checkers", "check_networkx.py")]),
     "sage": ("checkers/check_sage.py", lambda: _sage_cmd() + [os.path.join(ROOT, "checkers", "check_sage.py")]),
 }
@@ -65,6 +108,8 @@ CHECKERS = {
 def checker_available(name):
     if name == "c":
         return shutil.which(os.environ.get("CC", "cc")) is not None
+    if name == "c-sym":
+        return shutil.which(os.environ.get("CC", "cc")) is not None and _dreadnaut() is not None
     if name == "networkx":
         try:
             import networkx  # noqa: F401
@@ -83,6 +128,8 @@ def checker_available(name):
 def run_checker(name, graph_path, g_avoids, c_avoids, timeout=None):
     """Run one checker. Returns (status, output) with status 'VALID', 'INVALID' or 'ERROR'."""
     cmd = CHECKERS[name][1]() + [rel(graph_path), g_avoids, c_avoids]
+    if name == "c-sym":
+        cmd += ["--auts", automorphism_file(graph_path)]
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT, timeout=timeout)
     except subprocess.TimeoutExpired:

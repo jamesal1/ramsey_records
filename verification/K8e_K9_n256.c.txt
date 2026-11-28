@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check.c graphs/K8e_K9_n256.g6 J8 K9
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K8e_K9_n256.g6
+vertices: 256
+edges: 14208
+G contains J8: no
+complement contains K9: no
+result: VALID
+proves: R(J8, K9) >= 257

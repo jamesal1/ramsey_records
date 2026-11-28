@@ -1,0 +1,4 @@
+# OpenEvolve propagation/jcheck.c, checked 2026-11-27
+n=170
+graph     : omega=4 largest K_s-e-or-K_s s=4  (no J5, no K5)
+complement: omega=14 largest K_s-e-or-K_s s=14  (no J15, no K15)

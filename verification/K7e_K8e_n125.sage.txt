@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check_sage.py graphs/K7e_K8e_n125.g6 J7 J8  (run on the GCP VM, 6s)
+checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
+file: new/J7_J8_n125_orbit_GF125_w_31__Frobenius.g6
+vertices: 125
+edges: 4000
+G contains J7: no
+complement contains J8: no
+result: VALID
+proves: R(J7, J8) >= 126

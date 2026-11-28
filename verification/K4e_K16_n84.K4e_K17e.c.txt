@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check.c graphs/K4e_K16_n84.g6 J4 J17
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K4e_K16_n84.g6
+vertices: 84
+edges: 756
+G contains J4: no
+complement contains J17: no
+result: VALID
+proves: R(J4, J17) >= 85

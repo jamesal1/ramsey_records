@@ -1,0 +1,29 @@
+Graph on 425 vertices. U is [0, 384), V is [384, 408), W is [408, 425).
+n=384 part 0/1: no K5 in the graph, no K17 in the complement
+n=24 part 0/1: no K5 in the graph, no K4 in the complement
+Direct whole-graph clique search found no K5. The complement argument below checks K20.
+The tuples below list (W vertex, matched U vertex, matched V vertex, destination seed 0=U or 1=V).
+(408, 362, 385, 0)
+(409, 180, 390, 0)
+(410, 112, 391, 1)
+(411, 235, 392, 1)
+(412, 163, 393, 1)
+(413, 213, 394, 1)
+(414, 18, 395, 1)
+(415, 105, 396, 1)
+(416, 141, 397, 1)
+(417, 20, 398, 0)
+(418, 71, 399, 1)
+(419, 5, 400, 0)
+(420, 10, 401, 0)
+(421, 247, 404, 0)
+(422, 153, 405, 1)
+(423, 282, 406, 1)
+(424, 305, 407, 0)
+For an independent set, send each W vertex to its listed seed. If a matched U or V vertex
+has its W vertex present, send it to the opposite seed. All other vertices stay in their seed.
+Exhaustively checked the choices for every pair of vertices that can occur together.
+All 1449 pairs of choices with a collision or an edge in the destination are infeasible.
+The assignment is injective and preserves independence within each seed. Maximum possible
+independent-set size in the full graph is at most (17-1) + (4-1) = 19 < 20.
+result: VALID

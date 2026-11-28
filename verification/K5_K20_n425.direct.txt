@@ -1,0 +1,4 @@
+OpenEvolve propagation/kcheck, full graph K5 check and complement search through W = [408, 425). The two seeds together can contribute at most 19 vertices to an independent set, so any independent set of order 20 must meet W.
+
+n=425 part 0/1: no K5 in the graph, no K20 in the complement through the --must range
+result: VALID

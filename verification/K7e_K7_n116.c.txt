@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check.c graphs/K7e_K7_n116.g6 J7 K7
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K7e_K7_n116.g6
+vertices: 116
+edges: 3074
+G contains J7: no
+complement contains K7: no
+result: VALID
+proves: R(J7, K7) >= 117

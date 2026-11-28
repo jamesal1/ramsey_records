@@ -1,0 +1,33 @@
+Graph on 447 vertices. U is [0, 384), V is [384, 426), W is [426, 447).
+n=384 part 0/1: no K5 in the graph, no K17 in the complement
+n=42 part 0/1: no K5 in the graph, no K5 in the complement
+Direct whole-graph clique search found no K5. The complement argument below checks K21.
+The tuples below list (W vertex, matched U vertex, matched V vertex, destination seed 0=U or 1=V).
+(426, 8, 384, 0)
+(427, 342, 385, 0)
+(428, 39, 386, 1)
+(429, 139, 387, 0)
+(430, 283, 388, 1)
+(431, 119, 389, 0)
+(432, 89, 390, 0)
+(433, 184, 392, 1)
+(434, 137, 393, 1)
+(435, 369, 396, 0)
+(436, 46, 397, 1)
+(437, 198, 398, 0)
+(438, 234, 399, 1)
+(439, 69, 400, 1)
+(440, 205, 403, 0)
+(441, 72, 404, 1)
+(442, 112, 407, 0)
+(443, 294, 408, 0)
+(444, 237, 409, 1)
+(445, 255, 410, 1)
+(446, 13, 416, 0)
+For an independent set, send each W vertex to its listed seed. If a matched U or V vertex
+has its W vertex present, send it to the opposite seed. All other vertices stay in their seed.
+Exhaustively checked the choices for every pair of vertices that can occur together.
+All 1611 pairs of choices with a collision or an edge in the destination are infeasible.
+The assignment is injective and preserves independence within each seed. Maximum possible
+independent-set size in the full graph is at most (17-1) + (5-1) = 20 < 21.
+result: VALID

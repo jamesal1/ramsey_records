@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check_sage.py graphs/K7e_K7_n116.g6 J7 K7  (run on the GCP VM, 2s)
+checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
+file: new/J7_K7_n116_orbit_Z116_17___order_4.g6
+vertices: 116
+edges: 3074
+G contains J7: no
+complement contains K7: no
+result: VALID
+proves: R(J7, K7) >= 117

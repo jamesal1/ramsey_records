@@ -1,0 +1,10 @@
+# 2026-11-29  checkers/check.c --auts graphs/K5_K15_n286.g6 K5 K15
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K5_K15_n286.g6
+vertices: 286
+edges: 15015
+symmetry: 4 permutations checked to be automorphisms; 1 vertex orbits; searched copies through one root per orbit
+G contains K5: no
+complement contains K15: no
+result: VALID
+proves: R(K5, K15) >= 287

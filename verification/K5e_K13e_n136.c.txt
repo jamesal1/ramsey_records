@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check.c graphs/K5e_K13e_n136.g6 J5 J13
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K5e_K13e_n136.g6
+vertices: 136
+edges: 2720
+G contains J5: no
+complement contains J13: no
+result: VALID
+proves: R(J5, J13) >= 137

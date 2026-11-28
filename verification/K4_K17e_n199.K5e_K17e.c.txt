@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check.c graphs/K4_K17e_n199.g6 J5 J17
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K4_K17e_n199.g6
+vertices: 199
+edges: 5373
+G contains J5: no
+complement contains J17: no
+result: VALID
+proves: R(J5, J17) >= 200

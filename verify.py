@@ -16,6 +16,7 @@ For each record this checks that:
 
 Usage:
   python verify.py                       # the C checker (fast on every record)
+  python verify.py --checkers c-sym      # C checker through one root per automorphism orbit (fast on large Cayley graphs)
   python verify.py --checkers c,networkx,sage   # slow on the largest graphs
   python verify.py --no-checkers         # hashes, files and diffs only
 Exit status 0 if everything holds, 1 otherwise.

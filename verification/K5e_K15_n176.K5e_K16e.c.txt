@@ -1,0 +1,9 @@
+# 2026-11-26  checkers/check.c graphs/K5e_K15_n176.g6 J5 J16
+checker: check.c (bitset clique search; J_s via (s-2)-clique with 2 common neighbours)
+file: graphs/K5e_K15_n176.g6
+vertices: 176
+edges: 4488
+G contains J5: no
+complement contains J16: no
+result: VALID
+proves: R(J5, J16) >= 177
