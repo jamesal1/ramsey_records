@@ -1,0 +1,9 @@
+# 2026-12-02  checkers/check_kj.py --auts graphs/K3_K34_n240.g6 K3 K34
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K3_K34_n240.g6, n=240, 3960 edges; G must avoid K3, the complement K34
+mode: orbits; 4 generators, each checked to be an automorphism
+graph: 1/240 vertex roots, 20 edge roots
+graph: no K3
+complement: 1/240 vertex roots, 119 edge roots
+complement: no K34
+result: VALID

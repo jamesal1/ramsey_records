@@ -1,5 +1,7 @@
 """Shared helpers for tools/publish.py and verify.py. Standard library only."""
 
+import contextlib
+import fcntl
 import json
 import os
 import re
@@ -29,6 +31,19 @@ def load_records():
         return json.load(f)
 
 
+@contextlib.contextmanager
+def records_lock():
+    """Exclusive lock for read-modify-write of records.json and the generated pages, so that several
+    `publish.py add` runs can do their (slow) checks in parallel and only queue up to record the result."""
+    os.makedirs(BUILD, exist_ok=True)
+    with open(os.path.join(BUILD, "records.lock"), "a") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
+
+
 def save_records(records):
     records.sort(key=lambda r: (r["cell"], -r["lower_bound"], r["id"]))
     with open(RECORDS, "w") as f:
@@ -48,6 +63,29 @@ def _c_binary():
         cc = os.environ.get("CC", "cc")
         subprocess.run([cc, "-O2", "-o", exe, src], check=True)
     return [exe]
+
+
+def _thin_binary():
+    srcs = [os.path.join(ROOT, "checkers", f) for f in ("check_thin.c", "check.c")]
+    exe = os.path.join(BUILD, "check_thin")
+    if not os.path.exists(exe) or os.path.getmtime(exe) < max(map(os.path.getmtime, srcs)):
+        os.makedirs(BUILD, exist_ok=True)
+        cc = os.environ.get("CC", "cc")
+        subprocess.run([cc, "-O2", "-o", exe, srcs[0]], check=True)
+    return [exe]
+
+
+def _kj_cmd():
+    """checkers/check_kj.py, with kcheck.c (twice: up to 1024 and 4096 vertices) and jcheck.c built into build/."""
+    os.makedirs(BUILD, exist_ok=True)
+    cc = os.environ.get("CC", "cc")
+    for src, exe, extra in (("kcheck.c", "kcheck", []), ("kcheck.c", "kcheck_big", ["-DMAXN=4096"]),
+                            ("jcheck.c", "jcheck", [])):
+        src, exe = os.path.join(ROOT, "checkers", src), os.path.join(BUILD, exe)
+        if not os.path.exists(exe) or os.path.getmtime(exe) < os.path.getmtime(src):
+            subprocess.run([cc, "-O3", *extra, "-o", exe, src], check=True)
+    return [sys.executable, os.path.join(ROOT, "checkers", "check_kj.py"), "--jobs",
+            os.environ.get("RAMSEY_CHECK_JOBS", "4")]
 
 
 def _sage_cmd():
@@ -97,16 +135,26 @@ def automorphism_file(graph_path):
 
 CHECKERS = {
     # name: (description, function returning the command prefix)
+    # kcheck.c on the whole graph (both targets K) or jcheck.c's K_s-e profile (any J target)
+    "kj": ("checkers/check_kj.py", _kj_cmd),
+    # kcheck.c from one root per automorphism orbit (generators from nauty, re-checked by check_kj.py)
+    "kj-sym": ("checkers/check_kj.py --auts", _kj_cmd),
+    # base graph plus added vertices: base complement by orbits, then kcheck.c --must on the added vertices
+    "kj-base": ("checkers/check_kj.py --base-prefix", _kj_cmd),
     "c": ("checkers/check.c", _c_binary),
     # check.c restricted to copies through one root per automorphism orbit (generators from nauty, re-checked by check.c)
     "c-sym": ("checkers/check.c --auts", _c_binary),
+    # graphs that are a circulant base minus a vertex set: base symmetry, nonedge-orbit enumeration (needs the base)
+    "thin": ("checkers/check_thin.c", _thin_binary),
     "networkx": ("checkers/check_networkx.py", lambda: [sys.executable, os.path.join(ROOT, "checkers", "check_networkx.py")]),
     "sage": ("checkers/check_sage.py", lambda: _sage_cmd() + [os.path.join(ROOT, "checkers", "check_sage.py")]),
 }
 
 
 def checker_available(name):
-    if name == "c":
+    if name in ("kj", "kj-sym", "kj-base"):
+        return shutil.which(os.environ.get("CC", "cc")) is not None and (name == "kj" or _dreadnaut() is not None)
+    if name in ("c", "thin"):
         return shutil.which(os.environ.get("CC", "cc")) is not None
     if name == "c-sym":
         return shutil.which(os.environ.get("CC", "cc")) is not None and _dreadnaut() is not None
@@ -125,11 +173,21 @@ def checker_available(name):
     return False
 
 
-def run_checker(name, graph_path, g_avoids, c_avoids, timeout=None):
-    """Run one checker. Returns (status, output) with status 'VALID', 'INVALID' or 'ERROR'."""
+def run_checker(name, graph_path, g_avoids, c_avoids, timeout=None, base=None, deleted=None):
+    """Run one checker. Returns (status, output) with status 'VALID', 'INVALID' or 'ERROR'.
+    The "thin" checker also needs the base graph the witness was cut from and the deleted base vertices."""
     cmd = CHECKERS[name][1]() + [rel(graph_path), g_avoids, c_avoids]
-    if name == "c-sym":
+    if name in ("c-sym", "kj-sym"):
         cmd += ["--auts", automorphism_file(graph_path)]
+    if name == "kj-base":
+        if not base or deleted:
+            return "ERROR", "the kj-base checker needs the base graph, with no base vertices deleted"
+        base_n, _ = load_graph(base)
+        cmd += ["--base-prefix", str(base_n), "--base-auts", automorphism_file(base)]
+    if name == "thin":
+        if not base or not deleted:
+            return "ERROR", "the thin checker needs the base graph and the deleted base vertices"
+        cmd += ["--base", rel(base), "--deleted", ",".join(map(str, deleted))]
     try:
         r = subprocess.run(cmd, capture_output=True, text=True, cwd=ROOT, timeout=timeout)
     except subprocess.TimeoutExpired:

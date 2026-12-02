@@ -1,0 +1,13 @@
+# 2026-12-02  checkers/check_kj.py --base-prefix graphs/K4_K23_n319.g6 K4 K23
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4_K23_n319.g6, n=319, 12453 edges; G must avoid K4, the complement K23
+mode: base 0..312 plus 6 added vertices; 3 base generators, each checked to be an automorphism of the base
+complement (base), K23: 1/313 vertex roots
+complement (base), K22: 1/313 vertex roots
+complement (base), K21: 1/313 vertex roots
+complement (base): no K22
+complement: 7 sets of added vertices leave a search (the rest follow from the base)
+complement: no K23
+n=319 part 0/1: no K4 in the graph, no K320 in the complement
+graph: no K4
+result: VALID

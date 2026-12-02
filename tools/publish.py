@@ -35,6 +35,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (  # noqa: E402
+    records_lock,
     CHECKERS, ROOT, apply_diff, cayley_connection_set, checker_available, diff_from_base, encode_graph6,
     invariants, load_graph, load_records, matrix_text, parse_forbidden, rel, run_checker, save_records,
     sha256_file, survey_name,
@@ -85,19 +86,38 @@ def all_claims(records):
 
 
 def refresh_supersession(records):
-    """A claim is superseded once a claim in the same cell with a higher bound exists. It is
-    superseded by the earliest-found such claim (ties go to the smaller bound, the one that beat it first)."""
-    by_cell = {}
-    for r, c in all_claims(records):
-        by_cell.setdefault(c["cell"], []).append((r, c))
-    for entries in by_cell.values():
-        for r, c in entries:
-            higher = [(r2["found"], c2["lower_bound"], r2["id"]) for r2, c2 in entries
-                      if c2["lower_bound"] > c["lower_bound"]]
-            if higher:
-                c["superseded_by"] = min(higher)[2]
-            else:
-                c.pop("superseded_by", None)
+    """A claim is superseded once another claim proves at least as much: a higher bound in the same
+    cell, or at least the same bound in a strictly stronger cell (one whose forbidden graphs are each
+    no larger, e.g. R(K4-e, K17) >= 97 implies R(K4-e, K18-e) >= 97, since K17 is contained in K18-e).
+    It is superseded by the earliest-found such claim, preferring one in the same cell (ties go to the smaller bound,
+    the one that beat it first)."""
+    def key(c):
+        return tuple(sorted(cell_key(c)))
+
+    def beats(c2, c):
+        k, k2 = key(c), key(c2)
+        if k2 == k:
+            return c2["lower_bound"] > c["lower_bound"]
+        stronger = k2[0] <= k[0] and k2[1] <= k[1]
+        return stronger and c2["lower_bound"] >= c["lower_bound"]
+
+    claims = list(all_claims(records))
+    for r, c in claims:
+        higher = [(key(c2) != key(c), r2["found"], c2["lower_bound"], r2["id"]) for r2, c2 in claims
+                  if c2 is not c and beats(c2, c)]
+        if higher:
+            c["superseded_by"] = min(higher)[3]
+        else:
+            c.pop("superseded_by", None)
+
+
+def superseder_text(sup, c):
+    """Link text for the claim of record `sup` that supersedes claim `c`: "≥ N" in the same cell,
+    the full "R(A, B) ≥ N" when it is a stronger cell."""
+    same = next((x for x in claims_of(sup) if x["cell"] == c["cell"]), None)
+    if same is not None:
+        return "≥ %d" % same["lower_bound"]
+    return "%s ≥ %d" % (sup["cell"], sup["lower_bound"])
 
 
 def best_in_cell(records, cell, exclude_id=None):
@@ -125,7 +145,7 @@ def bounds_args(args):
     return out
 
 
-def run_all_checkers(names, g6_path, a, b, log_stem, prior=None):
+def run_all_checkers(names, g6_path, a, b, log_stem, prior=None, base=None, deleted=None):
     unknown = set(names) - set(CHECKERS)
     if unknown:
         sys.exit(f"unknown checkers: {sorted(unknown)}")
@@ -138,7 +158,7 @@ def run_all_checkers(names, g6_path, a, b, log_stem, prior=None):
     os.makedirs(os.path.join(ROOT, "verification"), exist_ok=True)
     results, failed = [], False
     for c in available:
-        status, out = run_checker(c, g6_path, a, b)
+        status, out = run_checker(c, g6_path, a, b, base=base, deleted=deleted)
         log = os.path.join(ROOT, "verification", f"{log_stem}.{c}.txt")
         with open(log, "w") as f:
             f.write(f"# {today}  {CHECKERS[c][0]} {rel(g6_path)} {a} {b}\n{out}")
@@ -175,7 +195,8 @@ def cmd_add(args):
     base_id = f"{short(a)}_{short(b)}_n{n}"
     rid = base_id
     suffix = iter("bcdefghijklmnopqrstuvwxyz")
-    while any(r["id"] == rid for r in records):
+    # graphs/<id>.g6 is created exclusively below, which reserves the id against parallel `add` runs
+    while any(r["id"] == rid for r in records) or os.path.exists(os.path.join(ROOT, "graphs", rid + ".g6")):
         rid = f"{base_id}_{next(suffix)}"
 
     structure = None
@@ -191,13 +212,21 @@ def cmd_add(args):
     g6_path = os.path.join(ROOT, "graphs", rid + ".g6")
     mat_path = os.path.join(ROOT, "graphs", rid + ".txt")
     os.makedirs(os.path.dirname(g6_path), exist_ok=True)
-    with open(g6_path, "w") as f:
+    with open(g6_path, "x") as f:
         f.write(encode_graph6(n, edges) + "\n")
     with open(mat_path, "w") as f:
         f.write(matrix_text(n, edges))
 
     names = [c for c in args.checkers.split(",") if c]
-    results, skipped, failed = run_all_checkers(names, g6_path, a, b, rid, args.prior_verification)
+    base_for_check = None
+    if args.base:
+        base_for_check = os.path.abspath(args.base)
+    elif args.base_record:
+        src = next((r for r in records if r["id"] == args.base_record), None)
+        base_for_check = src and os.path.join(ROOT, src["files"]["graph6"]["path"])
+    deleted_for_check = [int(x) for x in args.base_deleted.split(",")] if args.base_deleted else None
+    results, skipped, failed = run_all_checkers(names, g6_path, a, b, rid, args.prior_verification,
+                                                base=base_for_check, deleted=deleted_for_check)
     if failed:
         for p in (g6_path, mat_path):
             os.remove(p)
@@ -226,6 +255,31 @@ def cmd_add(args):
     if structure:
         rec["structure"] = structure
 
+    rec["invariants"] = invariants(n, edges)
+    rec["verification"] = results
+    if args.prior_verification:
+        rec["prior_verification"] = args.prior_verification
+    if skipped:
+        rec["verification_skipped"] = [CHECKERS[c][0] for c in skipped]
+
+    with records_lock():
+        _record_added(args, rec, records_reloaded(rec, args, cell, bound, best, g6_path, mat_path),
+                      n, edges, cell, bound)
+
+
+def records_reloaded(rec, args, cell, bound, best, g6_path, mat_path):
+    """Re-read records.json under the lock (another `add` may have recorded something while the checks ran)
+    and repeat the refusal tests against it."""
+    records = load_records()
+    now = best_in_cell(records, cell)
+    if not args.second_witness and now is not None and bound <= now:
+        for p in (g6_path, mat_path):
+            os.remove(p)
+        sys.exit(f"{cell}: while the checks ran, a record >= {now} was added; nothing was recorded")
+    return records
+
+
+def _record_added(args, rec, records, n, edges, cell, bound):
     if args.base or args.base_record:
         deleted = [int(x) for x in args.base_deleted.split(",")] if args.base_deleted else []
         if args.base_record:
@@ -247,18 +301,11 @@ def cmd_add(args):
               f"{len(diff['added_vertices'])} vertices added, "
               f"{len(diff['base_edges_removed'])} base edges removed, {len(diff['base_edges_added'])} added")
 
-    rec["invariants"] = invariants(n, edges)
-    rec["verification"] = results
-    if args.prior_verification:
-        rec["prior_verification"] = args.prior_verification
-    if skipped:
-        rec["verification_skipped"] = [CHECKERS[c][0] for c in skipped]
-
     records.append(rec)
     refresh_supersession(records)
     save_records(records)
     write_outputs(records)
-    print(f"recorded {rid}: {cell} >= {bound} (previous: >= {args.previous}); page {rec['page']}")
+    print(f"recorded {rec['id']}: {cell} >= {bound} (previous: >= {args.previous}); page {rec['page']}")
 
 
 def _base_entry(args):
@@ -368,9 +415,7 @@ def write_record_tables(records):
         if r.get("second_witness") and c is r:
             b += " (second witness)"
         if "superseded_by" in c:
-            sup = ids[c["superseded_by"]]
-            sc = next(x for x in claims_of(sup) if x["cell"] == c["cell"])
-            sup_link = link("≥ %d" % sc["lower_bound"], sup["page"])
+            sup_link = link(superseder_text(ids[c["superseded_by"]], c), ids[c["superseded_by"]]["page"])
             old.append(f"| {bound_text(c)} | {c['previous_lower_bound']} | {witness_link(r)} | {how} | {r['found']} "
                        f"| {sup_link} |")
         else:
@@ -411,8 +456,7 @@ def page_head(rec, records):
     for i, c in enumerate(claims_of(rec), 1):
         if "superseded_by" in c:
             sup = ids[c["superseded_by"]]
-            sc = next(x for x in claims_of(sup) if x["cell"] == c["cell"])
-            status = "superseded by " + link("≥ %d" % sc["lower_bound"], sup["page"], d)
+            status = "superseded by " + link(superseder_text(sup, c), sup["page"], d)
         else:
             status = "current record" if not (c is rec and rec.get("second_witness")) else "second witness"
         lines.append(f"| {c['cell']} ≥ **{c['lower_bound']}** | {c['previous_lower_bound']} ({i}) "
@@ -537,7 +581,10 @@ def cmd_add_checker(args):
         g6 = os.path.join(ROOT, r["files"]["graph6"]["path"])
         for c in claims_of(r):
             stem = r["id"] if c is r else f"{r['id']}.{short(c['g_avoids'])}_{short(c['complement_avoids'])}"
-            status, out = run_checker(args.checker, g6, c["g_avoids"], c["complement_avoids"])
+            ext = r.get("extends") or {}
+            status, out = run_checker(args.checker, g6, c["g_avoids"], c["complement_avoids"],
+                                      base=ext.get("base") and os.path.join(ROOT, ext["base"]),
+                                      deleted=ext.get("base_vertices_deleted"))
             log = os.path.join(ROOT, "verification", f"{stem}.{args.checker}.txt")
             with open(log, "w") as f:
                 f.write(f"# {today}  {name} {rel(g6)} {c['g_avoids']} {c['complement_avoids']}\n{out}")
@@ -570,7 +617,7 @@ def cmd_readme(_args):
 
 def cmd_release_check(_args):
     problems = []
-    for name in ("CITATION.cff", ".zenodo.json", "README.md"):
+    for name in ("CITATION.cff", "README.md"):
         text = open(os.path.join(ROOT, name)).read()
         if "TODO" in text:
             problems.append(f"{name} still contains TODO placeholders")
@@ -581,10 +628,10 @@ def cmd_release_check(_args):
         elif "TODO" in open(page).read():
             problems.append(f"{r['page']} still contains TODO placeholders")
     cff = open(os.path.join(ROOT, "CITATION.cff")).read()
-    zen = json.load(open(os.path.join(ROOT, ".zenodo.json")))
     m = re.search(r'^version:\s*"?([^"\n]+)"?', cff, re.M)
-    if not m or m.group(1).strip() != zen.get("version"):
-        problems.append("CITATION.cff and .zenodo.json versions differ")
+    version = m.group(1).strip() if m else None
+    if not version:
+        problems.append("CITATION.cff has no version")
     r = subprocess.run([sys.executable, os.path.join(ROOT, "verify.py")], cwd=ROOT)
     if r.returncode != 0:
         problems.append("verify.py failed")
@@ -594,7 +641,7 @@ def cmd_release_check(_args):
     if problems:
         print("NOT READY:\n- " + "\n- ".join(problems))
         sys.exit(1)
-    print(f"ready to release version {zen.get('version')}: git tag v{zen.get('version')} && git push --tags")
+    print(f"ready to release version {version}: git tag v{version} && git push --tags")
 
 
 def add_bounds_options(p):
@@ -605,7 +652,7 @@ def add_bounds_options(p):
     p.add_argument("--upper-ref", help='survey reference key, e.g. "[LidP]"')
     p.add_argument("--upper-source", help="free-text source of the upper bound (overrides --upper-ref)")
     p.add_argument("--table", default="IIIa", help="survey table (default IIIa)")
-    p.add_argument("--checkers", default="c,networkx,sage", help="comma list from: " + ",".join(CHECKERS))
+    p.add_argument("--checkers", default="kj-sym,networkx,sage", help="comma list from: " + ",".join(CHECKERS))
     p.add_argument("--prior-verification", help="an independent check the graph already passed before it came here "
                    "(e.g. where and with what); counts as one of the two required checkers")
 

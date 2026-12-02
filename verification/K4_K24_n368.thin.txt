@@ -1,0 +1,13 @@
+# 2026-11-29  checkers/check_thin.c graphs/K4_K24_n368.g6 K4 K24
+checker: check_thin.c (circulant base, deleted set, affine symmetry of the base)
+file: graphs/K4_K24_n368.g6
+base: ../../../private/tmp/claude-501/-Users-jimmyliu-openevolve/bcf5011b-1fe8-4ece-9829-3a66d782e313/scratchpad/LinCa_Z457_quartic.g6 (circulant on Z_457, |S| = 114, 114 multipliers)
+vertices: 368 (base 457 minus 89 deleted)
+base contains K4: no, so G has none
+nonedge orbit of {0, 2}: 386 independent 24-sets of the base through it, every affine image meets D
+nonedge orbit of {0, 5}: 362 independent 24-sets of the base through it, every affine image meets D
+nonedge orbit of {0, 10}: 356 independent 24-sets of the base through it, every affine image meets D
+G contains K4: no
+complement contains K24: no
+result: VALID
+proves: R(K4, K24) >= 369 (3 nonedge orbits)

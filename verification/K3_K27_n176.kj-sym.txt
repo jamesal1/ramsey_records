@@ -1,0 +1,9 @@
+# 2026-12-02  checkers/check_kj.py --auts graphs/K3_K27_n176.g6 K3 K27
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K3_K27_n176.g6, n=176, 2288 edges; G must avoid K3, the complement K27
+mode: orbits; 6 generators, each checked to be an automorphism
+graph: 1/176 vertex roots
+graph: no K3
+complement: 1/176 vertex roots
+complement: no K27
+result: VALID

@@ -6,5 +6,13 @@
   "bases/VO_J4K10n48.g6": {
     "source": "https://github.com/Steven-VO/circulant-Ramsey/blob/master/RamseyGraphs/Jn/J4K10n48.g6",
     "sha256": "cc708d8677b2e9ee6439f82a44c07fc53638022e24a0e86cc635c5a9e5fa9ee7"
+  },
+  "bases/LinCa_Z457_quartic.g6": {
+    "source": "https://arxiv.org/abs/1510.06102",
+    "sha256": "690d30f4559e3e942b17fb0eb34ba477d0213de5d1bbdccfc51e2eda3946f674"
+  },
+  "bases/LinCa_Z313_quartic.g6": {
+    "source": "https://arxiv.org/abs/1510.06102",
+    "sha256": "be70bfb80c76c0d0a79d8acbdde7c264bf750f439e2bf6f7b85a2c2990a457e2"
   }
 }

@@ -1,9 +1,0 @@
-# 2026-11-26  checkers/check_sage.py graphs/K8e_K9_n256.g6 J8 J10  (run on the GCP VM, 78s)
-checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
-file: new/J8_K9_n256_orbit_G256_5610_aut1.g6
-vertices: 256
-edges: 14208
-G contains J8: no
-complement contains J10: no
-result: VALID
-proves: R(J8, J10) >= 257

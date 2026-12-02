@@ -15,14 +15,16 @@ For each record this checks that:
      cell and each entry of also_proves).
 
 Usage:
-  python verify.py                       # the C checker (fast on every record)
-  python verify.py --checkers c-sym      # C checker through one root per automorphism orbit (fast on large Cayley graphs)
-  python verify.py --checkers c,networkx,sage   # slow on the largest graphs
+  python verify.py                       # kj-sym: kcheck.c through one root per automorphism orbit
+  python verify.py --checkers kj         # kcheck.c / jcheck.c on the whole graph (slow on large graphs)
+  python verify.py --checkers kj-sym,networkx,sage   # slow on the largest graphs
   python verify.py --no-checkers         # hashes, files and diffs only
+  python verify.py --parallel 8          # records checked side by side (default 4, one worker per check)
 Exit status 0 if everything holds, 1 otherwise.
 """
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import os
 import sys
 
@@ -33,7 +35,7 @@ from common import (  # noqa: E402
 )
 
 
-def check_record(rec, checkers):
+def check_record(rec, checkers, say=print):
     errors = []
     path = lambda p: os.path.join(ROOT, p)  # noqa: E731
 
@@ -76,8 +78,11 @@ def check_record(rec, checkers):
         if cl["lower_bound"] != n + 1:
             errors.append(f"{cl['cell']}: lower_bound {cl['lower_bound']} != vertices + 1")
         for c in checkers:
-            status, out = run_checker(c, path(rec["files"]["graph6"]["path"]), cl["g_avoids"], cl["complement_avoids"])
-            print(f"    {c:9s} {status}  {cl['cell']}")
+            if c == "thin" and not (ext and ext.get("base_vertices_deleted")):
+                continue  # only for witnesses cut from a base graph
+            status, out = run_checker(c, path(rec["files"]["graph6"]["path"]), cl["g_avoids"], cl["complement_avoids"],
+                                      base=ext and path(ext["base"]), deleted=ext and ext.get("base_vertices_deleted"))
+            say(f"    {c:9s} {status}  {cl['cell']}")
             if status != "VALID":
                 errors.append(f"{c} on {cl['cell']}: {status}\n{out}")
     return errors
@@ -85,7 +90,8 @@ def check_record(rec, checkers):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--checkers", default="c", help="comma list from: " + ",".join(CHECKERS))
+    ap.add_argument("--checkers", default="kj-sym", help="comma list from: " + ",".join(CHECKERS))
+    ap.add_argument("--parallel", type=int, default=4, help="records checked at the same time (default 4)")
     ap.add_argument("--no-checkers", action="store_true", help="skip the Ramsey checks")
     args = ap.parse_args()
 
@@ -97,17 +103,23 @@ def main():
             sys.exit(f"checker {c!r} is not available on this machine")
 
     records = load_records()
-    failures = 0
-    for rec in records:
+    if args.parallel > 1:
+        # records run side by side, one worker each, instead of one record at a time on --jobs workers
+        os.environ.setdefault("RAMSEY_CHECK_JOBS", "1")
+
+    def one(rec):
+        lines = []
         tag = " (superseded)" if "superseded_by" in rec else ""
-        print(f"{rec['id']}: {rec['cell']} >= {rec['lower_bound']}{tag}")
-        errs = check_record(rec, checkers)
-        if errs:
-            failures += 1
-            for e in errs:
-                print(f"    FAIL {e}")
-        else:
-            print("    ok")
+        lines.append(f"{rec['id']}: {rec['cell']} >= {rec['lower_bound']}{tag}")
+        errs = check_record(rec, checkers, say=lines.append)
+        lines += [f"    FAIL {e}" for e in errs] or ["    ok"]
+        return bool(errs), "\n".join(lines)
+
+    failures = 0
+    with ThreadPoolExecutor(max(1, args.parallel)) as ex:
+        for failed, text in ex.map(one, records):  # printed in records.json order as each finishes
+            print(text, flush=True)
+            failures += failed
     print(f"\n{len(records) - failures}/{len(records)} records verified"
           + (f" with {', '.join(checkers)}" if checkers else " (no checkers run)"))
     return 1 if failures else 0

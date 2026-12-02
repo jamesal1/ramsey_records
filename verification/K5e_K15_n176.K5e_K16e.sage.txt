@@ -1,9 +1,0 @@
-# 2026-11-26  checkers/check_sage.py graphs/K5e_K15_n176.g6 J5 J16  (run on the GCP VM, 131s)
-checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
-file: new/J5_K15_n176_orbit_G176_20_aut0.g6
-vertices: 176
-edges: 4488
-G contains J5: no
-complement contains J16: no
-result: VALID
-proves: R(J5, J16) >= 177

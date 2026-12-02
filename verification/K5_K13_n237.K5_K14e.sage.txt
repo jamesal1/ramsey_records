@@ -1,9 +1,0 @@
-# 2026-11-26  checkers/check_sage.py graphs/K5_K13_n237.g6 K5 J14  (run on the GCP VM, 390s)
-checker: check_sage.py (SageMath 10.10; Sage graph6/matrix readers, Cliquer clique number, Cliquer on every pair's common neighbourhood)
-file: new/K5_K13_n237_lift_3xZ79__12___order_26.g6
-vertices: 237
-edges: 9401
-G contains K5: no
-complement contains J14: no
-result: VALID
-proves: R(K5, J14) >= 238

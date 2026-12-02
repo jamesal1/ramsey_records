@@ -1,0 +1,9 @@
+# 2026-12-02  checkers/check_kj.py --auts graphs/K3_K21e_n112.g6 K3 J21
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K3_K21e_n112.g6, n=112, 1120 edges; G must avoid K3, the complement J21
+mode: orbits; 9 generators, each checked to be an automorphism
+graph: 1/112 vertex roots
+graph: no K3
+complement: 1/112 vertex roots, 6 nonedge roots
+complement: no J21
+result: VALID

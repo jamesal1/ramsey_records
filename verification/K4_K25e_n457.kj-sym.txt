@@ -1,0 +1,9 @@
+# 2026-12-02  checkers/check_kj.py --auts graphs/K4_K25e_n457.g6 K4 J25
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4_K25e_n457.g6, n=457, 26049 edges; G must avoid K4, the complement J25
+mode: orbits; 3 generators, each checked to be an automorphism
+graph: 1/457 vertex roots, 1 edge roots
+graph: no K4
+complement: 1/457 vertex roots, 3 edge roots, 1 nonedge roots
+complement: no J25
+result: VALID

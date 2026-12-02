@@ -28,17 +28,30 @@ python tools/publish.py add \
 This tool:
 - refuses a graph that does not beat both the previous bound and any record already here in that
   cell (use `--second-witness` to add another graph for an existing bound);
-- runs the checkers given by `--checkers` (default C, NetworkX and Sage when `sage -python` works or
-  `RAMSEY_SAGE_PYTHON` points at a Python with Sage). It refuses unless at least two independent
-  checks passed and none failed. A graph already checked independently before it came here (for
-  example with NetworkX or Sage in the search repository) can be added with `--checkers c
-  --prior-verification "checked with ... when found (date)"`; the prior check counts as one;
-- for large symmetric graphs (Cayley graphs, voltage lifts, anything above ~150 vertices with a
-  big automorphism group) use `--checkers c-sym`. It runs `check.c --auts FILE`: nauty's
-  `dreadnaut` supplies generators of the automorphism group, check.c verifies that each one is an
-  automorphism of G, then searches only for copies through one root vertex per orbit. A wrong
-  generator makes the check fail, never pass, so nauty is not trusted. For a vertex-transitive
-  graph that is one root instead of n: seconds instead of tens of minutes at 200+ vertices;
+- runs the checkers given by `--checkers`. It refuses unless at least two independent checks passed
+  and none failed. A graph already checked independently before it came here (for example with
+  kcheck.c, jcheck.c, NetworkX or Sage in the search repository) can be added with one checker here
+  and `--prior-verification "checked with ... when found (date)"`; the prior check counts as one.
+  The checkers here are built on `kcheck.c` and `jcheck.c` (`checkers/check_kj.py`); `check.c` was
+  retired on 2026-12-02 and is not used for new records:
+  - `--checkers kj-sym` for graphs with a big automorphism group (Cayley graphs, circulants, voltage
+    lifts): nauty's `dreadnaut` supplies generators, check_kj.py verifies each one is an automorphism
+    of G, then searches with kcheck.c from one root vertex per orbit (and, for a K_s − e target, one
+    nonedge per orbit). A wrong generator makes the check fail, never pass, so nauty is not trusted.
+    The 165-vertex R(3,26) witness takes 80 s;
+  - `--checkers kj-base` for a base graph with up to 20 vertices added at the end (`--base FILE`, no
+    deleted base vertices, complement side K_t): the base's complement clique number is bounded by
+    orbits as above, then every set of added vertices that is independent in G is a separate case,
+    searched with kcheck.c only where the base bound does not already exclude it (for the 319-vertex
+    R(4,23) witness: 7 small cases, under a second); the graph side is searched in full;
+  - `--checkers kj` for anything else: kcheck.c on the whole graph in parallel parts, or jcheck.c's
+    K_s − e profile when a target is K_s − e (fine up to about 150 vertices);
+- for a witness cut from a circulant base by deleting vertices (`--base ... --base-deleted ...`,
+  complement side K_t) use `--checkers thin` (checkers/check_thin.c). It checks the base is a
+  circulant, computes its multipliers, checks G is the base minus D, checks the base has no A
+  through vertex 0, then enumerates every independent t-set of the base through one pair per
+  nonedge orbit and checks that all images x -> a*x + b of each one meet D. R(4,24) >= 369
+  (368 vertices) takes about 4 minutes this way;
 - writes `graphs/<id>.g6` and `graphs/<id>.txt`, their SHA-256 hashes, nauty invariants (canonical
   form, automorphism group size) when nauty is installed, and how to rebuild the graph:
   - `--base FILE` (a published graph) or `--base-record ID` (a record here): the exact difference
@@ -79,7 +92,7 @@ conda-forge on Linux (`conda create -n sage -c conda-forge sage`). It needs the 
 ## 3. Verify from scratch
 
 ```bash
-python verify.py --checkers c,networkx,sage
+python verify.py --checkers kj-sym,networkx,sage
 ```
 
 This rechecks every hash, confirms that the graph6 and matrix files agree, rebuilds each graph
@@ -92,30 +105,21 @@ on a second machine if possible.
 Review `git diff`, then commit the graphs, `records.json`, `records/`, `verification/` and
 the generated tables (`README.md` and `SUPERSEDED.md`) together, one commit per batch of records.
 
-## 5. Release (time stamp and DOI)
-
-One-time setup:
-- Make the GitHub repository public.
-- Sign in to https://zenodo.org with GitHub, open *GitHub* in the account menu, and switch on
-  this repository. Zenodo then archives every GitHub release and mints a DOI for it, using
-  `.zenodo.json` for the metadata.
+## 5. Release (time stamp)
 
 For each release:
-1. Bump `version` in both `CITATION.cff` and `.zenodo.json`, and set `date-released`.
-2. `python tools/publish.py release-check`. It fails on TODO placeholders, mismatched
-   versions, a failing `verify.py`, or uncommitted changes.
+1. Bump `version` in `CITATION.cff` and set `date-released`.
+2. `python tools/publish.py release-check`. It fails on TODO placeholders, a failing `verify.py`,
+   or uncommitted changes.
 3. Push, then create the GitHub release with tag `v<version>`
-   (`gh release create v1.0.0 --title "v1.0.0" --notes "..."`). The release, not the push,
-   triggers Zenodo.
-4. Copy the DOI that Zenodo shows into `README.md` (badge and "How to cite") and into
-   `CITATION.cff` (`doi:`), and commit. That commit goes into the next release.
+   (`gh release create v1.0.0 --title "v1.0.0" --notes "..."`).
 
-The GitHub release and the Zenodo record are both dated, and either one establishes priority.
+The GitHub release is dated, which establishes priority.
 
 ## 6. Tell people
 
-- Email Stanisław Radziszowski (survey maintainer) with the cells, the new bounds, and the
-  DOI, so the next survey revision can include them.
+- Email Stanisław Radziszowski (survey maintainer) with the cells, the new bounds, and a link
+  to the release, so the next survey revision can include them.
 - Tell Steven Van Overberghe, since every witness extends his graph.
 - Optionally, open a pull request to any record-tracking repository that covers these cells.
 
