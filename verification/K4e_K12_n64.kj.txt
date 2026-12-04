@@ -1,0 +1,8 @@
+# 2026-12-04  checkers/check_kj.py graphs/K4e_K12_n64.g6 J4 K12
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4e_K12_n64.g6, n=64, 504 edges; G must avoid J4, the complement K12
+mode: plain jcheck.c
+n=64
+graph     : omega=3 largest K_s-e-or-K_s s=3  (no J4, no K4)
+complement: omega=11 largest K_s-e-or-K_s s=12  (no J13, no K12)
+result: VALID

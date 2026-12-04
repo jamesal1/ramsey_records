@@ -1,0 +1,11 @@
+# 2026-12-04  checkers/check_kj.py --auts graphs/K4e_K17e_n90.g6 J4 J17
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4e_K17e_n90.g6, n=90, 885 edges; G must avoid J4, the complement J17
+mode: orbits; 3 generators, each checked to be an automorphism
+graph: |group| = 60 enumerated; 3 vertex orbits, 0 two-level orbit pieces
+graph: 65 nonedge roots
+graph: no J4
+complement: |group| = 60 enumerated; 3 vertex orbits, 40 two-level orbit pieces
+complement: 22 nonedge roots
+complement: no J17
+result: VALID

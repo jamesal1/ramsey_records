@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
 Add Ramsey lower-bound witnesses to this repository, or check that it is ready for a release.
-See PUBLISHING.md for the full process.
 
   python tools/publish.py add --graph PATH --g-avoids J6 --complement-avoids J7 \\
       --base bases/VO_J5J7n64.g6 \\

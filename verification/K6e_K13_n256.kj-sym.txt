@@ -1,0 +1,9 @@
+# 2026-12-04  checkers/check_kj.py --auts graphs/K6e_K13_n256.g6 J6 K13
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K6e_K13_n256.g6, n=256, 10624 edges; G must avoid J6, the complement K13
+mode: orbits; 9 generators, each checked to be an automorphism
+graph: 1/256 vertex roots, 6 edge roots, 11 nonedge roots
+graph: no J6
+complement: 1/256 vertex roots, 11 edge roots
+complement: no K13
+result: VALID

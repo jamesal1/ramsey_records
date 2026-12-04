@@ -1,0 +1,6 @@
+# 2026-12-04  checkers/check_kj.py graphs/K4_K14_n149.g6 K4 K14
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4_K14_n149.g6, n=149, 3446 edges; G must avoid K4, the complement K14
+mode: plain kcheck.c in 1 parts
+n=149 part 0/1: no K4 in the graph, no K14 in the complement
+result: VALID

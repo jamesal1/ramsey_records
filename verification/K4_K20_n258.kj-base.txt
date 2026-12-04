@@ -1,0 +1,14 @@
+# 2026-12-04  checkers/check_kj.py --base-prefix graphs/K4_K20_n258.g6 K4 K20
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4_K20_n258.g6, n=258, 8010 edges; G must avoid K4, the complement K20
+mode: base 0..251 plus 6 added vertices; 3 base generators, each checked to be an automorphism of the base
+complement (base), K20: |group| = 1008 enumerated; 1 vertex orbits, 46 two-level orbit pieces
+complement (base), K19: |group| = 1008 enumerated; 1 vertex orbits, 46 two-level orbit pieces
+complement (base), K18: |group| = 1008 enumerated; 1 vertex orbits, 47 two-level orbit pieces
+complement (base): no K19
+complement: 7 sets of added vertices leave a search (the rest follow from the base)
+complement: no K20
+n=258 part 0/2: no K4 in the graph, no K259 in the complement
+n=258 part 1/2: no K4 in the graph, no K259 in the complement
+graph: no K4
+result: VALID

@@ -1,0 +1,10 @@
+# 2026-12-04  checkers/check_kj.py --auts graphs/K6e_K25_n701.g6 J6 K25
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K6e_K25_n701.g6, n=701, 70100 edges; G must avoid J6, the complement K25
+mode: orbits; 2 generators, each checked to be an automorphism
+graph: |group| = 70100 enumerated; 1 vertex orbits, 2 two-level orbit pieces
+graph: 5 nonedge roots
+graph: no J6
+complement: |group| = 70100 enumerated; 1 vertex orbits, 5 two-level orbit pieces
+complement: no K25
+result: VALID

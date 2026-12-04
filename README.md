@@ -28,34 +28,49 @@ several cells; it then appears once per cell.
 | **R(K3, K31) ≥ 211** | 210 | – | [`K3_K31_n210.g6`](graphs/K3_K31_n210.g6) | [Cayley graph on SmallGroup(210,2)](records/K3_K31_n210.md) | 2026-12-01 |
 | **R(K3, K32) ≥ 221** | 219 | – | [`K3_K32_n220.g6`](graphs/K3_K32_n220.g6) | [Cayley graph on SmallGroup(220,1)](records/K3_K32_n220.md) | 2026-12-01 |
 | **R(K3, K34) ≥ 241** | 239 | – | [`K3_K34_n240.g6`](graphs/K3_K34_n240.g6) | [Cayley graph on SmallGroup(240,105)](records/K3_K34_n240.md) | 2026-12-01 |
-| **R(K4, K19) ≥ 239** | 219 | – | [`K4_K19_n238.g6`](graphs/K4_K19_n238.g6) | [Circulant on Z238 (multiplier orbits)](records/K4_K19_n238.md) | 2026-12-01 |
-| **R(K4, K20) ≥ 253** | 252 | – | [`K4_K20_n252.g6`](graphs/K4_K20_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K20_n252.md) | 2026-12-01 |
+| **R(K4, K14) ≥ 150** | 148 | 307 [AnM2/AnM3] | [`K4_K14_n149.g6`](graphs/K4_K14_n149.g6) | [Vertex ladder from the Z127 cubic-residue graph (AlphaEvolve's R(4,15) method)](records/K4_K14_n149.md) | 2026-12-04 |
+| **R(K4, K19) ≥ 253** | 219 | – | [`K4_K19_n252.g6`](graphs/K4_K19_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K19_n252.md) | 2026-12-02 |
+| **R(K4, K20) ≥ 259** | 252 | – | [`K4_K20_n258.g6`](graphs/K4_K20_n258.g6) | [Z252 circulant plus a triangle and three clones](records/K4_K20_n258.md) | 2026-12-03 |
+| **R(K4, K21) ≥ 265** | 257 | – | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 |
 | **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
 | **R(K4, K24) ≥ 369** | 324 | – | [`K4_K24_n368.g6`](graphs/K4_K24_n368.g6) | [Lindsay–Cain Z457 quartic-residue graph minus 89 vertices](records/K4_K24_n368.md) | 2026-11-28 |
 | **R(K5, K12) ≥ 225** | 203 | 672 [AnM3/AnM4] | [`K5_K12_n224.g6`](graphs/K5_K12_n224.g6) | [Cayley graph on Z16 × Z2 × Z7 (multiplier orbits)](records/K5_K12_n224.md) | 2026-11-24 |
 | **R(K5, K13) ≥ 239** | 233 | 860 [AnM3/AnM4] | [`K5_K13_n238.g6`](graphs/K5_K13_n238.g6) | [Cayley graph on the dihedral group D119](records/K5_K13_n238.md) | 2026-12-02 |
 | **R(K5, K15) ≥ 287** | 283 | 1341 [AnM3/AnM4] | [`K5_K15_n286.g6`](graphs/K5_K15_n286.g6) | [Circulant on Z286 (multiplier orbits)](records/K5_K15_n286.md) | 2026-11-27 |
 | **R(K5, K16) ≥ 313** | 293 | – | [`K5_K16_n312.g6`](graphs/K5_K16_n312.g6) | [Circulant on Z312 (multiplier orbits)](records/K5_K16_n312.md) | 2026-11-27 |
+| **R(K5, K19) ≥ 421** | 411 | – | [`K5_K19_n420.g6`](graphs/K5_K19_n420.g6) | [Circulant on Z420 (multiplier orbits)](records/K5_K19_n420.md) | 2026-12-04 |
 | **R(K5, K20) ≥ 426** | 424 | – | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 |
 | **R(K5, K21) ≥ 449** | 445 | – | [`K5_K21_n448.g6`](graphs/K5_K21_n448.g6) | [Circulant on Z448 (multiplier orbits)](records/K5_K21_n448.md) | 2026-12-01 |
-| **R(K5, K23) ≥ 561** | 521 | – | [`K5_K23_n560.g6`](graphs/K5_K23_n560.g6) | [SAT gluing (224 + 224 + 112 vertices)](records/K5_K23_n560.md) | 2026-11-27 |
+| **R(K5, K23) ≥ 611** | 521 | – | [`K5_K23_n610.g6`](graphs/K5_K23_n610.g6) | [Circulant on Z610 (multiplier orbits)](records/K5_K23_n610.md) | 2026-12-04 |
 | **R(K6, K15) ≥ 404** | 401 | 4305 [AnM2/AnM3] | [`K6_K15_n403.g6`](graphs/K6_K15_n403.g6) | [Circulant on Z403 (multiplier orbits)](records/K6_K15_n403.md) | 2026-12-01 |
 
 ## Records involving K − e
 
 | Bound | Before | Upper bound | Witness | How it was found | Found |
 |---|---|---|---|---|---|
+| **R(K3, K11-e) ≥ 43** | 42 | 45 [GoeR2] | [`K3_K11e_n42.g6`](graphs/K3_K11e_n42.g6) | [Vertex ladder with tabu repair (cold start)](records/K3_K11e_n42.md) | 2026-12-03 |
 | **R(K3, K21-e) ≥ 113** | 111 | – | [`K3_K21e_n112.g6`](graphs/K3_K21e_n112.g6) | [Cayley graph on SmallGroup(112,8)](records/K3_K21e_n112.md) | 2026-12-02 |
-| **R(K4-e, K11) ≥ 56** | 52 | – | [`K4e_K11_n55.g6`](graphs/K4e_K11_n55.g6) | [Cayley graph on SmallGroup(55,1)](records/K4e_K11_n55.md) | 2026-11-22 |
-| **R(K4-e, K12) ≥ 60** | 58 | – | [`K4e_K12_n59.g6`](graphs/K4e_K12_n59.g6) | [VO48 ⊔ 6-vertex graph, then a SAT ladder](records/K4e_K12_n59.md) | 2026-11-20 |
-| **R(K4-e, K13) ≥ 65** | 61 | – | [`K4e_K13_n64.g6`](graphs/K4e_K13_n64.g6) | [Cayley graph on SmallGroup(64,4)](records/K4e_K13_n64.md) | 2026-11-22 |
+| **R(K3, K22-e) ≥ 123** | 122 | – | [`K3_K22e_n122.g6`](graphs/K3_K22e_n122.g6) | [2-block voltage lift over Z61](records/K3_K22e_n122.md) | 2026-12-03 |
+| **R(K4-e, K9) ≥ 43** | 41 | 53 [BZ2] | [`K4e_K9_n42.g6`](graphs/K4e_K9_n42.g6) | [Simulated annealing under an imposed Z6 symmetry (cold start)](records/K4e_K9_n42.md) | 2026-12-03 |
+| **R(K4-e, K11-e) ≥ 50** | 49 | 73 [BZ2] | [`K4e_K11e_n49.g6`](graphs/K4e_K11e_n49.g6) | [Simulated annealing under an imposed Z3 symmetry (cold start)](records/K4e_K11e_n49.md) | 2026-12-03 |
+| **R(K4-e, K11) ≥ 57** | 52 | – | [`K4e_K11_n56.g6`](graphs/K4e_K11_n56.g6) | [Simulated annealing under an imposed Z4 symmetry (cold start)](records/K4e_K11_n56.md) | 2026-12-03 |
+| **R(K4-e, K12) ≥ 65** | 58 | – | [`K4e_K12_n64.g6`](graphs/K4e_K12_n64.g6) | [Simulated annealing from a near-miss (warm start)](records/K4e_K12_n64.md) | 2026-12-03 |
+| **R(K4-e, K14-e) ≥ 69** | 61 | – | [`K4e_K14e_n68.g6`](graphs/K4e_K14e_n68.g6) | [Tabu search from a symmetric near-miss (warm start)](records/K4e_K14e_n68.md) | 2026-12-03 |
 | **R(K4-e, K14) ≥ 76** | 67 | – | [`K4e_K14_n75.g6`](graphs/K4e_K14_n75.g6) | [Cayley graph on SmallGroup(75,2)](records/K4e_K14_n75.md) | 2026-11-22 |
-| **R(K4-e, K15) ≥ 81** | 74 | – | [`K4e_K15_n80.g6`](graphs/K4e_K15_n80.g6) | [Cayley graph on SmallGroup(80,3)](records/K4e_K15_n80.md) | 2026-11-22 |
-| **R(K4-e, K16) ≥ 85** | 82 | – | [`K4e_K16_n84.g6`](graphs/K4e_K16_n84.g6) | [Cayley graph on SmallGroup(84,2)](records/K4e_K16_n84.md) | 2026-11-25 |
-| **R(K4-e, K17) ≥ 97** | 93 | – | [`K4e_K17_n96.g6`](graphs/K4e_K17_n96.g6) | [Cayley graph on SmallGroup(96,204)](records/K4e_K17_n96.md) | 2026-12-01 |
+| **R(K4-e, K15) ≥ 83** | 74 | – | [`K4e_K15_n82.g6`](graphs/K4e_K15_n82.g6) | [Simulated annealing under an imposed Z8 symmetry (cold start)](records/K4e_K15_n82.md) | 2026-12-03 |
+| **R(K4-e, K16-e) ≥ 85** | 82 | – | [`K4e_K16e_n84.g6`](graphs/K4e_K16e_n84.g6) | [Simulated annealing under an imposed Z21 symmetry (cold start)](records/K4e_K16e_n84.md) | 2026-12-03 |
+| **R(K4-e, K16) ≥ 90** | 82 | – | [`K4e_K16_n89.g6`](graphs/K4e_K16_n89.g6) | [Simulated annealing under an imposed Z22 symmetry (cold start)](records/K4e_K16_n89.md) | 2026-12-03 |
+| **R(K4-e, K17-e) ≥ 91** | 83 | – | [`K4e_K17e_n90.g6`](graphs/K4e_K17e_n90.g6) | [Simulated annealing under an imposed symmetry of order 30 (cold start)](records/K4e_K17e_n90.md) | 2026-12-03 |
+| **R(K4-e, K17) ≥ 99** | 93 | – | [`K4e_K17_n98.g6`](graphs/K4e_K17_n98.g6) | [Simulated annealing under an imposed symmetry of order 14 (cold start)](records/K4e_K17_n98.md) | 2026-12-03 |
+| **R(K4-e, K18) ≥ 105** | 101 | – | [`K4e_K18_n104.g6`](graphs/K4e_K18_n104.g6) | [Simulated annealing under an imposed Z26 symmetry (cold start)](records/K4e_K18_n104.md) | 2026-12-03 |
 | **R(K4-e, K19-e) ≥ 109** | 101 | – | [`K4e_K19e_n108.g6`](graphs/K4e_K19e_n108.g6) | [Cayley graph on SmallGroup(108,18)](records/K4e_K19e_n108.md) | 2026-11-27 |
-| **R(K4-e, K19) ≥ 111** | 106 | – | [`K4e_K19_n110.g6`](graphs/K4e_K19_n110.g6) | [Cayley graph on SmallGroup(110,1)](records/K4e_K19_n110.md) | 2026-12-01 |
+| **R(K4-e, K19) ≥ 113** | 106 | – | [`K4e_K19_n112.g6`](graphs/K4e_K19_n112.g6) | [Simulated annealing from a symmetric near-miss (warm start)](records/K4e_K19_n112.md) | 2026-12-04 |
 | **R(K4-e, K20) ≥ 121** | 111 | – | [`K4e_K20_n120.g6`](graphs/K4e_K20_n120.g6) | [Cayley graph on SmallGroup(120,1)](records/K4e_K20_n120.md) | 2026-12-02 |
+| **R(K4-e, K21-e) ≥ 126** | 111 | – | [`K4e_K21e_n125.g6`](graphs/K4e_K21e_n125.g6) | [Cayley graph on SmallGroup(125,4)](records/K4e_K21e_n125.md) | 2026-12-02 |
+| **R(K4-e, K21) ≥ 130** | 122 | – | [`K4e_K21_n129.g6`](graphs/K4e_K21_n129.g6) | [Vertex ladder by symmetric simulated annealing](records/K4e_K21_n129.md) | 2026-12-04 |
+| **R(K4-e, K22) ≥ 145** | 131 | – | [`K4e_K22_n144.g6`](graphs/K4e_K22_n144.g6) | [Cayley graph on SmallGroup(144,55)](records/K4e_K22_n144.md) | 2026-12-02 |
+| **R(K4-e, K24) ≥ 163** | 151 | – | [`K4e_K24_n162.g6`](graphs/K4e_K24_n162.g6) | [Cayley graph on SmallGroup(162,35)](records/K4e_K24_n162.md) | 2026-12-02 |
+| **R(K4-e, K25) ≥ 172** | 160 | – | [`K4e_K25_n171.g6`](graphs/K4e_K25_n171.g6) | [Cayley graph on SmallGroup(171,3)](records/K4e_K25_n171.md) | 2026-12-02 |
 | **R(K4, K16-e) ≥ 165** | 163 | – | [`K4_K16e_n164.g6`](graphs/K4_K16e_n164.g6) | [Cayley graph on SmallGroup(164,3)](records/K4_K16e_n164.md) | 2026-11-25 |
 | **R(K4, K17-e) ≥ 200** | 174 | – | [`K4_K17e_n199.g6`](graphs/K4_K17e_n199.g6) | [Circulant on Z199 (multiplier orbits)](records/K4_K17e_n199.md) | 2026-11-26 |
 | **R(K4, K19-e) ≥ 217** | 211 | – | [`K4_K19e_n216.g6`](graphs/K4_K19e_n216.g6) | [Cayley graph on SmallGroup(216,46)](records/K4_K19e_n216.md) | 2026-12-02 |
@@ -80,10 +95,17 @@ several cells; it then appears once per cell.
 | **R(K5-e, K18) ≥ 229** | 211 | – | [`K5e_K18_n228.g6`](graphs/K5e_K18_n228.g6) | [Cayley graph on Z4 × Z3 × Z19 (multiplier orbits)](records/K5e_K18_n228.md) | 2026-12-02 |
 | **R(K5-e, K19-e) ≥ 239** | 211 | – | [`K5e_K19e_n238.g6`](graphs/K5e_K19e_n238.g6) | [Circulant on Z238 (multiplier orbits)](records/K5e_K19e_n238.md) | 2026-11-27 |
 | **R(K5-e, K19) ≥ 257** | 219 | – | [`K5e_K19_n256.g6`](graphs/K5e_K19_n256.g6) | [Cayley graph on SmallGroup(256,26644)](records/K5e_K19_n256.md) | 2026-12-02 |
+| **R(K5-e, K20) ≥ 262** | 252 | – | [`K5e_K20_n261.g6`](graphs/K5e_K20_n261.g6) | [Circulant on Z261 (multiplier orbits)](records/K5e_K20_n261.md) | 2026-12-03 |
+| **R(K5-e, K24) ≥ 382** | 324 | – | [`K5e_K24_n381.g6`](graphs/K5e_K24_n381.g6) | [Circulant on Z381 (multiplier orbits)](records/K5e_K24_n381.md) | 2026-12-04 |
+| **R(K5, K6-e) ≥ 45** | 43 | 59 [Ea1] | [`K5_K6e_n44.g6`](graphs/K5_K6e_n44.g6) | [Vertex ladder with tabu repair from an earlier graph](records/K5_K6e_n44.md) | 2026-12-03 |
 | **R(K6-e, K7-e) ≥ 70** | 66 | 124 [LidP] | [`K6e_K7e_n69.g6`](graphs/K6e_K7e_n69.g6) | [SAT ladder from a 68-vertex VO64 + 4 graph](records/K6e_K7e_n69.md) | 2026-11-20 |
 | **R(K6-e, K11-e) ≥ 151** | 149 | 757 [BZ3] | [`K6e_K11e_n150.g6`](graphs/K6e_K11e_n150.g6) | [Cayley graph on SmallGroup(150,11)](records/K6e_K11e_n150.md) | 2026-11-29 |
+| **R(K6-e, K13) ≥ 257** | 233 | – | [`K6e_K13_n256.g6`](graphs/K6e_K13_n256.g6) | [Cayley graph on SmallGroup(256,5610)](records/K6e_K13_n256.md) | 2026-12-03 |
 | **R(K6-e, K14) ≥ 284** | 267 | – | [`K6e_K14_n283.g6`](graphs/K6e_K14_n283.g6) | [Cubic-residue graph on Z283 (cyclotomic graph, new cell)](records/K6e_K14_n283.md) | 2026-12-02 |
 | **R(K6-e, K16) ≥ 368** | 293 | – | [`K6e_K16_n367.g6`](graphs/K6e_K16_n367.g6) | [Cubic-residue graph on Z367 (cyclotomic graph, new cell)](records/K6e_K16_n367.md) | 2026-12-02 |
+| **R(K6-e, K21) ≥ 452** | 445 | – | [`K6e_K21_n451.g6`](graphs/K6e_K21_n451.g6) | [Circulant on Z451 (multiplier orbits)](records/K6e_K21_n451.md) | 2026-12-03 |
+| **R(K6-e, K23-e) ≥ 498** | 492 | – | [`K6e_K23e_n497.g6`](graphs/K6e_K23e_n497.g6) | [Circulant on Z497 (multiplier orbits)](records/K6e_K23e_n497.md) | 2026-12-04 |
+| **R(K6-e, K25) ≥ 702** | 601 | – | [`K6e_K25_n701.g6`](graphs/K6e_K25_n701.g6) | [Circulant on Z701 (multiplier orbits)](records/K6e_K25_n701.md) | 2026-12-03 |
 | **R(K6, K8-e) ≥ 117** | 115 | 353 [BZ4] | [`K6_K8e_n116.g6`](graphs/K6_K8e_n116.g6) | [Circulant on Z116](records/K6_K8e_n116.md) | 2026-11-21 |
 | **R(K6, K9-e) ≥ 146** | 135 | 615 [BZ3] | [`K6_K9e_n145.g6`](graphs/K6_K9e_n145.g6) | [Circulant on Z145 (multiplier orbits)](records/K6_K9e_n145.md) | 2026-11-24 |
 | **R(K7-e, K7) ≥ 117** | 115 | 364 [BZ4] | [`K7e_K7_n116.g6`](graphs/K7e_K7_n116.g6) | [Circulant on Z116 (multiplier orbits)](records/K7e_K7_n116.md) | 2026-11-25 |
@@ -177,7 +199,7 @@ re-checked with `kj-sym` then.
 - `verification/`: checker output for each record.
 - `checkers/`: the three checkers.
 - `verify.py`: re-checks everything.
-- `tools/publish.py`, `PUBLISHING.md`: how records are added and released.
+- `tools/publish.py`: how records are added and released.
 
 ## How to cite
 
