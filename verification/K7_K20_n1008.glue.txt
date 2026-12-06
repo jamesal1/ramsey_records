@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K7_K20_n1008.g6 K7 K20  (run before publication on the same witness, sha256 911f005b8696647d48949227f48b7bf293f4ec7fbfe2d82000d0884e431f393e; log copied by publish.py add --glue-log)
+check_glue.py w9/K7_K20.g6 K7 K20  rule xxer
+  input graphs/K4_K19_n252.g6: 252 vertices
+  the witness is exactly the construction (1008 vertices)
+  input: check_kj.py K4 K19: result: VALID
+  theorem: G has no K4 and no independent 19-set and l >= 5, so the four-copy graph has no K7 and no independent 20-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; proofs/XXER4_PROOF.md)
+result: VALID

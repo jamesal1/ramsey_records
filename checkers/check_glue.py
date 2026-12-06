@@ -16,6 +16,8 @@ A gluing-based witness is built by a proved construction from smaller input grap
                    with no K_(k-1) gives a (k, s+t-1)-graph on |G| + |H| + |M| vertices (written proof
                    proofs/XSR_ONE_PART_PROOF.md)
        attach      clique attachment (Lean: CliqueAttach.ramsey_attach in the OpenEvolve repository)
+       xxer        four copies of a (k, l-1)-graph: R(2k-1, l) > 4|G| for l >= 5 (Xu, Xie, Exoo and Radziszowski 2004,
+                   Theorem 9; DS1 2.3.i; written proof proofs/XXER4_PROOF.md)
 So this check is only as strong as those theorems; the record pages say which theorem each record uses.
 
 Usage: python check_glue.py WITNESS A B --spec JSON [--jobs J]
@@ -33,7 +35,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
-from glue_construct import complete, hept4, masks_from_edges, paley, xsr
+from glue_construct import complete, hept4, masks_from_edges, paley, xsr, xxer
 from glue_construct import load_input as _load_input  # noqa: E402
 from graph_io import encode_graph6, load_graph, parse_forbidden  # noqa: E402
 
@@ -224,6 +226,23 @@ def check_attach(W, a, b, spec, jobs, tmp):
           f"K{s} and no independent {t + 1}-set (Lean CliqueAttach.ramsey_attach)")
 
 
+def check_xxer(W, a, b, spec, jobs, tmp):
+    (ea, ka), (eb, kb) = parse_forbidden(a), parse_forbidden(b)
+    ka, kb = int(ka), int(kb)
+    if ea != "K" or eb != "K" or ka % 2 == 0:
+        raise Fail("xxer proves R(K_(2k-1), K_l)")
+    k, l = (ka + 1) // 2, kb
+    if k < 2 or l < 5:
+        raise Fail("xxer needs k >= 2 and l >= 5")
+    G = load_input(spec["input"])
+    print(f"  input {spec['input']}: {len(G)} vertices")
+    same_graph(W, xxer(G), "xxer")
+    kj(G, f"K{k}", f"K{l - 1}", jobs, "input", tmp)
+    print(f"  theorem: G has no K{k} and no independent {l - 1}-set and l >= 5, so the four-copy graph has no "
+          f"K{2 * k - 1} and no independent {l}-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; "
+          f"proofs/XXER4_PROOF.md)")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("graph")
@@ -239,7 +258,7 @@ def main():
     try:
         with tempfile.TemporaryDirectory() as tmp:
             {"hept4": check_hept4, "xsr-clique": check_xsr, "xsr": check_xsr_one_part,
-             "attach": check_attach}[spec["rule"]](
+             "attach": check_attach, "xxer": check_xxer}[spec["rule"]](
                 W, args.a.upper(), args.b.upper(), spec, args.jobs, tmp)
     except Fail as e:
         print(f"  {e}\nresult: INVALID")

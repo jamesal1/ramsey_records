@@ -132,6 +132,7 @@ Witnesses built from smaller graphs by a gluing construction: copies of known gr
 | **R(K4, K21) ≥ 265** | 257 | – | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 |
 | **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
 | **R(K5, K20) ≥ 426** | 424 | – | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 |
+| **R(K7, K20) ≥ 1009** | 933 | – | [`K7_K20_n1008.g6`](graphs/K7_K20_n1008.g6) | [Four copies of the Z252 (4,19)-graph (XXER Theorem 9)](records/K7_K20_n1008.md) | 2026-12-06 |
 | **R(K8, K14) ≥ 835** | 831 | – | [`K8_K14_n834.g6`](graphs/K8_K14_n834.g6) | [Four copies of H204 and three of K6 on a 7-cycle](records/K8_K14_n834.md) | 2026-12-06 |
 | **R(K8, K16) ≥ 891** | 887 | – | [`K8_K16_n890.g6`](graphs/K8_K16_n890.g6) | [Four copies of Tatarevic's (7,8;218) graph and three of K6 on a 7-cycle](records/K8_K16_n890.md) | 2026-12-06 |
 | **R(K8, K22) ≥ 1635** | 1631 | – | [`K8_K22_n1634.g6`](graphs/K8_K22_n1634.g6) | [Four copies of the XXER (7,11;404) graph and three of K6 on a 7-cycle](records/K8_K22_n1634.md) | 2026-12-06 |
@@ -228,7 +229,7 @@ re-checked with `kj-sym` then.
   Cayley connection set, nauty invariants, and the checker results.
 - `verification/`: checker output for each record.
 - `checkers/`: the checkers (`check_glue.py` and `glue_construct.py` for the gluing records).
-- `proofs/`: the lemmas behind the gluing records, written out and in Lean (`Hept4.lean`).
+- `proofs/`: the lemmas behind the gluing records, written out (`HEPT4_PROOF.md`, `XSR_ONE_PART_PROOF.md`, `XXER4_PROOF.md`) and in Lean (`Hept4.lean`).
 - `tools/glue_build.py`: builds a gluing record's witness from its inputs.
 - `verify.py`: re-checks everything.
 - `tools/publish.py`: how records are added and released.

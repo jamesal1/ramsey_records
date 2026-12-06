@@ -5,6 +5,7 @@ records.json (checkers/check_glue.py rebuilds the witness from the same spec and
   python tools/glue_build.py hept4 --input bases/H204c.g6 --clique-size 6 --out /tmp/K8_K14_n834.g6
   python tools/glue_build.py hept4 --input paley:281 --clique-size 7 --out /tmp/K9_K16_n1145.g6
   python tools/glue_build.py xsr-clique --input paley:797 --clique-size 9 --split 4 --out /tmp/K10_K11_n815.g6
+  python tools/glue_build.py xxer --input graphs/K4_K19_n252.g6 --out /tmp/K7_K20_n1008.g6
 
 --input is a graph file (graph6 or 0/1 matrix) or paley:P (the Paley graph on Z_P). The clique is the
 lexicographically first clique of the given size (vertices in increasing order). xsr-clique glues the input G with
@@ -17,7 +18,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "checkers"))
-from glue_construct import complete, hept4, masks_from_edges, paley, xsr
+from glue_construct import complete, hept4, masks_from_edges, paley, xsr, xxer
 from glue_construct import load_input as _load_input  # noqa: E402
 from graph_io import encode_graph6, load_graph  # noqa: E402
 
@@ -57,13 +58,22 @@ def write(F, path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("rule", choices=["hept4", "xsr-clique"])
+    ap.add_argument("rule", choices=["hept4", "xsr-clique", "xxer"])
     ap.add_argument("--input", required=True)
-    ap.add_argument("--clique-size", type=int, required=True)
+    ap.add_argument("--clique-size", type=int)
     ap.add_argument("--split", type=int)
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     G = load_input(a.input)
+    if a.rule == "xxer":
+        F = xxer(G)
+        spec = {"rule": "xxer", "input": a.input}
+        n, e = write(F, a.out)
+        print(json.dumps(spec))
+        print(f"# {n} vertices, {e} edges -> {a.out}", file=sys.stderr)
+        return
+    if a.clique_size is None:
+        sys.exit("--clique-size is required for this rule")
     C = first_clique(G, a.clique_size)
     if a.rule == "hept4":
         F = hept4(G, C)
