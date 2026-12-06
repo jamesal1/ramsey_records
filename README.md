@@ -119,6 +119,7 @@ several cells; it then appears once per cell.
 | **R(K7-e, K8-e) ≥ 126** | 115 | 432 [BZ3] | [`K7e_K8e_n125.g6`](graphs/K7e_K8e_n125.g6) | [Cayley graph on GF(125)+ = Z5^3 (field orbits)](records/K7e_K8e_n125.md) | 2026-11-25 |
 | **R(K7-e, K9) ≥ 193** | 183 | 1053 [BZ3] | [`K7e_K9_n192.g6`](graphs/K7e_K9_n192.g6) | [2-block voltage lift over SmallGroup(96,160)](records/K7e_K9_n192.md) | 2026-11-27 |
 | **R(K7, K13-e) ≥ 509** | 420 | – | [`K7_K13e_n508.g6`](graphs/K7_K13e_n508.g6) | [Circulant on Z508 (multiplier orbits)](records/K7_K13e_n508.md) | 2026-12-02 |
+| **R(K7, K14-e) ≥ 515** | 513 | – | [`K7_K14e_n514.g6`](graphs/K7_K14e_n514.g6) | [Z508 circulant plus six clones of a 6-clique](records/K7_K14e_n514.md) | 2026-12-05 |
 | **R(K8-e, K9) ≥ 257** | 252 | 2293 [BZ3] | [`K8e_K9_n256.g6`](graphs/K8e_K9_n256.g6) | [Cayley graph on SmallGroup(256,5610)](records/K8e_K9_n256.md) | 2026-11-25 |
 
 ## Records from gluing constructions
