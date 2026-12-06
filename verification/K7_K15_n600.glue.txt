@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K7_K15_n600.g6 K7 K15  (run before publication on the same witness, sha256 8b296a1a7de34b3bf5a8c5f5e508f8b6ff69c1a6571ef1df262d748d4d760767; log copied by publish.py add --glue-log)
+check_glue.py w10/K7_K15.g6 K7 K15  rule xxer
+  input graphs/K4_K14_n150.g6: 150 vertices
+  the witness is exactly the construction (600 vertices)
+  input: the graph of record K4_K14_n150 (sha256 matches records.json), which avoids K4 and K14, hence K4 and K14; verified there: checkers/check_kj.py VALID (verification/K4_K14_n150.kj.txt)
+  theorem: G has no K4 and no independent 14-set and l >= 5, so the four-copy graph has no K7 and no independent 15-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; proofs/XXER4_PROOF.md)
+result: VALID

@@ -131,12 +131,19 @@ Witnesses built from smaller graphs by a gluing construction: copies of known gr
 | **R(K4, K20) ≥ 259** | 252 | – | [`K4_K20_n258.g6`](graphs/K4_K20_n258.g6) | [Z252 circulant plus a triangle and three clones](records/K4_K20_n258.md) | 2026-12-03 |
 | **R(K4, K21) ≥ 265** | 257 | – | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 |
 | **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
-| **R(K5, K20) ≥ 426** | 424 | – | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 |
+| **R(K5, K20) ≥ 433** | 424 | – | [`K5_K20_n432.g6`](graphs/K5_K20_n432.g6) | [Four copies of the SmallGroup(108,3) (3,19)-graph (XXER Theorem 9)](records/K5_K20_n432.md) | 2026-12-06 |
+| **R(K7, K15) ≥ 601** | 589 | 12635 [AnM2/AnM3] | [`K7_K15_n600.g6`](graphs/K7_K15_n600.g6) | [Four copies of the 150-vertex (4,14)-graph (XXER Theorem 9)](records/K7_K15_n600.md) | 2026-12-06 |
 | **R(K7, K20) ≥ 1009** | 933 | – | [`K7_K20_n1008.g6`](graphs/K7_K20_n1008.g6) | [Four copies of the Z252 (4,19)-graph (XXER Theorem 9)](records/K7_K20_n1008.md) | 2026-12-06 |
+| **R(K7, K24) ≥ 1277** | 1273 | – | [`K7_K24_n1276.g6`](graphs/K7_K24_n1276.g6) | [Four copies of the 319-vertex (4,23)-graph (XXER Theorem 9)](records/K7_K24_n1276.md) | 2026-12-06 |
+| **R(K7, K25) ≥ 1477** | 1385 | – | [`K7_K25_n1476.g6`](graphs/K7_K25_n1476.g6) | [Four copies of the 369-vertex (4,24)-graph (XXER Theorem 9)](records/K7_K25_n1476.md) | 2026-12-06 |
 | **R(K8, K14) ≥ 835** | 831 | – | [`K8_K14_n834.g6`](graphs/K8_K14_n834.g6) | [Four copies of H204 and three of K6 on a 7-cycle](records/K8_K14_n834.md) | 2026-12-06 |
 | **R(K8, K16) ≥ 891** | 887 | – | [`K8_K16_n890.g6`](graphs/K8_K16_n890.g6) | [Four copies of Tatarevic's (7,8;218) graph and three of K6 on a 7-cycle](records/K8_K16_n890.md) | 2026-12-06 |
 | **R(K8, K22) ≥ 1635** | 1631 | – | [`K8_K22_n1634.g6`](graphs/K8_K22_n1634.g6) | [Four copies of the XXER (7,11;404) graph and three of K6 on a 7-cycle](records/K8_K22_n1634.md) | 2026-12-06 |
+| **R(K9, K13) ≥ 897** | 873 | 64864 [HW+] | [`K9_K13_n896.g6`](graphs/K9_K13_n896.g6) | [Four copies of the Z16 x Z2 x Z7 (5,12)-graph (XXER Theorem 9)](records/K9_K13_n896.md) | 2026-12-06 |
+| **R(K9, K14) ≥ 953** | 929 | – | [`K9_K14_n952.g6`](graphs/K9_K14_n952.g6) | [Four copies of the D119 (5,13)-graph (XXER Theorem 9)](records/K9_K14_n952.md) | 2026-12-06 |
 | **R(K9, K16) ≥ 1146** | 1141 | – | [`K9_K16_n1145.g6`](graphs/K9_K16_n1145.g6) | [Four copies of Paley Q281 and three of K7 on a 7-cycle](records/K9_K16_n1145.md) | 2026-12-06 |
+| **R(K9, K20) ≥ 1681** | 1641 | – | [`K9_K20_n1680.g6`](graphs/K9_K20_n1680.g6) | [Four copies of the Z420 (5,19)-graph (XXER Theorem 9)](records/K9_K20_n1680.md) | 2026-12-06 |
+| **R(K9, K24) ≥ 2441** | 2105 | – | [`K9_K24_n2440.g6`](graphs/K9_K24_n2440.g6) | [Four copies of the Z610 (5,23)-graph (XXER Theorem 9)](records/K9_K24_n2440.md) | 2026-12-06 |
 | **R(K10, K12) ≥ 857** | 856 | 81123 [HW+] | [`K10_K12_n856.g6`](graphs/K10_K12_n856.g6) | [Paley Q797 glued to a 35-vertex (10,3)-graph over a 24-vertex common part](records/K10_K12_n856.md) | 2026-12-06 |
 | **R(K10, K14) ≥ 1029** | 1023 | – | [`K10_K14_n1028.g6`](graphs/K10_K14_n1028.g6) | [Four copies of Kuznetsov's Z251 circulant (complement) and three of K8 on a 7-cycle](records/K10_K14_n1028.md) | 2026-12-06 |
 | **R(K10, K16) ≥ 1337** | 1331 | – | [`K10_K16_n1336.g6`](graphs/K10_K16_n1336.g6) | [Four copies of Kuznetsov's Z328 circulant and three of K8 on a 7-cycle](records/K10_K16_n1336.md) | 2026-12-06 |

@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K9_K14_n952.g6 K9 K14  (run before publication on the same witness, sha256 035bc1e847d35d8ea446a2fcb43f3fe82f90cf1cba72444df0d311c416e1de9f; log copied by publish.py add --glue-log)
+check_glue.py w10/K9_K14.g6 K9 K14  rule xxer
+  input graphs/K5_K13_n238.g6: 238 vertices
+  the witness is exactly the construction (952 vertices)
+  input: the graph of record K5_K13_n238 (sha256 matches records.json), which avoids K5 and K13, hence K5 and K13; verified there: checkers/check_kj.py --auts VALID (verification/K5_K13_n238.kj-sym.txt)
+  theorem: G has no K5 and no independent 13-set and l >= 5, so the four-copy graph has no K9 and no independent 14-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; proofs/XXER4_PROOF.md)
+result: VALID

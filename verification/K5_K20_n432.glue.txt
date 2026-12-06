@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K5_K20_n432.g6 K5 K20  (run before publication on the same witness, sha256 bf10c63dc3d5cfc007c9d8eb2034e5879c06e729b0d746c260524d8c7b183c4f; log copied by publish.py add --glue-log)
+check_glue.py w10/K5_K20.g6 K5 K20  rule xxer
+  input graphs/K3_K19_n108.g6: 108 vertices
+  the witness is exactly the construction (432 vertices)
+  input: the graph of record K3_K19_n108 (sha256 matches records.json), which avoids K3 and K19, hence K3 and K19; verified there: checkers/check_kj.py --auts VALID (verification/K3_K19_n108.kj-sym.txt)
+  theorem: G has no K3 and no independent 19-set and l >= 5, so the four-copy graph has no K5 and no independent 20-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; proofs/XXER4_PROOF.md)
+result: VALID

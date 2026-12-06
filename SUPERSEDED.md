@@ -36,6 +36,7 @@ Each row links to the earlier witness, its discovery, and the record that first 
 | R(K5-e, K20-e) ≥ 253 | 219 | [`K5e_K20e_n252.g6`](graphs/K5e_K20e_n252.g6) | [Cayley graph on SmallGroup(252,29)](records/K5e_K20e_n252.md) | 2026-11-27 | [R(K4, K19) ≥ 253](records/K4_K19_n252.md) |
 | R(K5, K6-e) ≥ 45 | 43 | [`K5_K6e_n44.g6`](graphs/K5_K6e_n44.g6) | [Vertex ladder with tabu repair from an earlier graph](records/K5_K6e_n44.md) | 2026-12-03 | [≥ 49](records/K5_K6e_n48.md) |
 | R(K5, K13) ≥ 238 | 233 | [`K5_K13_n237.g6`](graphs/K5_K13_n237.g6) | [3-block circulant on Z79 (cubic classes)](records/K5_K13_n237.md) | 2026-11-25 | [≥ 239](records/K5_K13_n238.md) |
+| R(K5, K20) ≥ 426 | 424 | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 | [≥ 433](records/K5_K20_n432.md) |
 | R(K5, K21) ≥ 448 | 445 | [`K5_K21_n447.g6`](graphs/K5_K21_n447.g6) | [SAT gluing (384 + 42 + 21 vertices)](records/K5_K21_n447.md) | 2026-11-27 | [≥ 449](records/K5_K21_n448.md) |
 | R(K5, K23) ≥ 561 | 521 | [`K5_K23_n560.g6`](graphs/K5_K23_n560.g6) | [SAT gluing (224 + 224 + 112 vertices)](records/K5_K23_n560.md) | 2026-11-27 | [≥ 611](records/K5_K23_n610.md) |
 | R(K6-e, K7-e) ≥ 70 | 66 | [`K6e_K7e_n69.g6`](graphs/K6e_K7e_n69.g6) | [SAT ladder from a 68-vertex VO64 + 4 graph](records/K6e_K7e_n69.md) | 2026-11-20 | [≥ 71](records/K6e_K7e_n70.md) |

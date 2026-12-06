@@ -7,7 +7,8 @@ A gluing-based witness is built by a proved construction from smaller input grap
   2. for rules with a fixed vertex order (hept4, xsr-clique), rebuilds the witness and requires it to be identical, edge
      for edge; for clique attachments (attach) it checks the witness's structure vertex by vertex;
   3. checks every hypothesis of the theorem on the inputs with check_kj.py (kcheck.c / jcheck.c), using the inputs'
-     automorphisms (nauty) when available;
+     automorphisms (nauty) when available; for the xxer rule an input that is the graph file of a record in this
+     repository (hash matching records.json, verified there with check_kj.py or check_thin.c) is not searched again;
   4. reports VALID only if all of that holds. The conclusion then follows from the theorem named in the output:
        hept4       four copies of H plus three copies of a clique on the 7-cycle: R(k+1, 2p) > 4|H| + 3|C|
                    (Lean: proofs/Hept4.lean, HeptGlue.ramsey_hept; written proof proofs/HEPT4_PROOF.md)
@@ -75,6 +76,50 @@ def kj(A, a, b, jobs, label, tmp):
     print(f"  {label}: check_kj.py {a} {b}: {tail}")
     if r.returncode != 0 or "result: VALID" not in r.stdout:
         raise Fail(f"{label} is not a ({a}, {b})-graph:\n{r.stdout[-2000:]}{r.stderr[-2000:]}")
+
+
+def rank(spec):
+    kind, size = parse_forbidden(spec)
+    return 2 * int(size) - (1 if kind == "J" else 0)
+
+
+def input_record(path, a, b):
+    """If PATH is the graph file of a record in this repository that already proves the input is an (a, b)-graph,
+    return that record. Conditions: the file's sha256 matches records.json; the record's cell implies (a, b) (it avoids
+    subgraphs of a and of b); and its own verification, run with check_kj.py or check_thin.c, was VALID. Records
+    checked only with the retired check.c are not reused."""
+    import hashlib
+    try:
+        records = json.load(open(os.path.join(ROOT, "records.json")))
+    except OSError:
+        return None
+    full = os.path.join(ROOT, path)
+    if not os.path.exists(full):
+        return None
+    digest = hashlib.sha256(open(full, "rb").read()).hexdigest()
+    for r in records:
+        f = r["files"]["graph6"]
+        if f["path"] != path or f["sha256"] != digest:
+            continue
+        if rank(r["g_avoids"]) > rank(a) or rank(r["complement_avoids"]) > rank(b):
+            return None
+        ver = r.get("verification") or []
+        if ver and all(v["result"] == "VALID" for v in ver) and any(
+                v["checker"].startswith(("checkers/check_kj.py", "checkers/check_thin.c")) for v in ver):
+            return r
+    return None
+
+
+def kj_input(spec_input, G, a, b, jobs, label, tmp):
+    """The input hypothesis: G is an (a, b)-graph. Reuses a published record's verification when the input is that
+    record's graph file; otherwise runs check_kj.py."""
+    r = input_record(spec_input, a, b)
+    if r is not None:
+        logs = ", ".join(f"{v['checker']} {v['result']} ({v['log']})" for v in r["verification"])
+        print(f"  {label}: the graph of record {r['id']} (sha256 matches records.json), which avoids "
+              f"{r['g_avoids']} and {r['complement_avoids']}, hence {a} and {b}; verified there: {logs}")
+        return
+    kj(G, a, b, jobs, label, tmp)
 
 
 def same_graph(W, F, what):
@@ -237,7 +282,7 @@ def check_xxer(W, a, b, spec, jobs, tmp):
     G = load_input(spec["input"])
     print(f"  input {spec['input']}: {len(G)} vertices")
     same_graph(W, xxer(G), "xxer")
-    kj(G, f"K{k}", f"K{l - 1}", jobs, "input", tmp)
+    kj_input(spec["input"], G, f"K{k}", f"K{l - 1}", jobs, "input", tmp)
     print(f"  theorem: G has no K{k} and no independent {l - 1}-set and l >= 5, so the four-copy graph has no "
           f"K{2 * k - 1} and no independent {l}-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; "
           f"proofs/XXER4_PROOF.md)")

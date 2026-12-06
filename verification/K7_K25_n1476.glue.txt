@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K7_K25_n1476.g6 K7 K25  (run before publication on the same witness, sha256 4ea432dbf9df6c31937b1dfca7b337f4bc69d39fbc882f856080fd29679bedb1; log copied by publish.py add --glue-log)
+check_glue.py w10/K7_K25.g6 K7 K25  rule xxer
+  input graphs/K4_K24_n369.g6: 369 vertices
+  the witness is exactly the construction (1476 vertices)
+  input: the graph of record K4_K24_n369 (sha256 matches records.json), which avoids K4 and K24, hence K4 and K24; verified there: checkers/check_thin.c VALID (verification/K4_K24_n369.thin.txt)
+  theorem: G has no K4 and no independent 24-set and l >= 5, so the four-copy graph has no K7 and no independent 25-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; proofs/XXER4_PROOF.md)
+result: VALID

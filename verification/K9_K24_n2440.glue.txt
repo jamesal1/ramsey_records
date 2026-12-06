@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K9_K24_n2440.g6 K9 K24  (run before publication on the same witness, sha256 3409cfa77d03f6989da259c56fc0ae5321a1b825d1683d02db12b60c92039c4f; log copied by publish.py add --glue-log)
+check_glue.py w10/K9_K24.g6 K9 K24  rule xxer
+  input graphs/K5_K23_n610.g6: 610 vertices
+  the witness is exactly the construction (2440 vertices)
+  input: the graph of record K5_K23_n610 (sha256 matches records.json), which avoids K5 and K23, hence K5 and K23; verified there: checkers/check_kj.py --auts VALID (verification/K5_K23_n610.kj-sym.txt)
+  theorem: G has no K5 and no independent 23-set and l >= 5, so the four-copy graph has no K9 and no independent 24-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; proofs/XXER4_PROOF.md)
+result: VALID
