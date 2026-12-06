@@ -28,6 +28,8 @@ several cells; it then appears once per cell.
 | **R(K3, K31) ≥ 211** | 210 | – | [`K3_K31_n210.g6`](graphs/K3_K31_n210.g6) | [Cayley graph on SmallGroup(210,2)](records/K3_K31_n210.md) | 2026-12-01 |
 | **R(K3, K32) ≥ 221** | 219 | – | [`K3_K32_n220.g6`](graphs/K3_K32_n220.g6) | [Cayley graph on SmallGroup(220,1)](records/K3_K32_n220.md) | 2026-12-01 |
 | **R(K3, K34) ≥ 241** | 239 | – | [`K3_K34_n240.g6`](graphs/K3_K34_n240.g6) | [Cayley graph on SmallGroup(240,105)](records/K3_K34_n240.md) | 2026-12-01 |
+| **R(K3, K37) ≥ 273** | 272 | – | [`K3_K37_n272.g6`](graphs/K3_K37_n272.g6) | [Cayley graph on SmallGroup(272,50)](records/K3_K37_n272.md) | 2026-12-06 |
+| **R(K3, K39) ≥ 295** | 294 | – | [`K3_K39_n294.g6`](graphs/K3_K39_n294.g6) | [Cayley graph on SmallGroup(294,8)](records/K3_K39_n294.md) | 2026-12-06 |
 | **R(K4, K14) ≥ 151** | 148 | 307 [AnM2/AnM3] | [`K4_K14_n150.g6`](graphs/K4_K14_n150.g6) | [Tabu search (AlphaEvolve's R(4,13) method)](records/K4_K14_n150.md) | 2026-12-05 |
 | **R(K4, K19) ≥ 253** | 219 | – | [`K4_K19_n252.g6`](graphs/K4_K19_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K19_n252.md) | 2026-12-02 |
 | **R(K4, K24) ≥ 370** | 324 | – | [`K4_K24_n369.g6`](graphs/K4_K24_n369.g6) | [Lindsay–Cain Z457 quartic-residue graph minus 88 vertices](records/K4_K24_n369.md) | 2026-12-05 |
