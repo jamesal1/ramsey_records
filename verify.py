@@ -77,11 +77,15 @@ def check_record(rec, checkers, say=print):
     for cl in claims:
         if cl["lower_bound"] != n + 1:
             errors.append(f"{cl['cell']}: lower_bound {cl['lower_bound']} != vertices + 1")
-        for c in checkers:
+        # gluing-based records rest on a proved lemma: check its hypotheses only (checkers/check_glue.py)
+        for c in (["glue"] if rec.get("construction") and checkers else checkers):
             if c == "thin" and not (ext and ext.get("base_vertices_deleted")):
                 continue  # only for witnesses cut from a base graph
+            if c == "glue" and not rec.get("construction"):
+                continue  # only for gluing-based records
             status, out = run_checker(c, path(rec["files"]["graph6"]["path"]), cl["g_avoids"], cl["complement_avoids"],
-                                      base=ext and path(ext["base"]), deleted=ext and ext.get("base_vertices_deleted"))
+                                      base=ext and path(ext["base"]), deleted=ext and ext.get("base_vertices_deleted"),
+                                      construction=rec.get("construction"))
             say(f"    {c:9s} {status}  {cl['cell']}")
             if status != "VALID":
                 errors.append(f"{c} on {cl['cell']}: {status}\n{out}")

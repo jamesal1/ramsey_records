@@ -14,5 +14,21 @@
   "bases/LinCa_Z313_quartic.g6": {
     "source": "https://arxiv.org/abs/1510.06102",
     "sha256": "be70bfb80c76c0d0a79d8acbdde7c264bf750f439e2bf6f7b85a2c2990a457e2"
+  },
+  "bases/H204c.g6": {
+    "source": "complement of Mathon's (7,7;204) graph [Math]; file from github.com/8rulerstar/ramsey-lower-bounds (B. Jang, CC BY 4.0)",
+    "sha256": "8773d085853d32534ffac3cfc63670ab350ac6eea7c5b69e547fd540b9d1b8c3"
+  },
+  "bases/Tatarevic_R78_n218.g6": {
+    "source": "M. Tatarevic, github.com/milostatarevic/ramsey-numbers graphs/g78.218 (commit f3e9b7009f78ce24ddbc140df5141725bb85a7fa), colour-0 graph, as redistributed in github.com/daniel-munro/leaps-in-bounds certificates/ramsey/ramsey-7-8-lower-219.g6 (MIT)",
+    "sha256": "02652ec474721daa3af4eb741809d7b61cfa15c7eb0ff7a0cd31c26b7c9c5859"
+  },
+  "bases/AE_R9_11_n616.g6": {
+    "source": "AlphaEvolve witness for R(9,11) >= 617, github.com/google-research/ramsey_number_bounds (improved_bounds, Apache 2.0)",
+    "sha256": "34f0985fc0f9659af1387ac4e8878d33021bc4c1e1931d64bcc7147c8b974986"
+  },
+  "bases/R10_3_n35_xsr.g6": {
+    "source": "found for the R(10,12) >= 857 record of this repository (2026-12-06): a 35-vertex graph with no K10 and no independent 3-set containing the 24-vertex common part M (vertices 0-23, M's vertex i = Paley Q797 vertex embG[i]); found by SAT (CaDiCaL), checked by checkers/check_glue.py",
+    "sha256": "4412844d68637b9b886494c76a1c8f9dce0ea5933a88fb08cf7dd96ef4aa0bd3"
   }
 }

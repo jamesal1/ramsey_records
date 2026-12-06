@@ -144,20 +144,46 @@ def bounds_args(args):
     return out
 
 
-def run_all_checkers(names, g6_path, a, b, log_stem, prior=None, base=None, deleted=None):
+def reuse_glue_log(path, g6_path, a, b, log_stem, construction, n):
+    """Take an earlier checkers/check_glue.py log of this exact witness and construction instead of running the
+    check again (the input check of a big input graph can take hours). The log must end VALID, name the same input
+    and report that the witness is exactly the construction with n vertices."""
+    out = open(path).read()
+    lines = out.strip().splitlines()
+    if not lines or lines[-1].strip() != "result: VALID":
+        sys.exit(f"{path}: the glue log does not end with 'result: VALID'")
+    for need in (f"input {construction['input']}:", f"the witness is exactly the construction ({n} vertices)"):
+        if need not in out:
+            sys.exit(f"{path}: the glue log does not contain {need!r}")
+    log = os.path.join(ROOT, "verification", f"{log_stem}.glue.txt")
+    date = datetime.date.fromtimestamp(os.path.getmtime(path)).isoformat()
+    with open(log, "w") as f:
+        f.write(f"# {date}  {CHECKERS['glue'][0]} {rel(g6_path)} {a} {b}  (run before publication on the same "
+                f"witness, sha256 {sha256_file(g6_path)}; log copied by publish.py add --glue-log)\n{out}")
+    print(f"  glue      VALID  ({rel(log)}, reused)")
+    return [{"checker": CHECKERS["glue"][0], "result": "VALID", "log": rel(log), "date": date}], [], False
+
+
+def run_all_checkers(names, g6_path, a, b, log_stem, prior=None, base=None, deleted=None, construction=None):
     unknown = set(names) - set(CHECKERS)
     if unknown:
         sys.exit(f"unknown checkers: {sorted(unknown)}")
+    if construction:
+        # Gluing-based records rest on a proved lemma: only its hypotheses are checked (checkers/check_glue.py checks
+        # the inputs and that the witness is the lemma's construction), never the whole graph.
+        names = ["glue"]
     available = [c for c in names if checker_available(c)]
     skipped = [c for c in names if c not in available]
-    if len(available) + (1 if prior else 0) < 2:
+    if construction and available != ["glue"]:
+        sys.exit("the glue checker is not available on this machine")
+    if not construction and len(available) + (1 if prior else 0) < 2:
         sys.exit(f"need at least two independent checkers (a --prior-verification counts as one), "
                  f"have {available} (unavailable: {skipped})")
     today = datetime.date.today().isoformat()
     os.makedirs(os.path.join(ROOT, "verification"), exist_ok=True)
     results, failed = [], False
     for c in available:
-        status, out = run_checker(c, g6_path, a, b, base=base, deleted=deleted)
+        status, out = run_checker(c, g6_path, a, b, base=base, deleted=deleted, construction=construction)
         log = os.path.join(ROOT, "verification", f"{log_stem}.{c}.txt")
         with open(log, "w") as f:
             f.write(f"# {today}  {CHECKERS[c][0]} {rel(g6_path)} {a} {b}\n{out}")
@@ -224,8 +250,15 @@ def cmd_add(args):
         src = next((r for r in records if r["id"] == args.base_record), None)
         base_for_check = src and os.path.join(ROOT, src["files"]["graph6"]["path"])
     deleted_for_check = [int(x) for x in args.base_deleted.split(",")] if args.base_deleted else None
-    results, skipped, failed = run_all_checkers(names, g6_path, a, b, rid, args.prior_verification,
-                                                base=base_for_check, deleted=deleted_for_check)
+    construction = json.loads(args.construction) if args.construction else None
+    if args.glue_log:
+        if not construction:
+            sys.exit("--glue-log needs --construction")
+        results, skipped, failed = reuse_glue_log(args.glue_log, g6_path, a, b, rid, construction, n)
+    else:
+        results, skipped, failed = run_all_checkers(names, g6_path, a, b, rid, args.prior_verification,
+                                                    base=base_for_check, deleted=deleted_for_check,
+                                                    construction=construction)
     if failed:
         for p in (g6_path, mat_path):
             os.remove(p)
@@ -258,6 +291,10 @@ def cmd_add(args):
     rec["verification"] = results
     if args.prior_verification:
         rec["prior_verification"] = args.prior_verification
+    if construction:
+        rec["construction"] = construction
+    if args.section:
+        rec["section"] = args.section
     if skipped:
         rec["verification_skipped"] = [CHECKERS[c][0] for c in skipped]
 
@@ -399,12 +436,22 @@ def witness_link(rec, from_dir=""):
     return link(f"`{os.path.basename(p)}`", p, from_dir)
 
 
+GLUING_INTRO = ("Witnesses built from smaller graphs by a gluing construction: copies of known graphs, or a small "
+                "gadget, joined by a fixed rule. Each page names the lemma that proves the construction and the input "
+                "graphs. These records rest on the lemma, not on a search of the whole graph: `checkers/check_glue.py` "
+                "checks the lemma's hypotheses (the inputs, with `kcheck.c`/`jcheck.c`, and the clique it uses) and that "
+                "the witness is exactly the lemma's construction. Records added before this section existed were "
+                "checked directly when they were added. Cells where B. Jang (github.com/8rulerstar/ramsey-lower-bounds) "
+                "already claims a gluing record are left out.")
+
+
 def write_record_tables(records):
     rows = sorted(all_claims(records), key=lambda rc: (cell_key(rc[1]), -rc[1]["lower_bound"], rc[0]["found"]))
     header = ["| Bound | Before | Upper bound | Witness | How it was found | Found |",
               "|---|---|---|---|---|---|"]
     classical = header.copy()
     near_complete = header.copy()
+    gluing = header.copy()
     old = ["| Bound | Before | Witness | How it was found | Found | Superseded by |",
            "|---|---|---|---|---|---|"]
     ids = {r["id"]: r for r in records}
@@ -420,11 +467,12 @@ def write_record_tables(records):
         else:
             g, _ = parse_forbidden(c["g_avoids"])
             h, _ = parse_forbidden(c["complement_avoids"])
-            table = classical if g == h == "K" else near_complete
+            table = gluing if r.get("section") == "gluing" else classical if g == h == "K" else near_complete
             table.append(f"| {b} | {c['previous_lower_bound']} | {upper_text(c)} | {witness_link(r)} | {how} "
                          f"| {r['found']} |")
     tables = "\n\n".join(("## Classical Ramsey number records", "\n".join(classical),
-                         "## Records involving K − e", "\n".join(near_complete)))
+                         "## Records involving K − e", "\n".join(near_complete),
+                         "## Records from gluing constructions", GLUING_INTRO, "\n".join(gluing)))
     text = open(README).read()
     if TABLE_START not in text or TABLE_END not in text:
         sys.exit(f"README.md is missing the {TABLE_START} / {TABLE_END} markers")
@@ -526,9 +574,16 @@ def page_tail(rec):
         if c.get("prior_verification"):
             lines.append(f"| {c['cell']} ≥ {c['lower_bound']} | before publication | VALID | {c['prior_verification']} |")
     g6 = rec["files"]["graph6"]["path"]
-    lines += ["", "```bash", "cc -O2 -o check checkers/check.c"]
-    for c in claims_of(rec):
-        lines.append(f"./check {g6} {c['g_avoids']} {c['complement_avoids']}")
+    if rec.get("construction"):
+        spec = json.dumps(rec["construction"])
+        lines += ["", "This record rests on a proved lemma (see above); the check covers the lemma's hypotheses and that "
+                  "the witness is its construction, not the whole graph.", "", "```bash"]
+        for c in claims_of(rec):
+            lines.append(f"python checkers/check_glue.py {g6} {c['g_avoids']} {c['complement_avoids']} --spec '{spec}'")
+    else:
+        lines += ["", "```bash", "cc -O2 -o check checkers/check.c"]
+        for c in claims_of(rec):
+            lines.append(f"./check {g6} {c['g_avoids']} {c['complement_avoids']}")
     lines += ["```", "", f"SHA-256 of `{os.path.basename(g6)}`: `{rec['files']['graph6']['sha256']}`"]
     return "\n".join(lines)
 
@@ -583,7 +638,7 @@ def cmd_add_checker(args):
             ext = r.get("extends") or {}
             status, out = run_checker(args.checker, g6, c["g_avoids"], c["complement_avoids"],
                                       base=ext.get("base") and os.path.join(ROOT, ext["base"]),
-                                      deleted=ext.get("base_vertices_deleted"))
+                                      deleted=ext.get("base_vertices_deleted"), construction=r.get("construction"))
             log = os.path.join(ROOT, "verification", f"{stem}.{args.checker}.txt")
             with open(log, "w") as f:
                 f.write(f"# {today}  {name} {rel(g6)} {c['g_avoids']} {c['complement_avoids']}\n{out}")
@@ -600,6 +655,22 @@ def cmd_add_checker(args):
     write_outputs(records)
     if failed:
         sys.exit(f"{name} did NOT confirm every record; see verification/")
+
+
+def cmd_set_section(args):
+    with records_lock():
+        records = load_records()
+        ids = {r["id"]: r for r in records}
+        for rid in args.ids:
+            if rid not in ids:
+                sys.exit(f"no record {rid}")
+            if args.section == "main":
+                ids[rid].pop("section", None)
+            else:
+                ids[rid]["section"] = args.section
+        save_records(records)
+    write_outputs(records)
+    print(f"{len(args.ids)} record(s) moved to section {args.section}")
 
 
 def cmd_readme(_args):
@@ -675,6 +746,10 @@ def main():
     p.add_argument("--cayley-group", help="abelian group as moduli, e.g. 16,2,7: store and check the connection set")
     p.add_argument("--structure", help="one sentence on the graph's structure for its page")
     p.add_argument("--second-witness", action="store_true", help="another witness for an existing bound")
+    p.add_argument("--construction", help="gluing construction spec (JSON) for the glue checker, stored in records.json")
+    p.add_argument("--section", choices=["gluing"], help="README section (default: by cell type)")
+    p.add_argument("--glue-log", help="an earlier checkers/check_glue.py log of this witness and construction, "
+                   "reused instead of running the glue checker again")
     p.set_defaults(func=cmd_add)
     p = sub.add_parser("claim", help="record another cell an existing witness proves")
     p.add_argument("id", help="record id")
@@ -687,6 +762,10 @@ def main():
     p.add_argument("checker", help="one of: " + ",".join(CHECKERS))
     p.add_argument("ids", nargs="*", help="record ids (default: all)")
     p.set_defaults(func=cmd_add_checker)
+    p = sub.add_parser("set-section", help="move records to a README section ('gluing', or 'main' for the default)")
+    p.add_argument("section", choices=["gluing", "main"])
+    p.add_argument("ids", nargs="+")
+    p.set_defaults(func=cmd_set_section)
     sub.add_parser("readme", help="regenerate the README tables, archive, and record pages").set_defaults(func=cmd_readme)
     sub.add_parser("release-check", help="check the repository is ready to tag").set_defaults(func=cmd_release_check)
     args = ap.parse_args()

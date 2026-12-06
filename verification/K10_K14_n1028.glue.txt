@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K10_K14_n1028.g6 K10 K14  (run before publication on the same witness, sha256 bb385bfa259955140ef4c4c6c8b85e7e8b0b94590350fe4089d79c11eddedd68; log copied by publish.py add --glue-log)
+check_glue.py w/K10_K14.g6 K10 K14  rule hept4
+  input complement:circulant:251:4,6,7,9,11,12,13,14,15,16,17,19,23,24,25,26,27,28,29,32,33,37,39,40,42,46,47,50,51,52,53,54,55,56,60,62,63,64,65,66,67,68,70,72,73,75,83,85,86,87,88,90,91,93,95,96,98: 251 vertices, clique of size 8
+  the witness is exactly the construction (1028 vertices)
+  input: check_kj.py K9 K7: result: VALID
+  theorem: H has no K9 and no independent 7-set and C is a clique, so the glued graph has no K10 and no independent 14-set (Lean HeptGlue.glued_cliqueFree, HeptGlue.glued_indep)
+result: VALID

@@ -146,6 +146,9 @@ CHECKERS = {
     "c-sym": ("checkers/check.c --auts", _c_binary),
     # graphs that are a circulant base minus a vertex set: base symmetry, nonedge-orbit enumeration (needs the base)
     "thin": ("checkers/check_thin.c", _thin_binary),
+    # gluing-based records: rebuild the witness from its inputs, check the inputs, cite the construction's theorem
+    "glue": ("checkers/check_glue.py", lambda: _kj_cmd() and [sys.executable, os.path.join(ROOT, "checkers", "check_glue.py"),
+                                                              "--jobs", os.environ.get("RAMSEY_CHECK_JOBS", "4")]),
     "networkx": ("checkers/check_networkx.py", lambda: [sys.executable, os.path.join(ROOT, "checkers", "check_networkx.py")]),
     "sage": ("checkers/check_sage.py", lambda: _sage_cmd() + [os.path.join(ROOT, "checkers", "check_sage.py")]),
 }
@@ -154,6 +157,8 @@ CHECKERS = {
 def checker_available(name):
     if name in ("kj", "kj-sym", "kj-base"):
         return shutil.which(os.environ.get("CC", "cc")) is not None and (name == "kj" or _dreadnaut() is not None)
+    if name == "glue":
+        return shutil.which(os.environ.get("CC", "cc")) is not None
     if name in ("c", "thin"):
         return shutil.which(os.environ.get("CC", "cc")) is not None
     if name == "c-sym":
@@ -173,10 +178,15 @@ def checker_available(name):
     return False
 
 
-def run_checker(name, graph_path, g_avoids, c_avoids, timeout=None, base=None, deleted=None):
+def run_checker(name, graph_path, g_avoids, c_avoids, timeout=None, base=None, deleted=None, construction=None):
     """Run one checker. Returns (status, output) with status 'VALID', 'INVALID' or 'ERROR'.
-    The "thin" checker also needs the base graph the witness was cut from and the deleted base vertices."""
+    The "thin" checker also needs the base graph the witness was cut from and the deleted base vertices; the "glue"
+    checker needs the record's construction spec."""
     cmd = CHECKERS[name][1]() + [rel(graph_path), g_avoids, c_avoids]
+    if name == "glue":
+        if not construction:
+            return "ERROR", "the glue checker needs the record's construction spec"
+        cmd += ["--spec", json.dumps(construction)]
     if name in ("c-sym", "kj-sym"):
         cmd += ["--auts", automorphism_file(graph_path)]
     if name == "kj-base":

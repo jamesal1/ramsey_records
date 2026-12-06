@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K10_K22_n2488.g6 K10 K22  (run before publication on the same witness, sha256 a9a037d996291d53c8e713a27ace64eae0f38b829e6e19badd178198de4df7de; log copied by publish.py add --glue-log)
+check_glue.py w/K10_K22.g6 K10 K22  rule hept4
+  input bases/AE_R9_11_n616.g6: 616 vertices, clique of size 8
+  the witness is exactly the construction (2488 vertices)
+  input: check_kj.py K9 K11: result: VALID
+  theorem: H has no K9 and no independent 11-set and C is a clique, so the glued graph has no K10 and no independent 22-set (Lean HeptGlue.glued_cliqueFree, HeptGlue.glued_indep)
+result: VALID

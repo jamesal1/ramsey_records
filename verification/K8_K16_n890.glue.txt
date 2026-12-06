@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K8_K16_n890.g6 K8 K16  (run before publication on the same witness, sha256 4ebd370a2cdf5566011638333debf51dc643992b60f1203759ea0984d78989c0; log copied by publish.py add --glue-log)
+check_glue.py w/K8_K16.g6 K8 K16  rule hept4
+  input bases/Tatarevic_R78_n218.g6: 218 vertices, clique of size 6
+  the witness is exactly the construction (890 vertices)
+  input: check_kj.py K7 K8: result: VALID
+  theorem: H has no K7 and no independent 8-set and C is a clique, so the glued graph has no K8 and no independent 16-set (Lean HeptGlue.glued_cliqueFree, HeptGlue.glued_indep)
+result: VALID

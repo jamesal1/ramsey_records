@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K10_K18_n2280.g6 K10 K18  (run before publication on the same witness, sha256 4e88e9fdde7f07ffefcf334ef07dc08d652279b7503f3a134a84b8a163524d96; log copied by publish.py add --glue-log)
+check_glue.py w/K10_K18.g6 K10 K18  rule hept4
+  input mathon:281: 564 vertices, clique of size 8
+  the witness is exactly the construction (2280 vertices)
+  input: check_kj.py K9 K9: result: VALID
+  theorem: H has no K9 and no independent 9-set and C is a clique, so the glued graph has no K10 and no independent 18-set (Lean HeptGlue.glued_cliqueFree, HeptGlue.glued_indep)
+result: VALID

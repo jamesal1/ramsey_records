@@ -1,0 +1,7 @@
+# 2026-12-06  checkers/check_glue.py graphs/K8_K14_n834.g6 K8 K14
+check_glue.py graphs/K8_K14_n834.g6 K8 K14  rule hept4
+  input bases/H204c.g6: 204 vertices, clique of size 6
+  the witness is exactly the construction (834 vertices)
+  input: check_kj.py K7 K7: result: VALID
+  theorem: H has no K7 and no independent 7-set and C is a clique, so the glued graph has no K8 and no independent 14-set (Lean HeptGlue.glued_cliqueFree, HeptGlue.glued_indep)
+result: VALID

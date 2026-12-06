@@ -30,16 +30,12 @@ several cells; it then appears once per cell.
 | **R(K3, K34) ≥ 241** | 239 | – | [`K3_K34_n240.g6`](graphs/K3_K34_n240.g6) | [Cayley graph on SmallGroup(240,105)](records/K3_K34_n240.md) | 2026-12-01 |
 | **R(K4, K14) ≥ 150** | 148 | 307 [AnM2/AnM3] | [`K4_K14_n149.g6`](graphs/K4_K14_n149.g6) | [Vertex ladder from the Z127 cubic-residue graph (AlphaEvolve's R(4,15) method)](records/K4_K14_n149.md) | 2026-12-04 |
 | **R(K4, K19) ≥ 253** | 219 | – | [`K4_K19_n252.g6`](graphs/K4_K19_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K19_n252.md) | 2026-12-02 |
-| **R(K4, K20) ≥ 259** | 252 | – | [`K4_K20_n258.g6`](graphs/K4_K20_n258.g6) | [Z252 circulant plus a triangle and three clones](records/K4_K20_n258.md) | 2026-12-03 |
-| **R(K4, K21) ≥ 265** | 257 | – | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 |
-| **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
 | **R(K4, K24) ≥ 369** | 324 | – | [`K4_K24_n368.g6`](graphs/K4_K24_n368.g6) | [Lindsay–Cain Z457 quartic-residue graph minus 89 vertices](records/K4_K24_n368.md) | 2026-11-28 |
 | **R(K5, K12) ≥ 225** | 203 | 672 [AnM3/AnM4] | [`K5_K12_n224.g6`](graphs/K5_K12_n224.g6) | [Cayley graph on Z16 × Z2 × Z7 (multiplier orbits)](records/K5_K12_n224.md) | 2026-11-24 |
 | **R(K5, K13) ≥ 239** | 233 | 860 [AnM3/AnM4] | [`K5_K13_n238.g6`](graphs/K5_K13_n238.g6) | [Cayley graph on the dihedral group D119](records/K5_K13_n238.md) | 2026-12-02 |
 | **R(K5, K15) ≥ 287** | 283 | 1341 [AnM3/AnM4] | [`K5_K15_n286.g6`](graphs/K5_K15_n286.g6) | [Circulant on Z286 (multiplier orbits)](records/K5_K15_n286.md) | 2026-11-27 |
 | **R(K5, K16) ≥ 313** | 293 | – | [`K5_K16_n312.g6`](graphs/K5_K16_n312.g6) | [Circulant on Z312 (multiplier orbits)](records/K5_K16_n312.md) | 2026-11-27 |
 | **R(K5, K19) ≥ 421** | 411 | – | [`K5_K19_n420.g6`](graphs/K5_K19_n420.g6) | [Circulant on Z420 (multiplier orbits)](records/K5_K19_n420.md) | 2026-12-04 |
-| **R(K5, K20) ≥ 426** | 424 | – | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 |
 | **R(K5, K21) ≥ 449** | 445 | – | [`K5_K21_n448.g6`](graphs/K5_K21_n448.g6) | [Circulant on Z448 (multiplier orbits)](records/K5_K21_n448.md) | 2026-12-01 |
 | **R(K5, K23) ≥ 611** | 521 | – | [`K5_K23_n610.g6`](graphs/K5_K23_n610.g6) | [Circulant on Z610 (multiplier orbits)](records/K5_K23_n610.md) | 2026-12-04 |
 | **R(K6, K15) ≥ 404** | 401 | 4305 [AnM2/AnM3] | [`K6_K15_n403.g6`](graphs/K6_K15_n403.g6) | [Circulant on Z403 (multiplier orbits)](records/K6_K15_n403.md) | 2026-12-01 |
@@ -114,6 +110,27 @@ several cells; it then appears once per cell.
 | **R(K7, K13-e) ≥ 509** | 420 | – | [`K7_K13e_n508.g6`](graphs/K7_K13e_n508.g6) | [Circulant on Z508 (multiplier orbits)](records/K7_K13e_n508.md) | 2026-12-02 |
 | **R(K8-e, K9) ≥ 257** | 252 | 2293 [BZ3] | [`K8e_K9_n256.g6`](graphs/K8e_K9_n256.g6) | [Cayley graph on SmallGroup(256,5610)](records/K8e_K9_n256.md) | 2026-11-25 |
 
+## Records from gluing constructions
+
+Witnesses built from smaller graphs by a gluing construction: copies of known graphs, or a small gadget, joined by a fixed rule. Each page names the lemma that proves the construction and the input graphs. These records rest on the lemma, not on a search of the whole graph: `checkers/check_glue.py` checks the lemma's hypotheses (the inputs, with `kcheck.c`/`jcheck.c`, and the clique it uses) and that the witness is exactly the lemma's construction. Records added before this section existed were checked directly when they were added. Cells where B. Jang (github.com/8rulerstar/ramsey-lower-bounds) already claims a gluing record are left out.
+
+| Bound | Before | Upper bound | Witness | How it was found | Found |
+|---|---|---|---|---|---|
+| **R(K4, K20) ≥ 259** | 252 | – | [`K4_K20_n258.g6`](graphs/K4_K20_n258.g6) | [Z252 circulant plus a triangle and three clones](records/K4_K20_n258.md) | 2026-12-03 |
+| **R(K4, K21) ≥ 265** | 257 | – | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 |
+| **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
+| **R(K5, K20) ≥ 426** | 424 | – | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 |
+| **R(K8, K14) ≥ 835** | 831 | – | [`K8_K14_n834.g6`](graphs/K8_K14_n834.g6) | [Four copies of H204 and three of K6 on a 7-cycle](records/K8_K14_n834.md) | 2026-12-06 |
+| **R(K8, K16) ≥ 891** | 887 | – | [`K8_K16_n890.g6`](graphs/K8_K16_n890.g6) | [Four copies of Tatarevic's (7,8;218) graph and three of K6 on a 7-cycle](records/K8_K16_n890.md) | 2026-12-06 |
+| **R(K8, K22) ≥ 1635** | 1631 | – | [`K8_K22_n1634.g6`](graphs/K8_K22_n1634.g6) | [Four copies of the XXER (7,11;404) graph and three of K6 on a 7-cycle](records/K8_K22_n1634.md) | 2026-12-06 |
+| **R(K9, K16) ≥ 1146** | 1141 | – | [`K9_K16_n1145.g6`](graphs/K9_K16_n1145.g6) | [Four copies of Paley Q281 and three of K7 on a 7-cycle](records/K9_K16_n1145.md) | 2026-12-06 |
+| **R(K10, K12) ≥ 857** | 856 | 81123 [HW+] | [`K10_K12_n856.g6`](graphs/K10_K12_n856.g6) | [Paley Q797 glued to a 35-vertex (10,3)-graph over a 24-vertex common part](records/K10_K12_n856.md) | 2026-12-06 |
+| **R(K10, K14) ≥ 1029** | 1023 | – | [`K10_K14_n1028.g6`](graphs/K10_K14_n1028.g6) | [Four copies of Kuznetsov's Z251 circulant (complement) and three of K8 on a 7-cycle](records/K10_K14_n1028.md) | 2026-12-06 |
+| **R(K10, K16) ≥ 1337** | 1331 | – | [`K10_K16_n1336.g6`](graphs/K10_K16_n1336.g6) | [Four copies of Kuznetsov's Z328 circulant and three of K8 on a 7-cycle](records/K10_K16_n1336.md) | 2026-12-06 |
+| **R(K10, K18) ≥ 2281** | 2275 | – | [`K10_K18_n2280.g6`](graphs/K10_K18_n2280.g6) | [Four copies of Mathon's (9,9;564) graph and three of K8 on a 7-cycle](records/K10_K18_n2280.md) | 2026-12-06 |
+| **R(K10, K22) ≥ 2489** | 2483 | – | [`K10_K22_n2488.g6`](graphs/K10_K22_n2488.g6) | [Four copies of AlphaEvolve's (9,11;616) graph and three of K8 on a 7-cycle](records/K10_K22_n2488.md) | 2026-12-06 |
+| **R(K10, K24) ≥ 2937** | 2931 | – | [`K10_K24_n2936.g6`](graphs/K10_K24_n2936.g6) | [Four copies of the XXER (9,12;728) graph and three of K8 on a 7-cycle](records/K10_K24_n2936.md) | 2026-12-06 |
+
 <!-- records-table:end -->
 
 ## How they were found
@@ -173,6 +190,7 @@ The checkers use different tests for K_s − e:
 | `checkers/check_kj.py` (`kcheck.c`, `jcheck.c`) | MCQ branch and bound (`kcheck.c`), from one root per automorphism orbit (`kj-sym`) or from each vertex in a degeneracy order (`kj`) | a (s−2)-clique in the common neighbourhood of a nonedge, one nonedge per orbit (`kj-sym`); `jcheck.c`'s K_s − e profile (`kj`) |
 | `checkers/check_networkx.py` | NetworkX clique enumeration | two (s−1)-cliques sharing s−2 vertices |
 | `checkers/check_sage.py` | Sage `clique_number` (Cliquer) | Cliquer on the common neighbourhood of every vertex pair (`--subgraph`: Sage `subgraph_search(..., induced=False)`) |
+| `checkers/check_glue.py` (gluing records only) | rebuilds the witness from its input graphs and the lemma's construction, then checks the inputs with `check_kj.py`; the rest follows from the lemma in `proofs/` | same |
 
 Every witness a checker reports is re-verified by counting edges. The outputs from when each
 record was added are in `verification/`. The Sage checker's K_s − e test searches from vertex pairs
@@ -197,7 +215,9 @@ re-checked with `kj-sym` then.
   and after with sources, SHA-256 of both files, the exact difference from the base graph or the
   Cayley connection set, nauty invariants, and the checker results.
 - `verification/`: checker output for each record.
-- `checkers/`: the three checkers.
+- `checkers/`: the checkers (`check_glue.py` and `glue_construct.py` for the gluing records).
+- `proofs/`: the lemmas behind the gluing records, written out and in Lean (`Hept4.lean`).
+- `tools/glue_build.py`: builds a gluing record's witness from its inputs.
 - `verify.py`: re-checks everything.
 - `tools/publish.py`: how records are added and released.
 
