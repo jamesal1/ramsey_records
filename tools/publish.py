@@ -256,9 +256,16 @@ def cmd_add(args):
             sys.exit("--glue-log needs --construction")
         results, skipped, failed = reuse_glue_log(args.glue_log, g6_path, a, b, rid, construction, n)
     else:
-        results, skipped, failed = run_all_checkers(names, g6_path, a, b, rid, args.prior_verification,
-                                                    base=base_for_check, deleted=deleted_for_check,
-                                                    construction=construction)
+        try:
+            results, skipped, failed = run_all_checkers(names, g6_path, a, b, rid, args.prior_verification,
+                                                        base=base_for_check, deleted=deleted_for_check,
+                                                        construction=construction)
+        except SystemExit:
+            # a refusal before any check ran (e.g. too few checkers): do not leave the reserved files behind
+            for p in (g6_path, mat_path):
+                if os.path.exists(p):
+                    os.remove(p)
+            raise
     if failed:
         for p in (g6_path, mat_path):
             os.remove(p)

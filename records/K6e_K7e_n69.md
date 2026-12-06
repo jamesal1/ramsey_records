@@ -5,7 +5,7 @@
 
 | Bound | Before | Upper bound | Status |
 |---|---|---|---|
-| R(K6-e, K7-e) ≥ **70** | 66 (1) | 124 [LidP] | current record |
+| R(K6-e, K7-e) ≥ **70** | 66 (1) | 124 [LidP] | superseded by [≥ 71](K6e_K7e_n70.md) |
 
 1. R(K6-e, K7-e): before, 66 (S. P. Radziszowski, Small Ramsey Numbers, Electron. J. Combin. DS1.18 (24 April 2026), Table IIIa, lower bound [VO]).
 

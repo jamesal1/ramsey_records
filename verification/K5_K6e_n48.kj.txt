@@ -1,0 +1,8 @@
+# 2026-12-06  checkers/check_kj.py graphs/K5_K6e_n48.g6 K5 J6
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K5_K6e_n48.g6, n=48, 569 edges; G must avoid K5, the complement J6
+mode: plain jcheck.c
+n=48
+graph     : omega=4 largest K_s-e-or-K_s s=5  (no J6, no K5)
+complement: omega=5 largest K_s-e-or-K_s s=5  (no J6, no K6)
+result: VALID

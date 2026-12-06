@@ -1,0 +1,8 @@
+# 2026-12-06  checkers/check_kj.py graphs/K6e_K7e_n70.g6 J6 J7
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K6e_K7e_n70.g6, n=70, 1122 edges; G must avoid J6, the complement J7
+mode: plain jcheck.c
+n=70
+graph     : omega=5 largest K_s-e-or-K_s s=5  (no J6, no K6)
+complement: omega=6 largest K_s-e-or-K_s s=6  (no J7, no K7)
+result: VALID

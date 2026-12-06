@@ -10,26 +10,35 @@ Each row links to the earlier witness, its discovery, and the record that first 
 |---|---|---|---|---|---|
 | R(K4-e, K11) ≥ 56 | 52 | [`K4e_K11_n55.g6`](graphs/K4e_K11_n55.g6) | [Cayley graph on SmallGroup(55,1)](records/K4e_K11_n55.md) | 2026-11-22 | [≥ 57](records/K4e_K11_n56.md) |
 | R(K4-e, K12) ≥ 60 | 58 | [`K4e_K12_n59.g6`](graphs/K4e_K12_n59.g6) | [VO48 ⊔ 6-vertex graph, then a SAT ladder](records/K4e_K12_n59.md) | 2026-11-20 | [≥ 65](records/K4e_K12_n64.md) |
-| R(K4-e, K13) ≥ 65 | 61 | [`K4e_K13_n64.g6`](graphs/K4e_K13_n64.g6) | [Cayley graph on SmallGroup(64,4)](records/K4e_K13_n64.md) | 2026-11-22 | [R(K4-e, K12) ≥ 65](records/K4e_K12_n64.md) |
+| R(K4-e, K13) ≥ 65 | 61 | [`K4e_K13_n64.g6`](graphs/K4e_K13_n64.g6) | [Cayley graph on SmallGroup(64,4)](records/K4e_K13_n64.md) | 2026-11-22 | [≥ 68](records/K4e_K13_n67.md) |
+| R(K4-e, K14) ≥ 76 | 67 | [`K4e_K14_n75.g6`](graphs/K4e_K14_n75.g6) | [Cayley graph on SmallGroup(75,2)](records/K4e_K14_n75.md) | 2026-11-22 | [≥ 77](records/K4e_K14_n76.md) |
 | R(K4-e, K15) ≥ 81 | 74 | [`K4e_K15_n80.g6`](graphs/K4e_K15_n80.g6) | [Cayley graph on SmallGroup(80,3)](records/K4e_K15_n80.md) | 2026-11-22 | [≥ 83](records/K4e_K15_n82.md) |
 | R(K4-e, K16) ≥ 85 | 82 | [`K4e_K16_n84.g6`](graphs/K4e_K16_n84.g6) | [Cayley graph on SmallGroup(84,2)](records/K4e_K16_n84.md) | 2026-11-25 | [≥ 90](records/K4e_K16_n89.md) |
 | R(K4-e, K17) ≥ 97 | 93 | [`K4e_K17_n96.g6`](graphs/K4e_K17_n96.g6) | [Cayley graph on SmallGroup(96,204)](records/K4e_K17_n96.md) | 2026-12-01 | [≥ 99](records/K4e_K17_n98.md) |
 | R(K4-e, K18-e) ≥ 97 | 93 | [`K4e_K18e_n96.g6`](graphs/K4e_K18e_n96.g6) | [Cayley graph on SmallGroup(96,204)](records/K4e_K18e_n96.md) | 2026-11-27 | [R(K4-e, K17) ≥ 97](records/K4e_K17_n96.md) |
 | R(K4-e, K19) ≥ 111 | 106 | [`K4e_K19_n110.g6`](graphs/K4e_K19_n110.g6) | [Cayley graph on SmallGroup(110,1)](records/K4e_K19_n110.md) | 2026-12-01 | [≥ 113](records/K4e_K19_n112.md) |
 | R(K4-e, K20-e) ≥ 111 | 106 | [`K4e_K20e_n110.g6`](graphs/K4e_K20e_n110.g6) | [Cayley graph on SmallGroup(110,1)](records/K4e_K20e_n110.md) | 2026-11-27 | [R(K4-e, K19) ≥ 111](records/K4e_K19_n110.md) |
+| R(K4, K14) ≥ 150 | 148 | [`K4_K14_n149.g6`](graphs/K4_K14_n149.g6) | [Vertex ladder from the Z127 cubic-residue graph (AlphaEvolve's R(4,15) method)](records/K4_K14_n149.md) | 2026-12-04 | [≥ 151](records/K4_K14_n150.md) |
 | R(K4, K19) ≥ 239 | 219 | [`K4_K19_n238.g6`](graphs/K4_K19_n238.g6) | [Circulant on Z238 (multiplier orbits)](records/K4_K19_n238.md) | 2026-12-01 | [≥ 253](records/K4_K19_n252.md) |
 | R(K4, K19) ≥ 221 | 219 | [`K4_K19_n220.g6`](graphs/K4_K19_n220.g6) | [Circulant on Z220 (multiplier orbits)](records/K4_K19_n220.md) | 2026-11-28 | [≥ 239](records/K4_K19_n238.md) |
 | R(K4, K20-e) ≥ 230 | 219 | [`K4_K20e_n229.g6`](graphs/K4_K20e_n229.g6) | [Circulant on Z229 (multiplier orbits)](records/K4_K20e_n229.md) | 2026-11-26 | [R(K4, K19) ≥ 239](records/K4_K19_n238.md) |
 | R(K4, K20) ≥ 253 | 252 | [`K4_K20_n252.g6`](graphs/K4_K20_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K20_n252.md) | 2026-12-01 | [≥ 259](records/K4_K20_n258.md) |
+| R(K4, K24) ≥ 369 | 324 | [`K4_K24_n368.g6`](graphs/K4_K24_n368.g6) | [Lindsay–Cain Z457 quartic-residue graph minus 89 vertices](records/K4_K24_n368.md) | 2026-11-28 | [≥ 370](records/K4_K24_n369.md) |
 | R(K5-e, K8-e) ≥ 67 | 66 | [`K5e_K8e_n66.g6`](graphs/K5e_K8e_n66.g6) | [VO64 + 2 vertices by SAT](records/K5e_K8e_n66.md) | 2026-11-19 | [≥ 68](records/K5e_K8e_n67.md) |
 | R(K5-e, K8) ≥ 72 | 69 | [`K5e_K8_n71.g6`](graphs/K5e_K8_n71.g6) | [VO64 ⊔ K4, then a SAT ladder](records/K5e_K8_n71.md) | 2026-11-20 | [≥ 73](records/K5e_K8_n72.md) |
 | R(K5-e, K8) ≥ 71 | 69 | [`K5e_K8_n70.g6`](graphs/K5e_K8_n70.g6) | [VO64 + 6 vertices by SAT](records/K5e_K8_n70.md) | 2026-11-19 | [≥ 72](records/K5e_K8_n71.md) |
 | R(K5-e, K9-e) ≥ 72 | 71 | [`K5e_K9e_n71.g6`](graphs/K5e_K9e_n71.g6) | [VO64 + 7 vertices by SAT](records/K5e_K9e_n71.md) | 2026-11-19 | [≥ 77](records/K5e_K9e_n76.md) |
+| R(K5-e, K9) ≥ 81 | 75 | [`K5e_K9_n80.g6`](graphs/K5e_K9_n80.g6) | [Cayley graph on Z4 × Z4 × Z5](records/K5e_K9_n80.md) | 2026-11-20 | [≥ 83](records/K5e_K9_n82.md) |
 | R(K5-e, K9) ≥ 80 | 75 | [`K5e_K9_n79.g6`](graphs/K5e_K9_n79.g6) | [VO64 ⊔ 10-vertex graph, then a SAT ladder](records/K5e_K9_n79.md) | 2026-11-20 | [≥ 81](records/K5e_K9_n80.md) |
 | R(K5-e, K11-e) ≥ 97 | 92 | [`K5e_K11e_n96.g6`](graphs/K5e_K11e_n96.g6) | [Cayley graph on Z4 × Z4 × Z2 × Z3](records/K5e_K11e_n96.md) | 2026-11-20 | [≥ 101](records/K5e_K11e_n100.md) |
 | R(K5-e, K18-e) ≥ 217 | 200 | [`K5e_K18e_n216.g6`](graphs/K5e_K18e_n216.g6) | [Cayley graph on SmallGroup(216,79)](records/K5e_K18e_n216.md) | 2026-11-27 | [R(K5-e, K17) ≥ 217](records/K5e_K17_n216.md) |
+| R(K5-e, K19-e) ≥ 239 | 211 | [`K5e_K19e_n238.g6`](graphs/K5e_K19e_n238.g6) | [Circulant on Z238 (multiplier orbits)](records/K5e_K19e_n238.md) | 2026-11-27 | [≥ 241](records/K5e_K19e_n240.md) |
 | R(K5-e, K20-e) ≥ 253 | 219 | [`K5e_K20e_n252.g6`](graphs/K5e_K20e_n252.g6) | [Cayley graph on SmallGroup(252,29)](records/K5e_K20e_n252.md) | 2026-11-27 | [R(K4, K19) ≥ 253](records/K4_K19_n252.md) |
+| R(K5, K6-e) ≥ 45 | 43 | [`K5_K6e_n44.g6`](graphs/K5_K6e_n44.g6) | [Vertex ladder with tabu repair from an earlier graph](records/K5_K6e_n44.md) | 2026-12-03 | [≥ 49](records/K5_K6e_n48.md) |
 | R(K5, K13) ≥ 238 | 233 | [`K5_K13_n237.g6`](graphs/K5_K13_n237.g6) | [3-block circulant on Z79 (cubic classes)](records/K5_K13_n237.md) | 2026-11-25 | [≥ 239](records/K5_K13_n238.md) |
 | R(K5, K21) ≥ 448 | 445 | [`K5_K21_n447.g6`](graphs/K5_K21_n447.g6) | [SAT gluing (384 + 42 + 21 vertices)](records/K5_K21_n447.md) | 2026-11-27 | [≥ 449](records/K5_K21_n448.md) |
 | R(K5, K23) ≥ 561 | 521 | [`K5_K23_n560.g6`](graphs/K5_K23_n560.g6) | [SAT gluing (224 + 224 + 112 vertices)](records/K5_K23_n560.md) | 2026-11-27 | [≥ 611](records/K5_K23_n610.md) |
+| R(K6-e, K7-e) ≥ 70 | 66 | [`K6e_K7e_n69.g6`](graphs/K6e_K7e_n69.g6) | [SAT ladder from a 68-vertex VO64 + 4 graph](records/K6e_K7e_n69.md) | 2026-11-20 | [≥ 71](records/K6e_K7e_n70.md) |
 | R(K6-e, K7-e) ≥ 69 | 66 | [`K6e_K7e_n68.g6`](graphs/K6e_K7e_n68.g6) | [VO64 + 4 vertices by SAT](records/K6e_K7e_n68.md) | 2026-11-18 | [≥ 70](records/K6e_K7e_n69.md) |
+| R(K6-e, K21) ≥ 452 | 445 | [`K6e_K21_n451.g6`](graphs/K6e_K21_n451.g6) | [Circulant on Z451 (multiplier orbits)](records/K6e_K21_n451.md) | 2026-12-03 | [≥ 456](records/K6e_K21_n455.md) |
+| R(K6-e, K23-e) ≥ 498 | 492 | [`K6e_K23e_n497.g6`](graphs/K6e_K23e_n497.g6) | [Circulant on Z497 (multiplier orbits)](records/K6e_K23e_n497.md) | 2026-12-04 | [R(K5, K22) ≥ 507](records/K5_K22_n506.md) |

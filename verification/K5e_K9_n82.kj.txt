@@ -1,0 +1,8 @@
+# 2026-12-06  checkers/check_kj.py graphs/K5e_K9_n82.g6 J5 K9
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K5e_K9_n82.g6, n=82, 1202 edges; G must avoid J5, the complement K9
+mode: plain jcheck.c
+n=82
+graph     : omega=4 largest K_s-e-or-K_s s=4  (no J5, no K5)
+complement: omega=8 largest K_s-e-or-K_s s=9  (no J10, no K9)
+result: VALID

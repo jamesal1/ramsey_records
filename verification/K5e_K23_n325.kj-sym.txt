@@ -1,0 +1,10 @@
+# 2026-12-06  checkers/check_kj.py --auts graphs/K5e_K23_n325.g6 J5 K23
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K5e_K23_n325.g6, n=325, 13000 edges; G must avoid J5, the complement K23
+mode: orbits; 3 generators, each checked to be an automorphism
+graph: |group| = 2600 enumerated; 1 vertex orbits, 9 two-level orbit pieces
+graph: 34 nonedge roots
+graph: no J5
+complement: |group| = 2600 enumerated; 1 vertex orbits, 29 two-level orbit pieces
+complement: no K23
+result: VALID
