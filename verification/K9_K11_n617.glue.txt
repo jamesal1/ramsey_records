@@ -1,0 +1,8 @@
+# 2026-12-07  checkers/check_glue.py graphs/K9_K11_n617.g6 K9 K11
+check_glue.py graphs/K9_K11_n617.g6 K9 K11  rule xsr
+  inputs bases/R9_9_n564_AE_core.g6 (564 vertices) and bases/R9_3_n35_AE_c.g6 (35 vertices); M on 18 vertices, induced identically in both, clique number 7 <= 7
+  the witness is exactly the construction (617 vertices)
+  input G: check_kj.py K9 K9: result: VALID
+  input H: check_kj.py K9 K3: result: VALID
+  theorem: G is a (9,9)-graph, H a (9,3)-graph and M has no K8, so the glued graph has no K9 and no independent 11-set (proofs/XSR_ONE_PART_PROOF.md)
+result: VALID

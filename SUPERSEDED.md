@@ -16,6 +16,7 @@ Each row links to the earlier witness, its discovery, and the record that first 
 | R(K4-e, K16) ≥ 85 | 82 | [`K4e_K16_n84.g6`](graphs/K4e_K16_n84.g6) | [Cayley graph on SmallGroup(84,2)](records/K4e_K16_n84.md) | 2026-11-25 | [≥ 90](records/K4e_K16_n89.md) |
 | R(K4-e, K17) ≥ 97 | 93 | [`K4e_K17_n96.g6`](graphs/K4e_K17_n96.g6) | [Cayley graph on SmallGroup(96,204)](records/K4e_K17_n96.md) | 2026-12-01 | [≥ 99](records/K4e_K17_n98.md) |
 | R(K4-e, K18-e) ≥ 97 | 93 | [`K4e_K18e_n96.g6`](graphs/K4e_K18e_n96.g6) | [Cayley graph on SmallGroup(96,204)](records/K4e_K18e_n96.md) | 2026-11-27 | [R(K4-e, K17) ≥ 97](records/K4e_K17_n96.md) |
+| R(K4-e, K19) ≥ 113 | 106 | [`K4e_K19_n112.g6`](graphs/K4e_K19_n112.g6) | [Simulated annealing from a symmetric near-miss (warm start)](records/K4e_K19_n112.md) | 2026-12-04 | [≥ 114](records/K4e_K19_n113.md) |
 | R(K4-e, K19) ≥ 111 | 106 | [`K4e_K19_n110.g6`](graphs/K4e_K19_n110.g6) | [Cayley graph on SmallGroup(110,1)](records/K4e_K19_n110.md) | 2026-12-01 | [≥ 113](records/K4e_K19_n112.md) |
 | R(K4-e, K20-e) ≥ 111 | 106 | [`K4e_K20e_n110.g6`](graphs/K4e_K20e_n110.g6) | [Cayley graph on SmallGroup(110,1)](records/K4e_K20e_n110.md) | 2026-11-27 | [R(K4-e, K19) ≥ 111](records/K4e_K19_n110.md) |
 | R(K4, K14) ≥ 150 | 148 | [`K4_K14_n149.g6`](graphs/K4_K14_n149.g6) | [Vertex ladder from the Z127 cubic-residue graph (AlphaEvolve's R(4,15) method)](records/K4_K14_n149.md) | 2026-12-04 | [≥ 151](records/K4_K14_n150.md) |
@@ -36,10 +37,14 @@ Each row links to the earlier witness, its discovery, and the record that first 
 | R(K5-e, K20-e) ≥ 253 | 219 | [`K5e_K20e_n252.g6`](graphs/K5e_K20e_n252.g6) | [Cayley graph on SmallGroup(252,29)](records/K5e_K20e_n252.md) | 2026-11-27 | [R(K4, K19) ≥ 253](records/K4_K19_n252.md) |
 | R(K5, K6-e) ≥ 45 | 43 | [`K5_K6e_n44.g6`](graphs/K5_K6e_n44.g6) | [Vertex ladder with tabu repair from an earlier graph](records/K5_K6e_n44.md) | 2026-12-03 | [≥ 49](records/K5_K6e_n48.md) |
 | R(K5, K13) ≥ 238 | 233 | [`K5_K13_n237.g6`](graphs/K5_K13_n237.g6) | [3-block circulant on Z79 (cubic classes)](records/K5_K13_n237.md) | 2026-11-25 | [≥ 239](records/K5_K13_n238.md) |
+| R(K5, K20) ≥ 433 | 424 | [`K5_K20_n432.g6`](graphs/K5_K20_n432.g6) | [Four copies of the SmallGroup(108,3) (3,19)-graph (XXER Theorem 9)](records/K5_K20_n432.md) | 2026-12-06 | [≥ 441](records/K5_K20_n440.md) |
 | R(K5, K20) ≥ 426 | 424 | [`K5_K20_n425.g6`](graphs/K5_K20_n425.g6) | [SAT gluing (384 + 24 + 17 vertices)](records/K5_K20_n425.md) | 2026-11-27 | [≥ 433](records/K5_K20_n432.md) |
 | R(K5, K21) ≥ 448 | 445 | [`K5_K21_n447.g6`](graphs/K5_K21_n447.g6) | [SAT gluing (384 + 42 + 21 vertices)](records/K5_K21_n447.md) | 2026-11-27 | [≥ 449](records/K5_K21_n448.md) |
 | R(K5, K23) ≥ 561 | 521 | [`K5_K23_n560.g6`](graphs/K5_K23_n560.g6) | [SAT gluing (224 + 224 + 112 vertices)](records/K5_K23_n560.md) | 2026-11-27 | [≥ 611](records/K5_K23_n610.md) |
 | R(K6-e, K7-e) ≥ 70 | 66 | [`K6e_K7e_n69.g6`](graphs/K6e_K7e_n69.g6) | [SAT ladder from a 68-vertex VO64 + 4 graph](records/K6e_K7e_n69.md) | 2026-11-20 | [≥ 71](records/K6e_K7e_n70.md) |
 | R(K6-e, K7-e) ≥ 69 | 66 | [`K6e_K7e_n68.g6`](graphs/K6e_K7e_n68.g6) | [VO64 + 4 vertices by SAT](records/K6e_K7e_n68.md) | 2026-11-18 | [≥ 70](records/K6e_K7e_n69.md) |
+| R(K6-e, K21-e) ≥ 434 | 424 | [`K6e_K21e_n433.g6`](graphs/K6e_K21e_n433.g6) | [Circulant on Z433 (multiplier orbits)](records/K6e_K21e_n433.md) | 2026-12-04 | [R(K5, K20) ≥ 441](records/K5_K20_n440.md) |
 | R(K6-e, K21) ≥ 452 | 445 | [`K6e_K21_n451.g6`](graphs/K6e_K21_n451.g6) | [Circulant on Z451 (multiplier orbits)](records/K6e_K21_n451.md) | 2026-12-03 | [≥ 456](records/K6e_K21_n455.md) |
 | R(K6-e, K23-e) ≥ 498 | 492 | [`K6e_K23e_n497.g6`](graphs/K6e_K23e_n497.g6) | [Circulant on Z497 (multiplier orbits)](records/K6e_K23e_n497.md) | 2026-12-04 | [R(K5, K22) ≥ 507](records/K5_K22_n506.md) |
+| R(K7, K24) ≥ 1277 | 1273 | [`K7_K24_n1276.g6`](graphs/K7_K24_n1276.g6) | [Four copies of the 319-vertex (4,23)-graph (XXER Theorem 9)](records/K7_K24_n1276.md) | 2026-12-06 | [≥ 1280](records/K7_K24_n1279.md) |
+| R(K10, K12) ≥ 857 | 856 | [`K10_K12_n856.g6`](graphs/K10_K12_n856.g6) | [Paley Q797 glued to a 35-vertex (10,3)-graph over a 24-vertex common part](records/K10_K12_n856.md) | 2026-12-06 | [≥ 858](records/K10_K12_n857.md) |

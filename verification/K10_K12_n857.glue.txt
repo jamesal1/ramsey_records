@@ -1,0 +1,8 @@
+# 2026-12-07  checkers/check_glue.py graphs/K10_K12_n857.g6 K10 K12
+check_glue.py graphs/K10_K12_n857.g6 K10 K12  rule xsr
+  inputs paley:797 (797 vertices) and bases/R10_3_n36_xsr.g6 (36 vertices); M on 24 vertices, induced identically in both, clique number 8 <= 8
+  the witness is exactly the construction (857 vertices)
+  input G: check_kj.py K10 K10: result: VALID
+  input H: check_kj.py K10 K3: result: VALID
+  theorem: G is a (10,10)-graph, H a (10,3)-graph and M has no K9, so the glued graph has no K10 and no independent 12-set (proofs/XSR_ONE_PART_PROOF.md)
+result: VALID

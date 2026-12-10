@@ -1,0 +1,8 @@
+# 2026-12-10  checkers/check_glue.py graphs/K6_K24_n1099.g6 K6 K24
+check_glue.py graphs/K6_K24_n1099.g6 K6 K24  rule xsr
+  inputs bases/R6_22_n1069_cubic.g6 (1069 vertices) and bases/R6_3_n17_xsr.g6 (17 vertices); M on 13 vertices, induced identically in both, clique number 4 <= 4
+  the witness is exactly the construction (1099 vertices)
+  input G: check_kj.py K6 K22: result: VALID
+  input H: check_kj.py K6 K3: result: VALID
+  theorem: G is a (6,22)-graph, H a (6,3)-graph and M has no K5, so the glued graph has no K6 and no independent 24-set (proofs/XSR_ONE_PART_PROOF.md)
+result: VALID

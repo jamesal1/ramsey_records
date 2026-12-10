@@ -1,0 +1,9 @@
+# 2026-12-10  checkers/check_kj.py graphs/K4_K11_n102.g6 K4 K11
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4_K11_n102.g6, n=102, 1592 edges; G must avoid K4, the complement K11
+mode: plain kcheck.c in 4 parts
+n=102 part 0/4: no K4 in the graph, no K11 in the complement
+n=102 part 1/4: no K4 in the graph, no K11 in the complement
+n=102 part 2/4: no K4 in the graph, no K11 in the complement
+n=102 part 3/4: no K4 in the graph, no K11 in the complement
+result: VALID

@@ -1,0 +1,8 @@
+# 2026-12-10  checkers/check_kj.py graphs/K4e_K19_n113.g6 J4 K19
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4e_K19_n113.g6, n=113, 1257 edges; G must avoid J4, the complement K19
+mode: plain jcheck.c
+n=113
+graph     : omega=3 largest K_s-e-or-K_s s=3  (no J4, no K4)
+complement: omega=18 largest K_s-e-or-K_s s=19  (no J20, no K19)
+result: VALID

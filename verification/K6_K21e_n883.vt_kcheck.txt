@@ -1,0 +1,2 @@
+complement: depth 2: 1 of 2 pieces over 20 s, refining to depth 3
+K6_J21_n883_4b8c78f9d5420f4e.g6: |Aut|=259602 orbits=1 (nauty 0.3s) orbit split: n=883: no K6 in the graph, no K21 in the complement (orbit split depth 2, slow pieces refined to depth 3: 1 + 364 pieces, slowest 0.9s); no J21 in the complement (1 pair orbits) [67.8s]

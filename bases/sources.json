@@ -30,5 +30,45 @@
   "bases/R10_3_n35_xsr.g6": {
     "source": "found for the R(10,12) >= 857 record of this repository (2026-12-06): a 35-vertex graph with no K10 and no independent 3-set containing the 24-vertex common part M (vertices 0-23, M's vertex i = Paley Q797 vertex embG[i]); found by SAT (CaDiCaL), checked by checkers/check_glue.py",
     "sha256": "4412844d68637b9b886494c76a1c8f9dce0ea5933a88fb08cf7dd96ef4aa0bd3"
+  },
+  "bases/R10_3_n36_xsr.g6": {
+    "source": "found for this repository (2026-12-06): a 36-vertex graph with no K10 and no independent 3-set containing the 24-vertex set M of Q797 as an induced subgraph (vertices 0-23 = M's image), by SAT (CaDiCaL 1.9.5); input H of K10_K12_n857",
+    "sha256": "8ceabb48cb27c8f86453e980645586772420548faae9f15ad1bee1e4a39b517e"
+  },
+  "bases/R9_9_n564_AE_core.g6": {
+    "source": "vertices 0-563 of bases/AE_R9_11_n616.g6 (AlphaEvolve R(9,11) witness, Apache 2.0): Mathon's (9,9;564) graph as labelled there; input G of K9_K11_n617",
+    "sha256": "0c6ead689059c09a0c341400aebcc1d26c1dadcec088f1af7fbcd676d480a870"
+  },
+  "bases/R9_3_n35_AE_c.g6": {
+    "source": "vertices 564-598 of bases/AE_R9_11_n616.g6 (AlphaEvolve R(9,11) witness, Apache 2.0), relabelled so the 18-vertex common part of K9_K11_n617 comes first: the complement of a triangle-free 35-vertex graph with no independent 9-set; input H of K9_K11_n617",
+    "sha256": "e1205486933e5996b7c974d3ee857d2eeffccfc51b003a7579062eee8bdf7a24"
+  },
+  "bases/R6_22_n1069_cubic.g6": {
+    "source": "the cubic-residue circulant on Z1069, a (6,22)-graph (Su, Luo, Li, Li; DS1.18 [SLLL]); input G of K6_K25_n1121",
+    "sha256": "48ed9e528206522de590cc1ab5222c9bf4261920dda11156c6cd878e896bc0a7"
+  },
+  "bases/R6_4_n35_mckay19c.g6": {
+    "source": "complement of graph 19 of B. McKay's list of (4,6;35) graphs (users.cecs.anu.edu.au/~bdm/data/ramsey.html, r46_35some.g6), relabelled so the 17-vertex common part of K6_K25_n1121 comes first; input H of K6_K25_n1121",
+    "sha256": "96d70e1c8d1157bb533645b5cb7121121fa3ce1f144c3d537136dca45c62c002"
+  },
+  "bases/R7_21_n1213_cubic.g6": {
+    "source": "the cubic-residue circulant on Z1213, a (7,21)-graph (Su, Luo, Li, Li; DS1.18 [SLLL]); input G of K7_K24_n1279",
+    "sha256": "db16402b6e0676f1d7a345a799485aff2e09422325dbb996e7e4113757a2276d"
+  },
+  "bases/R7_4_n48_k4j8c.g6": {
+    "source": "complement of a 48-vertex (K4, K8-e)-graph found by the openevolve ramsey_extend project (so a graph with no K7 and no independent 4-set), relabelled so the 18-vertex common part of K7_K24_n1279 comes first; input H of K7_K24_n1279",
+    "sha256": "f05cf50f444e942700e09d5fbe7ccc3866e0be6674d54bbceecd2239232a0fe5"
+  },
+  "bases/R5_3_n13_xsr.g6": {
+    "source": "found for the R(5,25) >= 632 record of this repository (2026-12-06): the 13-vertex (5,3)-graph used as the H input, with the 8-vertex common part first; checked by checkers/check_glue.py",
+    "sha256": "75a62baa0b7d29e20ccb3b66929e0a848273b774744c6c8d12b0d6173f731001"
+  },
+  "bases/R6_3_n17_xsr.g6": {
+    "source": "found for the R(6,24) >= 1100 record of this repository (2026-12-06): the 17-vertex (6,3)-graph used as the H input, with the 13-vertex common part first; checked by checkers/check_glue.py",
+    "sha256": "3d7b6b6eeca84c18e6294e44590adcb43a8d2ce700dca6326426c717fecca0f6"
+  },
+  "bases/R9_9_n564_self_relabel.g6": {
+    "source": "the second 564-vertex input of the R(9,17) self-gluing witness, relabelled with the 282-vertex common part first; derived from the verified witness and checked by checkers/check_glue.py",
+    "sha256": "ab0c933168c6f496d265029e7c4fbf72012a0423e5dd648b3111b6abe33a94b3"
   }
 }

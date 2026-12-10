@@ -1,0 +1,8 @@
+# 2026-12-10  checkers/check_glue.py graphs/K5_K25_n631.g6 K5 K25
+check_glue.py graphs/K5_K25_n631.g6 K5 K25  rule xsr
+  inputs graphs/K5_K23_n610.g6 (610 vertices) and bases/R5_3_n13_xsr.g6 (13 vertices); M on 8 vertices, induced identically in both, clique number 3 <= 3
+  the witness is exactly the construction (631 vertices)
+  input G: check_kj.py K5 K23: result: VALID
+  input H: check_kj.py K5 K3: result: VALID
+  theorem: G is a (5,23)-graph, H a (5,3)-graph and M has no K4, so the glued graph has no K5 and no independent 25-set (proofs/XSR_ONE_PART_PROOF.md)
+result: VALID
