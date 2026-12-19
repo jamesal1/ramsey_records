@@ -1,0 +1,2 @@
+Graph6 SHA-256 9574a47ccf85fccccb3d7b7a4c6c5d527a0dc49f0e131ccf02d8d676dbb2bce6
+|Aut|=1 orbits=93 (nauty 0.0s) orbit split: n=93: no K3 in the graph, no K18 in the complement (orbit split depth 2: 0 + 2001 pieces, slowest 0.2s); no J18 in the complement (735 pair orbits) [18.7s]   (valid, checked 2026-12-12 19:35)

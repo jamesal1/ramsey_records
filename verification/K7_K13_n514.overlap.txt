@@ -1,0 +1,5 @@
+9d943a80cd61c8483dc32f685d0c3dfa1cabf2c85934dcfe6fd4c78bc462fd92  graphs/K7_K13_n514.g6
+graphs/K7_K13_n514.g6 red clear
+PASS n=514 blue clear. Cycles 3=0 5=258 7=251 9=3 11=0 13=0
+514 base, wiring and K7 checks passed
+514 no independent 13-set, cycles by length {5: 258, 7: 254, 9: 15}

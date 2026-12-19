@@ -1,0 +1,7 @@
+Graph6 SHA-256 6236d1acb80916f25bb7a9400162cda07e4adaf37e9f7428b0d3a4ab9b6f22e8
+repeated-label pairs 10
+one- and two-row checks passed, doubled 93 layer counts [44 49] appendix-only edges 1857
+no mixed clique with three or more appendix vertices
+appendix (148 vertices) is a (K10,K5)-graph: appendix.g6: |Aut|=1 orbits=148 (nauty 0.0s) orbit split: n=148: no K10 in the graph, no K5 in the complement (orbit split depth 2: 4649 + 3319 pieces, slowest 0.0s) [14.1s]
+base (564 vertices) is a (K9,K9)-graph: base.g6: |Aut|=22187760 orbits=1 (nauty 0.2s) kcheck --through: n=564 part 0/1: no K9 in the graph, no K9 in the complement through the --through vertices [19.3s]
+VERIFIED graphs/K10_K21_n2497.g6 2498 K10/K21

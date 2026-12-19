@@ -1,0 +1,4 @@
+05713f8ff56a3fc1d8b0d08abebab5470b48eb338ce3a5ca59d40a4022112d5e 556 75574 K7 K14
+graph K7 556 roots clear
+complement K14 556 roots clear
+VALID

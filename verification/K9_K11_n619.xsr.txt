@@ -1,0 +1,2 @@
+Graph6 SHA-256 200fb907bee7675566b1397e9df5a0434b52c1c17ec3481e22b2aaaa20badad2
+VERIFIED graphs/K9_K11_n619.g6 620 K9/K11   (valid, checked 2026-12-15 01:24)

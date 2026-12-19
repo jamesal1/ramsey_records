@@ -1,0 +1,7 @@
+Graph6 SHA-256 9f4ff726393b764c0495d0f1c25c89e9c6a38f594515822cfe3144540f141a8f
+Cay(Z_1987, classes 100 of index 3), g = 2, 3 pair orbits, 8 threads; claim: no K8-e, no co-K25-e
+  graph K8 (triangle orbits): 35 classes, largest graph 66, nodes 459, 0.0 s: none
+  graph K8-e via its K7 cliques (triangle orbits): 35 classes, largest graph 66, nodes 534, K7 images 11, 0.0 s: none
+  complement K25 (triangle orbits): 296 classes, largest graph 594, nodes 3067738765, 288.4 s: none
+  complement K25-e via its K24 cliques (triangle orbits): 296 classes, largest graph 594, nodes 5182188356, K24 images 26, 482.7 s: none
+VALID: R(J8,J25) >= 1988

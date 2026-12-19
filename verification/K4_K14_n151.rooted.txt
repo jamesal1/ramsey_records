@@ -1,0 +1,4 @@
+23d747af366d1978d2fdf26cb82dc748766fefc16a7bf96cd0c0885e31cc85a2 151 3446 K4 K14
+graph K4 151 roots clear
+complement K14 151 roots clear
+VALID

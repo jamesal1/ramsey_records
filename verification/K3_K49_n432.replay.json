@@ -1,0 +1,17 @@
+{
+  "graph": "861a2cbbd1504052f671a5d6657de4ad85f2278acbc8b18b9e74901bc2d63402",
+  "n": 432,
+  "k": 49,
+  "block": 72,
+  "degree": 48,
+  "gid": -1005,
+  "source": "8f0785144511d34af84c5214b4e48986b7468f9da6518b1f2d327dab34b250ff",
+  "binary": "a313a7220e55f668358d405288e7c6ce711de4fc7c75a4cf2f1918ba5c886623",
+  "input_sha256": "1b7e1d5ccc935dc794dcb6398b6cbc6799fcd096ab512f0d6f879a7e212263bd",
+  "tasks": 29865,
+  "intersections": 2580586,
+  "nodes": 200846346195,
+  "seconds": 2390.691,
+  "threads": 14,
+  "result": "PASS"
+}

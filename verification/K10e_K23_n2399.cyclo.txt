@@ -1,0 +1,6 @@
+Graph6 SHA-256 f2c76b28bc04626795c2874e8720035ebe8289a01f0f020bd85c70ae60f3914b
+Cay(Z_2399, classes 11001010000 of index 11), g = 11, 11 pair orbits, 4 threads; claim: no K10-e, no co-K23
+  graph K10 (triangle orbits): 205 classes, largest graph 107, nodes 2395, 0.0 s: none
+  graph K10-e via its K9 cliques (triangle orbits): 205 classes, largest graph 107, nodes 3283, K9 images 8, 0.0 s: none
+  complement K23 (triangle orbits): 1140 classes, largest graph 626, nodes 5375867433, 1456.9 s: none
+VALID: R(J10,K23) >= 2400

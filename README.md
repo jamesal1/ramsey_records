@@ -3,7 +3,7 @@
 Explicit graphs that improve lower bounds for two-colour Ramsey numbers R(A, B), where A and B are
 complete graphs K_k or complete graphs minus one edge, K_k − e. They are compared with
 Radziszowski's dynamic survey *Small Ramsey Numbers* (Electron. J. Combin. DS1.18, 24 April 2026),
-Tables I and IIIa, and with later results we know of.
+Tables I, II and IIIa, and with later results we know of.
 
 A graph G on n vertices with no A in G and no B in its complement proves R(A, B) ≥ n + 1.
 
@@ -27,12 +27,27 @@ several cells; it then appears once per cell.
 | **R(K3, K30) ≥ 201** | 199 | – | [`K3_K30_n200.g6`](graphs/K3_K30_n200.g6) | [Cayley graph on SmallGroup(200,11)](records/K3_K30_n200.md) | 2026-12-01 |
 | **R(K3, K31) ≥ 211** | 210 | – | [`K3_K31_n210.g6`](graphs/K3_K31_n210.g6) | [Cayley graph on SmallGroup(210,2)](records/K3_K31_n210.md) | 2026-12-01 |
 | **R(K3, K32) ≥ 221** | 219 | – | [`K3_K32_n220.g6`](graphs/K3_K32_n220.g6) | [Cayley graph on SmallGroup(220,1)](records/K3_K32_n220.md) | 2026-12-01 |
-| **R(K3, K34) ≥ 241** | 239 | – | [`K3_K34_n240.g6`](graphs/K3_K34_n240.g6) | [Cayley graph on SmallGroup(240,105)](records/K3_K34_n240.md) | 2026-12-01 |
-| **R(K3, K37) ≥ 273** | 272 | – | [`K3_K37_n272.g6`](graphs/K3_K37_n272.g6) | [Cayley graph on SmallGroup(272,50)](records/K3_K37_n272.md) | 2026-12-06 |
-| **R(K3, K39) ≥ 295** | 294 | – | [`K3_K39_n294.g6`](graphs/K3_K39_n294.g6) | [Cayley graph on SmallGroup(294,8)](records/K3_K39_n294.md) | 2026-12-06 |
+| **R(K3, K34) ≥ 245** | 244 | – | [`K3_K34_n244.g6`](graphs/K3_K34_n244.g6) | [Cayley graph on SmallGroup(244,3)](records/K3_K34_n244.md) | 2026-12-16 |
+| **R(K3, K35) ≥ 254** | 253 | – | [`K3_K35_n253.g6`](graphs/K3_K35_n253.g6) | [Cayley graph on SmallGroup(253,1)](records/K3_K35_n253.md) | 2026-12-16 |
+| **R(K3, K36) ≥ 267** | 261 | – | [`K3_K36_n266.g6`](graphs/K3_K36_n266.g6) | [Cayley graph on SmallGroup(266,1)](records/K3_K36_n266.md) | 2026-12-16 |
+| **R(K3, K37) ≥ 277** | 272 | – | [`K3_K37_n276.g6`](graphs/K3_K37_n276.g6) | [Cayley graph on SmallGroup(276,6)](records/K3_K37_n276.md) | 2026-12-16 |
+| **R(K3, K38) ≥ 289** | 281 | – | [`K3_K38_n288.g6`](graphs/K3_K38_n288.g6) | [Cayley graph on A₄ × C₂₄](records/K3_K38_n288.md) | 2026-12-17 |
+| **R(K3, K39) ≥ 302** | 294 | – | [`K3_K39_n301.g6`](graphs/K3_K39_n301.g6) | [Cayley graph on SmallGroup(301,1)](records/K3_K39_n301.md) | 2026-12-17 |
+| **R(K3, K40) ≥ 313** | 305 | – | [`K3_K40_n312.g6`](graphs/K3_K40_n312.g6) | [Cayley graph on SmallGroup(312,14)](records/K3_K40_n312.md) | 2026-12-16 |
+| **R(K3, K41) ≥ 325** | 317 | – | [`K3_K41_n324.g6`](graphs/K3_K41_n324.g6) | [Cayley graph on SmallGroup(324,45)](records/K3_K41_n324.md) | 2026-12-16 |
+| **R(K3, K42) ≥ 337** | 327 | – | [`K3_K42_n336.g6`](graphs/K3_K42_n336.g6) | [Cayley graph on A₄ × C₂₈](records/K3_K42_n336.md) | 2026-12-17 |
+| **R(K3, K43) ≥ 349** | 340 | – | [`K3_K43_n348.g6`](graphs/K3_K43_n348.g6) | [Cayley graph on A₄ × C₂₉](records/K3_K43_n348.md) | 2026-12-17 |
+| **R(K3, K44) ≥ 365** | 348 | – | [`K3_K44_n364.g6`](graphs/K3_K44_n364.g6) | [Cayley graph on (C₇ × C₁₃) ⋊ C₄](records/K3_K44_n364.md) | 2026-12-17 |
+| **R(K3, K45) ≥ 373** | 364 | – | [`K3_K45_n372.g6`](graphs/K3_K45_n372.g6) | [Cayley graph on A₄ × C₃₁](records/K3_K45_n372.md) | 2026-12-17 |
+| **R(K3, K46) ≥ 391** | 371 | – | [`K3_K46_n390.g6`](graphs/K3_K46_n390.g6) | [Cayley graph on SmallGroup(390,2)](records/K3_K46_n390.md) | 2026-12-17 |
+| **R(K3, K47) ≥ 401** | 385 | – | [`K3_K47_n400.g6`](graphs/K3_K47_n400.g6) | [Cayley graph on (C₁₀ × C₅) ⋊ C₈](records/K3_K47_n400.md) | 2026-12-17 |
+| **R(K3, K48) ≥ 409** | 391 | – | [`K3_K48_n408.g6`](graphs/K3_K48_n408.g6) | [Cayley graph on A₄ × C₃₄](records/K3_K48_n408.md) | 2026-12-17 |
+| **R(K3, K49) ≥ 433** | 411 | – | [`K3_K49_n432.g6`](graphs/K3_K49_n432.g6) | [Cayley graph on (V₄ × C₁₈) ⋊ C₆](records/K3_K49_n432.md) | 2026-12-17 |
 | **R(K4, K11) ≥ 103** | 102 | 170 [AnM2/AnM3] | [`K4_K11_n102.g6`](graphs/K4_K11_n102.g6) | [Tabu search, AlphaEvolve R(4,13) method](records/K4_K11_n102.md) | 2026-12-10 |
-| **R(K4, K14) ≥ 151** | 148 | 307 [AnM2/AnM3] | [`K4_K14_n150.g6`](graphs/K4_K14_n150.g6) | [Tabu search (AlphaEvolve's R(4,13) method)](records/K4_K14_n150.md) | 2026-12-05 |
-| **R(K4, K18) ≥ 212** | 205 | – | [`K4_K18_n211.g6`](graphs/K4_K18_n211.g6) | [Tabu search, AlphaEvolve R(4,13) method](records/K4_K18_n211.md) | 2026-12-10 |
+| **R(K4, K14) ≥ 152** | 148 | 307 [AnM2/AnM3] | [`K4_K14_n151.g6`](graphs/K4_K14_n151.g6) | [Simulated annealing](records/K4_K14_n151.md) | 2026-12-12 |
+| **R(K4, K15) ≥ 165** | 163 | 364 [AnM2/AnM3] | [`K4_K15_n164.g6`](graphs/K4_K15_n164.g6) | [Tabu search, adapted from AlphaEvolve](records/K4_K15_n164.md) | 2026-12-13 |
+| **R(K4, K17) ≥ 201** | 200 | – | [`K4_K17_n200.g6`](graphs/K4_K17_n200.g6) | [Tabu search](records/K4_K17_n200.md) | 2026-12-13 |
+| **R(K4, K18) ≥ 215** | 211 | – | [`K4_K18_n214.g6`](graphs/K4_K18_n214.g6) | [Tabu search](records/K4_K18_n214.md) | 2026-12-12 |
 | **R(K4, K19) ≥ 253** | 219 | – | [`K4_K19_n252.g6`](graphs/K4_K19_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K19_n252.md) | 2026-12-02 |
 | **R(K4, K24) ≥ 370** | 324 | – | [`K4_K24_n369.g6`](graphs/K4_K24_n369.g6) | [Lindsay–Cain Z457 quartic-residue graph minus 88 vertices](records/K4_K24_n369.md) | 2026-12-05 |
 | **R(K5, K12) ≥ 225** | 203 | 672 [AnM3/AnM4] | [`K5_K12_n224.g6`](graphs/K5_K12_n224.g6) | [Cayley graph on Z16 × Z2 × Z7 (multiplier orbits)](records/K5_K12_n224.md) | 2026-11-24 |
@@ -45,6 +60,9 @@ several cells; it then appears once per cell.
 | **R(K5, K22) ≥ 507** | 492 | – | [`K5_K22_n506.g6`](graphs/K5_K22_n506.g6) | [Circulant on Z506 (multiplier orbits)](records/K5_K22_n506.md) | 2026-12-04 |
 | **R(K5, K23) ≥ 611** | 521 | – | [`K5_K23_n610.g6`](graphs/K5_K23_n610.g6) | [Circulant on Z610 (multiplier orbits)](records/K5_K23_n610.md) | 2026-12-04 |
 | **R(K6, K15) ≥ 404** | 401 | 4305 [AnM2/AnM3] | [`K6_K15_n403.g6`](graphs/K6_K15_n403.g6) | [Circulant on Z403 (multiplier orbits)](records/K6_K15_n403.md) | 2026-12-01 |
+| **R(K7, K14) ≥ 557** | 553 | 9260 [AnM2/AnM3] | [`K7_K14_n556.g6`](graphs/K7_K14_n556.g6) | [Tabu repair of a four-copy construction](records/K7_K14_n556.md) | 2026-12-13 |
+| **R(K8, K23) ≥ 1778** (checked once) | 1677 | – | [`K8_K23_n1777.g6`](graphs/K8_K23_n1777.g6) | [Cubic residues modulo 1777](records/K8_K23_n1777.md) | 2026-12-18 |
+| **R(K8, K25) ≥ 2720** (checked once) | 2449 | – | [`K8_K25_n2719.g6`](graphs/K8_K25_n2719.g6) | [Cubic residues modulo 2719](records/K8_K25_n2719.md) | 2026-12-19 |
 
 ## Records involving K − e
 
@@ -52,6 +70,7 @@ several cells; it then appears once per cell.
 |---|---|---|---|---|---|
 | **R(K3, K11-e) ≥ 43** | 42 | 45 [GoeR2] | [`K3_K11e_n42.g6`](graphs/K3_K11e_n42.g6) | [Vertex ladder with tabu repair (cold start)](records/K3_K11e_n42.md) | 2026-12-03 |
 | **R(K3, K16-e) ≥ 75** | 74 | 91 [GoeR2] | [`K3_K16e_n74.g6`](graphs/K3_K16e_n74.g6) | [Simulated annealing under Z27 symmetry](records/K3_K16e_n74.md) | 2026-12-10 |
+| **R(K3, K18-e) ≥ 94** | 93 | – | [`K3_K18e_n93.g6`](graphs/K3_K18e_n93.g6) | [Tabu search, adapted from AlphaEvolve](records/K3_K18e_n93.md) | 2026-12-12 |
 | **R(K3, K21-e) ≥ 113** | 111 | – | [`K3_K21e_n112.g6`](graphs/K3_K21e_n112.g6) | [Cayley graph on SmallGroup(112,8)](records/K3_K21e_n112.md) | 2026-12-02 |
 | **R(K3, K22-e) ≥ 123** | 122 | – | [`K3_K22e_n122.g6`](graphs/K3_K22e_n122.g6) | [2-block voltage lift over Z61](records/K3_K22e_n122.md) | 2026-12-03 |
 | **R(K4-e, K9) ≥ 43** | 41 | 53 [BZ2] | [`K4e_K9_n42.g6`](graphs/K4e_K9_n42.g6) | [Simulated annealing under an imposed Z6 symmetry (cold start)](records/K4e_K9_n42.md) | 2026-12-03 |
@@ -77,7 +96,6 @@ several cells; it then appears once per cell.
 | **R(K4-e, K25) ≥ 172** | 160 | – | [`K4e_K25_n171.g6`](graphs/K4e_K25_n171.g6) | [Cayley graph on SmallGroup(171,3)](records/K4e_K25_n171.md) | 2026-12-02 |
 | **R(K4, K13-e) ≥ 132** | 129 | – | [`K4_K13e_n131.g6`](graphs/K4_K13e_n131.g6) | [Tabu search (AlphaEvolve's R(4,13) method)](records/K4_K13e_n131.md) | 2026-12-05 |
 | **R(K4, K14-e) ≥ 141** | 139 | – | [`K4_K14e_n140.g6`](graphs/K4_K14e_n140.g6) | [Vertex ladder (AlphaEvolve's R(4,15) method)](records/K4_K14e_n140.md) | 2026-12-05 |
-| **R(K4, K16-e) ≥ 165** | 163 | – | [`K4_K16e_n164.g6`](graphs/K4_K16e_n164.g6) | [Cayley graph on SmallGroup(164,3)](records/K4_K16e_n164.md) | 2026-11-25 |
 | **R(K4, K17-e) ≥ 200** | 174 | – | [`K4_K17e_n199.g6`](graphs/K4_K17e_n199.g6) | [Circulant on Z199 (multiplier orbits)](records/K4_K17e_n199.md) | 2026-11-26 |
 | **R(K4, K18-e) ≥ 203** | 200 | – | [`K4_K18e_n202.g6`](graphs/K4_K18e_n202.g6) | [Z199 circulant plus three clones of a triangle](records/K4_K18e_n202.md) | 2026-12-05 |
 | **R(K4, K19-e) ≥ 217** | 211 | – | [`K4_K19e_n216.g6`](graphs/K4_K19e_n216.g6) | [Cayley graph on SmallGroup(216,46)](records/K4_K19e_n216.md) | 2026-12-02 |
@@ -125,8 +143,15 @@ several cells; it then appears once per cell.
 | **R(K7-e, K8-e) ≥ 126** | 115 | 432 [BZ3] | [`K7e_K8e_n125.g6`](graphs/K7e_K8e_n125.g6) | [Cayley graph on GF(125)+ = Z5^3 (field orbits)](records/K7e_K8e_n125.md) | 2026-11-25 |
 | **R(K7-e, K9) ≥ 193** | 183 | 1053 [BZ3] | [`K7e_K9_n192.g6`](graphs/K7e_K9_n192.g6) | [2-block voltage lift over SmallGroup(96,160)](records/K7e_K9_n192.md) | 2026-11-27 |
 | **R(K7, K13-e) ≥ 509** | 420 | – | [`K7_K13e_n508.g6`](graphs/K7_K13e_n508.g6) | [Circulant on Z508 (multiplier orbits)](records/K7_K13e_n508.md) | 2026-12-02 |
-| **R(K7, K14-e) ≥ 515** | 513 | – | [`K7_K14e_n514.g6`](graphs/K7_K14e_n514.g6) | [Z508 circulant plus six clones of a 6-clique](records/K7_K14e_n514.md) | 2026-12-05 |
 | **R(K8-e, K9) ≥ 257** | 252 | 2293 [BZ3] | [`K8e_K9_n256.g6`](graphs/K8e_K9_n256.g6) | [Cayley graph on SmallGroup(256,5610)](records/K8e_K9_n256.md) | 2026-11-25 |
+| **R(K8-e, K22-e) ≥ 1238** (checked once) | 1214 | – | [`K8e_K22e_n1237.g6`](graphs/K8e_K22e_n1237.g6) | [Cubic residues modulo 1237](records/K8e_K22e_n1237.md) | 2026-12-18 |
+| **R(K8-e, K22) ≥ 1250** (checked once) | 1226 | – | [`K8e_K22_n1249.g6`](graphs/K8e_K22_n1249.g6) | [Cubic residues modulo 1249](records/K8e_K22_n1249.md) | 2026-12-18 |
+| **R(K8-e, K24-e) ≥ 1460** (checked once) | 1253 | – | [`K8e_K24e_n1459.g6`](graphs/K8e_K24e_n1459.g6) | [Cubic residues modulo 1459](records/K8e_K24e_n1459.md) | 2026-12-18 |
+| **R(K8-e, K24) ≥ 1802** (checked once) | 1273 | – | [`K8e_K24_n1801.g6`](graphs/K8e_K24_n1801.g6) | [Cubic residues modulo 1801](records/K8e_K24_n1801.md) | 2026-12-18 |
+| **R(K8-e, K25-e) ≥ 1988** (checked once) | 1273 | – | [`K8e_K25e_n1987.g6`](graphs/K8e_K25e_n1987.g6) | [Cubic residues modulo 1987](records/K8e_K25e_n1987.md) | 2026-12-19 |
+| **R(K8, K25-e) ≥ 2270** (checked once) | 1950 | – | [`K8_K25e_n2269.g6`](graphs/K8_K25e_n2269.g6) | [Cubic residues modulo 2269](records/K8_K25e_n2269.md) | 2026-12-19 |
+| **R(K10-e, K23) ≥ 2400** (checked once) | 2101 | – | [`K10e_K23_n2399.g6`](graphs/K10e_K23_n2399.g6) | [Cyclotomic classes of index 11 modulo 2399](records/K10e_K23_n2399.md) | 2026-12-19 |
+| **R(K10-e, K25-e) ≥ 2442** (checked once) | 2201 | – | [`K10e_K25e_n2441.g6`](graphs/K10e_K25e_n2441.g6) | [Cyclotomic classes of index 10 modulo 2441](records/K10e_K25e_n2441.md) | 2026-12-19 |
 
 ## Records from gluing constructions
 
@@ -138,16 +163,17 @@ Witnesses built from smaller graphs by a gluing construction: copies of known gr
 | **R(K4, K21) ≥ 265** | 257 | – | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 |
 | **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
 | **R(K5, K25) ≥ 632** | 628 | – | [`K5_K25_n631.g6`](graphs/K5_K25_n631.g6) | [XSR gluing: Z610 plus a 13-vertex (5,3)-graph](records/K5_K25_n631.md) | 2026-12-10 |
-| **R(K6, K24) ≥ 1100** | 1092 | – | [`K6_K24_n1099.g6`](graphs/K6_K24_n1099.g6) | [XSR gluing: cubic-residue Z1069 plus a 17-vertex (6,3)-graph](records/K6_K24_n1099.md) | 2026-12-10 |
-| **R(K6, K25) ≥ 1122** | 1110 | – | [`K6_K25_n1121.g6`](graphs/K6_K25_n1121.g6) | [Cubic-residue Z1069 glued to a 35-vertex (6,4)-graph over a 17-vertex common part](records/K6_K25_n1121.md) | 2026-12-07 |
+| **R(K6, K24) ≥ 1101** | 1092 | – | [`K6_K24_n1100.g6`](graphs/K6_K24_n1100.g6) | [Xu–Shao–Radziszowski gluing of orders 1069 and 17](records/K6_K24_n1100.md) | 2026-12-15 |
+| **R(K6, K25) ≥ 1123** | 1110 | – | [`K6_K25_n1122.g6`](graphs/K6_K25_n1122.g6) | [Xu–Shao–Radziszowski gluing of orders 1069 and 35](records/K6_K25_n1122.md) | 2026-12-15 |
+| **R(K7, K13) ≥ 515** | 513 | 6653 [AnM2/AnM3] | [`K7_K13_n514.g6`](graphs/K7_K13_n514.g6) | [Two copies of Mathon H204 with a repaired overlap](records/K7_K13_n514.md) | 2026-12-13 |
 | **R(K7, K15) ≥ 601** | 589 | 12635 [AnM2/AnM3] | [`K7_K15_n600.g6`](graphs/K7_K15_n600.g6) | [Four copies of the 150-vertex (4,14)-graph (XXER Theorem 9)](records/K7_K15_n600.md) | 2026-12-06 |
 | **R(K7, K20) ≥ 1009** | 933 | – | [`K7_K20_n1008.g6`](graphs/K7_K20_n1008.g6) | [Four copies of the Z252 (4,19)-graph (XXER Theorem 9)](records/K7_K20_n1008.md) | 2026-12-06 |
-| **R(K7, K24) ≥ 1280** | 1273 | – | [`K7_K24_n1279.g6`](graphs/K7_K24_n1279.g6) | [Cubic-residue Z1213 glued to a 48-vertex (7,4)-graph over an 18-vertex common part](records/K7_K24_n1279.md) | 2026-12-07 |
+| **R(K7, K24) ≥ 1282** | 1273 | – | [`K7_K24_n1281.g6`](graphs/K7_K24_n1281.g6) | [Xu–Shao–Radziszowski gluing of orders 1213 and 48](records/K7_K24_n1281.md) | 2026-12-16 |
 | **R(K7, K25) ≥ 1477** | 1385 | – | [`K7_K25_n1476.g6`](graphs/K7_K25_n1476.g6) | [Four copies of the 369-vertex (4,24)-graph (XXER Theorem 9)](records/K7_K25_n1476.md) | 2026-12-06 |
 | **R(K8, K14) ≥ 835** | 831 | – | [`K8_K14_n834.g6`](graphs/K8_K14_n834.g6) | [Four copies of H204 and three of K6 on a 7-cycle](records/K8_K14_n834.md) | 2026-12-06 |
-| **R(K8, K16) ≥ 891** | 887 | – | [`K8_K16_n890.g6`](graphs/K8_K16_n890.g6) | [Four copies of Tatarevic's (7,8;218) graph and three of K6 on a 7-cycle](records/K8_K16_n890.md) | 2026-12-06 |
+| **R(K8, K16) ≥ 923** | 891 | – | [`K8_K16_n922.g6`](graphs/K8_K16_n922.g6) | [Four layers of Mathon H204 with a split core](records/K8_K16_n922.md) | 2026-12-17 |
 | **R(K8, K22) ≥ 1635** | 1631 | – | [`K8_K22_n1634.g6`](graphs/K8_K22_n1634.g6) | [Four copies of the XXER (7,11;404) graph and three of K6 on a 7-cycle](records/K8_K22_n1634.md) | 2026-12-06 |
-| **R(K9, K11) ≥ 618** | 617 | 14631 [AnM3] | [`K9_K11_n617.g6`](graphs/K9_K11_n617.g6) | [AlphaEvolve's two R(9,11) pieces glued over an 18-vertex common part (17 before)](records/K9_K11_n617.md) | 2026-12-07 |
+| **R(K9, K11) ≥ 620** | 617 | 14631 [AnM3] | [`K9_K11_n619.g6`](graphs/K9_K11_n619.g6) | [Xu–Shao–Radziszowski gluing of orders 564 and 35](records/K9_K11_n619.md) | 2026-12-15 |
 | **R(K9, K13) ≥ 897** | 873 | 64864 [HW+] | [`K9_K13_n896.g6`](graphs/K9_K13_n896.g6) | [Four copies of the Z16 x Z2 x Z7 (5,12)-graph (XXER Theorem 9)](records/K9_K13_n896.md) | 2026-12-06 |
 | **R(K9, K14) ≥ 953** | 929 | – | [`K9_K14_n952.g6`](graphs/K9_K14_n952.g6) | [Four copies of the D119 (5,13)-graph (XXER Theorem 9)](records/K9_K14_n952.md) | 2026-12-06 |
 | **R(K9, K16) ≥ 1146** | 1141 | – | [`K9_K16_n1145.g6`](graphs/K9_K16_n1145.g6) | [Four copies of Paley Q281 and three of K7 on a 7-cycle](records/K9_K16_n1145.md) | 2026-12-06 |
@@ -158,7 +184,10 @@ Witnesses built from smaller graphs by a gluing construction: copies of known gr
 | **R(K10, K14) ≥ 1029** | 1023 | – | [`K10_K14_n1028.g6`](graphs/K10_K14_n1028.g6) | [Four copies of Kuznetsov's Z251 circulant (complement) and three of K8 on a 7-cycle](records/K10_K14_n1028.md) | 2026-12-06 |
 | **R(K10, K16) ≥ 1337** | 1331 | – | [`K10_K16_n1336.g6`](graphs/K10_K16_n1336.g6) | [Four copies of Kuznetsov's Z328 circulant and three of K8 on a 7-cycle](records/K10_K16_n1336.md) | 2026-12-06 |
 | **R(K10, K18) ≥ 2281** | 2275 | – | [`K10_K18_n2280.g6`](graphs/K10_K18_n2280.g6) | [Four copies of Mathon's (9,9;564) graph and three of K8 on a 7-cycle](records/K10_K18_n2280.md) | 2026-12-06 |
-| **R(K10, K22) ≥ 2489** | 2483 | – | [`K10_K22_n2488.g6`](graphs/K10_K22_n2488.g6) | [Four copies of AlphaEvolve's (9,11;616) graph and three of K8 on a 7-cycle](records/K10_K22_n2488.md) | 2026-12-06 |
+| **R(K10, K19) ≥ 2336** | 2321 | – | [`K10_K19_n2335.g6`](graphs/K10_K19_n2335.g6) | [Four layers of Mathon H564 with a split core](records/K10_K19_n2335.md) | 2026-12-17 |
+| **R(K10, K20) ≥ 2415** | 2357 | – | [`K10_K20_n2414.g6`](graphs/K10_K20_n2414.g6) | [Four layers of Mathon H564 with a split appendix](records/K10_K20_n2414.md) | 2026-12-17 |
+| **R(K10, K21) ≥ 2498** | 2465 | – | [`K10_K21_n2497.g6`](graphs/K10_K21_n2497.g6) | [Four layers of Mathon H564 with a split appendix](records/K10_K21_n2497.md) | 2026-12-17 |
+| **R(K10, K22) ≥ 2563** | 2489 | – | [`K10_K22_n2562.g6`](graphs/K10_K22_n2562.g6) | [Four layers of Mathon H564 with a split appendix](records/K10_K22_n2562.md) | 2026-12-17 |
 | **R(K10, K24) ≥ 2937** | 2931 | – | [`K10_K24_n2936.g6`](graphs/K10_K24_n2936.g6) | [Four copies of the XXER (9,12;728) graph and three of K8 on a 7-cycle](records/K10_K24_n2936.md) | 2026-12-06 |
 
 <!-- records-table:end -->
@@ -178,7 +207,7 @@ The page for each record describes the search that produced it.
   graph from it. Most of the larger ones require the connection set to be a union of orbits of a
   small symmetry group (multipliers x ↦ ax for abelian groups, field multiplications and Frobenius
   for GF(q), one group automorphism for non-abelian groups), which cuts the SAT problem to a few
-  dozen variables. Non-abelian records list their connection set on the page, in the element
+  dozen variables. Older non-abelian records list their connection set on the page, in the element
   order of GAP's `AsList(SmallGroup(n, k))` with the identity first.
 - **Block circulants**: a few copies of Z_m joined by circulant blocks (a voltage lift of a small
   base graph), with the same SAT search and orbit restriction; the 237-vertex (5,13)-graph is one.
@@ -194,6 +223,19 @@ graph is an explicit witness, and anyone can check it with the independent check
 their own.
 
 ## Check them yourself
+
+For the triangle-free graphs from R(3,34) through R(3,49), use the commands on each page.
+The action files give zero-based permutation generators, the connection set and a subgroup.
+The Python encoder needs NumPy and NetworkX. It checks all translated neighbourhoods and the
+saved input digest. Compile the independent-set checker with C++17 and OpenMP, keeping assertions
+enabled. The order-432 search can take several hours of CPU time. The coset search
+on 432 vertices used a variant with additional pruning.
+The bundled checker uses the same input with the original search, so node counts can differ.
+
+The [split projection proof](proofs/split-projection.md) explains the five four-layer gluings.
+The two-part checker reconstructs both embeddings and the partition from the graph itself.
+These checks need nauty’s dreadnaut on PATH. The logs summarize the original checks.
+Dates for the December 12–19 additions give the date recorded in the project catalog.
 
 ```bash
 cc -O3 -o build/kcheck checkers/kcheck.c && cc -O3 -o build/jcheck checkers/jcheck.c
@@ -229,9 +271,10 @@ used Sage's generic `subgraph_search`, which does not finish on large dense grap
 111-regular graph with K8 − e forbidden ran for hours; the pair test takes 20 s). That search is kept
 behind `--subgraph`. NetworkX enumerates every clique and is impractical on the
 largest graphs (for example the 224-vertex R(K5, K12) witness, whose complement is 140-regular).
-Records added since 2026-11-24 were checked independently when they were found (C plus NetworkX or
-Sage) and again here; their pages and `prior_verification` in `records.json` say so. Records up to
-2026-11-29 were checked here with `checkers/check.c`, an earlier bitset clique search whose logs are
+The ten cyclotomic witnesses marked **checked once** each passed one exact orbit search with
+`checkers/cyc_verify.c`. Matching the graph to its formula checks the file separately but does
+not provide a second independent Ramsey check. Each page links to its log and replay command.
+Records up to 2026-11-29 were checked here with `checkers/check.c`, an earlier bitset clique search whose logs are
 kept in `verification/`; it was retired on 2026-12-02 because it prunes far less than `kcheck.c`
 (an R(3,26) witness took over 35 minutes unfinished against 80 seconds), and every record was
 re-checked with `kj-sym` then.

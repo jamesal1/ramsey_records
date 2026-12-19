@@ -1,0 +1,4 @@
+078bd33088c7b4a9a664c944733c6135cf5ac1de0b4dc41431816a4439e39802 200 5260 K4 K17
+graph K4 200 roots clear
+complement K17 200 roots clear
+VALID

@@ -1,0 +1,19 @@
+{
+  "graph": "bb230c5e4bee29cce170325a0fc1911174fb138ef6b19bd37b8c38bc7d7e3464",
+  "n": 276,
+  "k": 37,
+  "block": 46,
+  "degree": 36,
+  "gid": 6,
+  "source": "71a502c8c7e76a7685f6eca18438c113414c60b28787b03e91af3ab929facd96",
+  "binary": "1fa7a9164b4ca8ed260a4b0fd3726ed406384909c120a9fb91b314876f369b8b",
+  "input_sha256": "3e23ba6bd442a926ed4a703d7bae8596bac317e5da28595dd5043600df4ec48c",
+  "tasks": 2382,
+  "intersections": 13090,
+  "nodes": 69964150,
+  "seconds": 3.496,
+  "threads": 3,
+  "result": "PASS",
+  "cell": "R(3,37)",
+  "original": "coset search"
+}

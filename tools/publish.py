@@ -467,6 +467,8 @@ def write_record_tables(records):
         b = f"**{bound_text(c)}**"
         if r.get("second_witness") and c is r:
             b += " (second witness)"
+        if c.get("checked_once"):
+            b += " (checked once)"
         if "superseded_by" in c:
             sup_link = link(superseder_text(ids[c["superseded_by"]], c), ids[c["superseded_by"]]["page"])
             old.append(f"| {bound_text(c)} | {c['previous_lower_bound']} | {witness_link(r)} | {how} | {r['found']} "
@@ -513,6 +515,8 @@ def page_head(rec, records):
             status = "superseded by " + link(superseder_text(sup, c), sup["page"], d)
         else:
             status = "current record" if not (c is rec and rec.get("second_witness")) else "second witness"
+            if c.get("checked_once"):
+                status += " (checked once)"
         lines.append(f"| {c['cell']} ≥ **{c['lower_bound']}** | {c['previous_lower_bound']} ({i}) "
                      f"| {upper_text(c)} | {status} |")
         why = f" {c['reason']}" if c.get("reason") else ""
@@ -581,7 +585,9 @@ def page_tail(rec):
         if c.get("prior_verification"):
             lines.append(f"| {c['cell']} ≥ {c['lower_bound']} | before publication | VALID | {c['prior_verification']} |")
     g6 = rec["files"]["graph6"]["path"]
-    if rec.get("construction"):
+    if rec.get("replay_command"):
+        lines += ["", "```bash", rec["replay_command"]]
+    elif rec.get("construction"):
         spec = json.dumps(rec["construction"])
         lines += ["", "This record rests on a proved lemma (see above); the check covers the lemma's hypotheses and that "
                   "the witness is its construction, not the whole graph.", "", "```bash"]

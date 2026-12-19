@@ -1,0 +1,4 @@
+5a42625f9b0594ea9f02a98b98cbc6dbedad9c9aae14a8fd0ce23e0419d92747 164 3899 K4 K15
+graph K4 164 roots clear
+complement K15 164 roots clear
+VALID

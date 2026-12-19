@@ -1,0 +1,19 @@
+{
+  "graph": "e3bbfca733888edbde7690fd817d4d3ea4fedd103ab52137471b7f65960e55fa",
+  "n": 244,
+  "k": 34,
+  "block": 61,
+  "degree": 33,
+  "gid": 3,
+  "source": "71a502c8c7e76a7685f6eca18438c113414c60b28787b03e91af3ab929facd96",
+  "binary": "1fa7a9164b4ca8ed260a4b0fd3726ed406384909c120a9fb91b314876f369b8b",
+  "input_sha256": "12dad5a08ac124ebc6aec6fb01b4b7f95073117eac74446af3d12168c2979dea",
+  "tasks": 47192,
+  "intersections": 59926142,
+  "nodes": 142200556,
+  "seconds": 117.804,
+  "threads": 2,
+  "result": "PASS",
+  "cell": "R(3,34)",
+  "original": "vt_kcheck.py"
+}

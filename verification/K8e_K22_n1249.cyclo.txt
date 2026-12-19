@@ -1,0 +1,10 @@
+Graph6 SHA-256 ad74e1536f0ed39f06bb79f616649dd8075d3f476a27706cca2e72e8dc348d5e
+Cay(Z_1249, classes 100 of index 3), g = 7, 3 pair orbits, 8 threads; claim: no K8-e, no co-K22
+  graph K8, orbit 0 (pair {0,1}): |W| 132, tasks 2430, nodes 2432, 0.0 s: none
+  graph K8-e, orbit 1 (missing pair {0,7}): |W| 137, tasks 2811, nodes 2828, 0.0 s: none
+  graph K8-e, orbit 2 (missing pair {0,49}): |W| 146, tasks 3405, nodes 3446, 0.0 s: none
+    50000/102345 tasks  10 s
+    100000/102345 tasks  101 s
+  complement K22, orbit 1 (pair {0,7}): |W| 552, tasks 102345, nodes 1535690231, 106.3 s: none
+  complement K22, orbit 2 (pair {0,49}): |W| 132, tasks 2430, nodes 2430, 0.0 s: none
+VALID: R(J8,K22) >= 1250

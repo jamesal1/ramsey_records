@@ -1,0 +1,4 @@
+9574a47ccf85fccccb3d7b7a4c6c5d527a0dc49f0e131ccf02d8d676dbb2bce6 93 735 K3 J18
+graph K3 93 roots clear
+complement J18 93 roots clear
+VALID

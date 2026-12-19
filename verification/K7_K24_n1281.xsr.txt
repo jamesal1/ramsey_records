@@ -1,0 +1,5 @@
+Graph6 SHA-256 b49427d98fc1bf22ef729cb14f34c37f40554318c592d1b1fa2f8a42757e8aeb
+structure OK: core 1213 + appendix 48 + copies 20, parts 19 + 1
+appendix (48 vertices) is a (K7,K4)-graph: appendix.g6: |Aut|=1 orbits=48 (nauty 0.0s) orbit split: n=48: no K7 in the graph, no K4 in the complement (orbit split depth 2: 346 + 223 pieces, slowest 0.0s) [0.3s]
+core (1213 vertices) is a (K7,K21)-graph: core.g6: |Aut|=490052 orbits=1 (nauty 0.4s) orbit split: n=1213: no K7 in the graph, no K21 in the complement (orbit split depth 2, slow pieces refined to depth 3: 1 + 507 pieces, slowest 9.6s) [128.7s]
+VERIFIED graphs/K7_K24_n1281.g6 1282 K7/K24

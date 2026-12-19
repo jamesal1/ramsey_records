@@ -1,0 +1,8 @@
+Graph6 SHA-256 b568f11c7f63f03a3b10187bd9d665cc3cacfa1cf9b172b54f8553811fc9f54f
+reused appendix indices 17 collision repairs 5
+base 204 appendix 58 doubled 48 within-layer disagreements 94
+appendix (58 vertices) is a (K8,K4)-graph: appendix.g6: |Aut|=1 orbits=58 (nauty 0.0s) orbit split: n=58: no K8 in the graph, no K4 in the complement (orbit split depth 2: 604 + 304 pieces, slowest 0.0s) [1.7s]
+mixed graph on 154 vertices has no K8
+checked all 401 added edges in the final core
+base (204 vertices) is a (K7,K7)-graph: base.g6: |Aut|=1030200 orbits=1 (nauty 0.0s) orbit split: n=204: no K7 in the graph, no K7 in the complement (orbit split depth 2: 1 + 1 pieces, slowest 0.0s) [13.8s]
+VERIFIED graphs/K8_K16_n922.g6 923 K8/K16
