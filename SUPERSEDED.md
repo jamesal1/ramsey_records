@@ -30,6 +30,7 @@ Each row links to the earlier witness, its discovery, and the record that first 
 | R(K4, K19) ≥ 221 | 219 | [`K4_K19_n220.g6`](graphs/K4_K19_n220.g6) | [Circulant on Z220 (multiplier orbits)](records/K4_K19_n220.md) | 2026-11-28 | [≥ 239](records/K4_K19_n238.md) |
 | R(K4, K20-e) ≥ 230 | 219 | [`K4_K20e_n229.g6`](graphs/K4_K20e_n229.g6) | [Circulant on Z229 (multiplier orbits)](records/K4_K20e_n229.md) | 2026-11-26 | [R(K4, K19) ≥ 239](records/K4_K19_n238.md) |
 | R(K4, K20) ≥ 253 | 252 | [`K4_K20_n252.g6`](graphs/K4_K20_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K20_n252.md) | 2026-12-01 | [≥ 259](records/K4_K20_n258.md) |
+| R(K4, K21) ≥ 265 | 257 | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 | [≥ 267](records/K4_K21_n266.md) |
 | R(K4, K24) ≥ 369 | 324 | [`K4_K24_n368.g6`](graphs/K4_K24_n368.g6) | [Lindsay–Cain Z457 quartic-residue graph minus 89 vertices](records/K4_K24_n368.md) | 2026-11-28 | [≥ 370](records/K4_K24_n369.md) |
 | R(K5-e, K8-e) ≥ 67 | 66 | [`K5e_K8e_n66.g6`](graphs/K5e_K8e_n66.g6) | [VO64 + 2 vertices by SAT](records/K5e_K8e_n66.md) | 2026-11-19 | [≥ 68](records/K5e_K8e_n67.md) |
 | R(K5-e, K8) ≥ 72 | 69 | [`K5e_K8_n71.g6`](graphs/K5e_K8_n71.g6) | [VO64 ⊔ K4, then a SAT ladder](records/K5e_K8_n71.md) | 2026-11-20 | [≥ 73](records/K5e_K8_n72.md) |
@@ -52,12 +53,16 @@ Each row links to the earlier witness, its discovery, and the record that first 
 | R(K6-e, K21-e) ≥ 434 | 424 | [`K6e_K21e_n433.g6`](graphs/K6e_K21e_n433.g6) | [Circulant on Z433 (multiplier orbits)](records/K6e_K21e_n433.md) | 2026-12-04 | [R(K5, K20) ≥ 441](records/K5_K20_n440.md) |
 | R(K6-e, K21) ≥ 452 | 445 | [`K6e_K21_n451.g6`](graphs/K6e_K21_n451.g6) | [Circulant on Z451 (multiplier orbits)](records/K6e_K21_n451.md) | 2026-12-03 | [≥ 456](records/K6e_K21_n455.md) |
 | R(K6-e, K23-e) ≥ 498 | 492 | [`K6e_K23e_n497.g6`](graphs/K6e_K23e_n497.g6) | [Circulant on Z497 (multiplier orbits)](records/K6e_K23e_n497.md) | 2026-12-04 | [R(K5, K22) ≥ 507](records/K5_K22_n506.md) |
+| R(K6, K15) ≥ 404 | 401 | [`K6_K15_n403.g6`](graphs/K6_K15_n403.g6) | [Circulant on Z403 (multiplier orbits)](records/K6_K15_n403.md) | 2026-12-01 | [≥ 413](records/K6_K15_n412.md) |
 | R(K6, K24) ≥ 1100 | 1092 | [`K6_K24_n1099.g6`](graphs/K6_K24_n1099.g6) | [XSR gluing: cubic-residue Z1069 plus a 17-vertex (6,3)-graph](records/K6_K24_n1099.md) | 2026-12-10 | [≥ 1101](records/K6_K24_n1100.md) |
 | R(K6, K25) ≥ 1122 | 1110 | [`K6_K25_n1121.g6`](graphs/K6_K25_n1121.g6) | [Cubic-residue Z1069 glued to a 35-vertex (6,4)-graph over a 17-vertex common part](records/K6_K25_n1121.md) | 2026-12-07 | [≥ 1123](records/K6_K25_n1122.md) |
 | R(K7, K14-e) ≥ 515 | 513 | [`K7_K14e_n514.g6`](graphs/K7_K14e_n514.g6) | [Z508 circulant plus six clones of a 6-clique](records/K7_K14e_n514.md) | 2026-12-05 | [R(K7, K13) ≥ 515](records/K7_K13_n514.md) |
 | R(K7, K24) ≥ 1280 | 1273 | [`K7_K24_n1279.g6`](graphs/K7_K24_n1279.g6) | [Cubic-residue Z1213 glued to a 48-vertex (7,4)-graph over an 18-vertex common part](records/K7_K24_n1279.md) | 2026-12-07 | [≥ 1282](records/K7_K24_n1281.md) |
 | R(K7, K24) ≥ 1277 | 1273 | [`K7_K24_n1276.g6`](graphs/K7_K24_n1276.g6) | [Four copies of the 319-vertex (4,23)-graph (XXER Theorem 9)](records/K7_K24_n1276.md) | 2026-12-06 | [≥ 1280](records/K7_K24_n1279.md) |
 | R(K8, K16) ≥ 891 | 887 | [`K8_K16_n890.g6`](graphs/K8_K16_n890.g6) | [Four copies of Tatarevic's (7,8;218) graph and three of K6 on a 7-cycle](records/K8_K16_n890.md) | 2026-12-06 | [≥ 923](records/K8_K16_n922.md) |
+| R(K9, K11) ≥ 620 | 617 | [`K9_K11_n619.g6`](graphs/K9_K11_n619.g6) | [Xu–Shao–Radziszowski gluing of orders 564 and 35](records/K9_K11_n619.md) | 2026-12-15 | [≥ 622](records/K9_K11_n621.md) |
 | R(K9, K11) ≥ 618 | 617 | [`K9_K11_n617.g6`](graphs/K9_K11_n617.g6) | [AlphaEvolve's two R(9,11) pieces glued over an 18-vertex common part (17 before)](records/K9_K11_n617.md) | 2026-12-07 | [≥ 620](records/K9_K11_n619.md) |
+| R(K10, K12) ≥ 859 | 858 | [`K10_K12_n858.g6`](graphs/K10_K12_n858.g6) | [Isaac Liu — one-part gluing on Paley(797)](records/K10_K12_n858.md) | 2026-12-11 | [≥ 862](records/K10_K12_n861.md) |
+| R(K10, K12) ≥ 858 | 856 | [`K10_K12_n857.g6`](graphs/K10_K12_n857.g6) | [Paley Q797 glued to a 36-vertex (10,3)-graph over a 24-vertex common part](records/K10_K12_n857.md) | 2026-12-06 | [≥ 859](records/K10_K12_n858.md) |
 | R(K10, K12) ≥ 857 | 856 | [`K10_K12_n856.g6`](graphs/K10_K12_n856.g6) | [Paley Q797 glued to a 35-vertex (10,3)-graph over a 24-vertex common part](records/K10_K12_n856.md) | 2026-12-06 | [≥ 858](records/K10_K12_n857.md) |
 | R(K10, K22) ≥ 2489 | 2483 | [`K10_K22_n2488.g6`](graphs/K10_K22_n2488.g6) | [Four copies of AlphaEvolve's (9,11;616) graph and three of K8 on a 7-cycle](records/K10_K22_n2488.md) | 2026-12-06 | [≥ 2563](records/K10_K22_n2562.md) |

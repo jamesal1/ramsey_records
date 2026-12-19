@@ -13,7 +13,7 @@ bound known without these graphs: the survey's value, or one derived from publis
 survey prints none or a derivation gives more (each page gives the source). One graph can prove
 several cells; it then appears once per cell.
 
-[Superseded records](SUPERSEDED.md)
+[Superseded records](SUPERSEDED.md) · [External witnesses and licenses](SOURCES.md)
 
 <!-- records-table:start -->
 
@@ -46,9 +46,11 @@ several cells; it then appears once per cell.
 | **R(K4, K11) ≥ 103** | 102 | 170 [AnM2/AnM3] | [`K4_K11_n102.g6`](graphs/K4_K11_n102.g6) | [Tabu search, AlphaEvolve R(4,13) method](records/K4_K11_n102.md) | 2026-12-10 |
 | **R(K4, K14) ≥ 152** | 148 | 307 [AnM2/AnM3] | [`K4_K14_n151.g6`](graphs/K4_K14_n151.g6) | [Simulated annealing](records/K4_K14_n151.md) | 2026-12-12 |
 | **R(K4, K15) ≥ 165** | 163 | 364 [AnM2/AnM3] | [`K4_K15_n164.g6`](graphs/K4_K15_n164.g6) | [Tabu search, adapted from AlphaEvolve](records/K4_K15_n164.md) | 2026-12-13 |
+| **R(K4, K17) ≥ 201** (second witness) | 200 | – | [`K4_K17_n200_b.g6`](graphs/K4_K17_n200_b.g6) | [Isaac Liu — deletion and tabu repair](records/K4_K17_n200_b.md) | 2026-12-11 |
 | **R(K4, K17) ≥ 201** | 200 | – | [`K4_K17_n200.g6`](graphs/K4_K17_n200.g6) | [Tabu search](records/K4_K17_n200.md) | 2026-12-13 |
 | **R(K4, K18) ≥ 215** | 211 | – | [`K4_K18_n214.g6`](graphs/K4_K18_n214.g6) | [Tabu search](records/K4_K18_n214.md) | 2026-12-12 |
 | **R(K4, K19) ≥ 253** | 219 | – | [`K4_K19_n252.g6`](graphs/K4_K19_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K19_n252.md) | 2026-12-02 |
+| **R(K4, K21) ≥ 267** | 265 | – | [`K4_K21_n266.g6`](graphs/K4_K21_n266.g6) | [Isaac Liu — extension of the 264-vertex graph](records/K4_K21_n266.md) | 2026-12-11 |
 | **R(K4, K24) ≥ 370** | 324 | – | [`K4_K24_n369.g6`](graphs/K4_K24_n369.g6) | [Lindsay–Cain Z457 quartic-residue graph minus 88 vertices](records/K4_K24_n369.md) | 2026-12-05 |
 | **R(K5, K12) ≥ 225** | 203 | 672 [AnM3/AnM4] | [`K5_K12_n224.g6`](graphs/K5_K12_n224.g6) | [Cayley graph on Z16 × Z2 × Z7 (multiplier orbits)](records/K5_K12_n224.md) | 2026-11-24 |
 | **R(K5, K13) ≥ 239** | 233 | 860 [AnM3/AnM4] | [`K5_K13_n238.g6`](graphs/K5_K13_n238.g6) | [Cayley graph on the dihedral group D119](records/K5_K13_n238.md) | 2026-12-02 |
@@ -59,7 +61,7 @@ several cells; it then appears once per cell.
 | **R(K5, K21) ≥ 449** | 445 | – | [`K5_K21_n448.g6`](graphs/K5_K21_n448.g6) | [Circulant on Z448 (multiplier orbits)](records/K5_K21_n448.md) | 2026-12-01 |
 | **R(K5, K22) ≥ 507** | 492 | – | [`K5_K22_n506.g6`](graphs/K5_K22_n506.g6) | [Circulant on Z506 (multiplier orbits)](records/K5_K22_n506.md) | 2026-12-04 |
 | **R(K5, K23) ≥ 611** | 521 | – | [`K5_K23_n610.g6`](graphs/K5_K23_n610.g6) | [Circulant on Z610 (multiplier orbits)](records/K5_K23_n610.md) | 2026-12-04 |
-| **R(K6, K15) ≥ 404** | 401 | 4305 [AnM2/AnM3] | [`K6_K15_n403.g6`](graphs/K6_K15_n403.g6) | [Circulant on Z403 (multiplier orbits)](records/K6_K15_n403.md) | 2026-12-01 |
+| **R(K6, K15) ≥ 413** | 404 | 4305 [AnM2/AnM3] | [`K6_K15_n412.g6`](graphs/K6_K15_n412.g6) | [Will Mitchell — Frobenius Cayley graph with ten apex vertices](records/K6_K15_n412.md) | 2026-12-16 |
 | **R(K7, K14) ≥ 557** | 553 | 9260 [AnM2/AnM3] | [`K7_K14_n556.g6`](graphs/K7_K14_n556.g6) | [Tabu repair of a four-copy construction](records/K7_K14_n556.md) | 2026-12-13 |
 | **R(K8, K23) ≥ 1778** (checked once) | 1677 | – | [`K8_K23_n1777.g6`](graphs/K8_K23_n1777.g6) | [Cubic residues modulo 1777](records/K8_K23_n1777.md) | 2026-12-18 |
 | **R(K8, K25) ≥ 2720** (checked once) | 2449 | – | [`K8_K25_n2719.g6`](graphs/K8_K25_n2719.g6) | [Cubic residues modulo 2719](records/K8_K25_n2719.md) | 2026-12-19 |
@@ -160,7 +162,6 @@ Witnesses built from smaller graphs by a gluing construction: copies of known gr
 | Bound | Before | Upper bound | Witness | How it was found | Found |
 |---|---|---|---|---|---|
 | **R(K4, K20) ≥ 259** | 252 | – | [`K4_K20_n258.g6`](graphs/K4_K20_n258.g6) | [Z252 circulant plus a triangle and three clones](records/K4_K20_n258.md) | 2026-12-03 |
-| **R(K4, K21) ≥ 265** | 257 | – | [`K4_K21_n264.g6`](graphs/K4_K21_n264.g6) | [Z252 circulant plus two triangle attachments](records/K4_K21_n264.md) | 2026-12-03 |
 | **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
 | **R(K5, K25) ≥ 632** | 628 | – | [`K5_K25_n631.g6`](graphs/K5_K25_n631.g6) | [XSR gluing: Z610 plus a 13-vertex (5,3)-graph](records/K5_K25_n631.md) | 2026-12-10 |
 | **R(K6, K24) ≥ 1101** | 1092 | – | [`K6_K24_n1100.g6`](graphs/K6_K24_n1100.g6) | [Xu–Shao–Radziszowski gluing of orders 1069 and 17](records/K6_K24_n1100.md) | 2026-12-15 |
@@ -173,14 +174,14 @@ Witnesses built from smaller graphs by a gluing construction: copies of known gr
 | **R(K8, K14) ≥ 835** | 831 | – | [`K8_K14_n834.g6`](graphs/K8_K14_n834.g6) | [Four copies of H204 and three of K6 on a 7-cycle](records/K8_K14_n834.md) | 2026-12-06 |
 | **R(K8, K16) ≥ 923** | 891 | – | [`K8_K16_n922.g6`](graphs/K8_K16_n922.g6) | [Four layers of Mathon H204 with a split core](records/K8_K16_n922.md) | 2026-12-17 |
 | **R(K8, K22) ≥ 1635** | 1631 | – | [`K8_K22_n1634.g6`](graphs/K8_K22_n1634.g6) | [Four copies of the XXER (7,11;404) graph and three of K6 on a 7-cycle](records/K8_K22_n1634.md) | 2026-12-06 |
-| **R(K9, K11) ≥ 620** | 617 | 14631 [AnM3] | [`K9_K11_n619.g6`](graphs/K9_K11_n619.g6) | [Xu–Shao–Radziszowski gluing of orders 564 and 35](records/K9_K11_n619.md) | 2026-12-15 |
+| **R(K9, K11) ≥ 622** | 620 | 14631 [AnM3] | [`K9_K11_n621.g6`](graphs/K9_K11_n621.g6) | [Will Mitchell — twin-partition gluing on MathonComp(564)](records/K9_K11_n621.md) | 2026-12-16 |
 | **R(K9, K13) ≥ 897** | 873 | 64864 [HW+] | [`K9_K13_n896.g6`](graphs/K9_K13_n896.g6) | [Four copies of the Z16 x Z2 x Z7 (5,12)-graph (XXER Theorem 9)](records/K9_K13_n896.md) | 2026-12-06 |
 | **R(K9, K14) ≥ 953** | 929 | – | [`K9_K14_n952.g6`](graphs/K9_K14_n952.g6) | [Four copies of the D119 (5,13)-graph (XXER Theorem 9)](records/K9_K14_n952.md) | 2026-12-06 |
 | **R(K9, K16) ≥ 1146** | 1141 | – | [`K9_K16_n1145.g6`](graphs/K9_K16_n1145.g6) | [Four copies of Paley Q281 and three of K7 on a 7-cycle](records/K9_K16_n1145.md) | 2026-12-06 |
 | **R(K9, K17) ≥ 1411** | 1313 | – | [`K9_K17_n1410.g6`](graphs/K9_K17_n1410.g6) | [Self-XSR gluing of Mathon's 564-vertex graph](records/K9_K17_n1410.md) | 2026-12-10 |
 | **R(K9, K20) ≥ 1681** | 1641 | – | [`K9_K20_n1680.g6`](graphs/K9_K20_n1680.g6) | [Four copies of the Z420 (5,19)-graph (XXER Theorem 9)](records/K9_K20_n1680.md) | 2026-12-06 |
 | **R(K9, K24) ≥ 2441** | 2105 | – | [`K9_K24_n2440.g6`](graphs/K9_K24_n2440.g6) | [Four copies of the Z610 (5,23)-graph (XXER Theorem 9)](records/K9_K24_n2440.md) | 2026-12-06 |
-| **R(K10, K12) ≥ 858** | 856 | 81123 [HW+] | [`K10_K12_n857.g6`](graphs/K10_K12_n857.g6) | [Paley Q797 glued to a 36-vertex (10,3)-graph over a 24-vertex common part](records/K10_K12_n857.md) | 2026-12-06 |
+| **R(K10, K12) ≥ 862** | 859 | 81123 [HW+] | [`K10_K12_n861.g6`](graphs/K10_K12_n861.g6) | [Will Mitchell — twin-partition gluing on Paley(797)](records/K10_K12_n861.md) | 2026-12-16 |
 | **R(K10, K14) ≥ 1029** | 1023 | – | [`K10_K14_n1028.g6`](graphs/K10_K14_n1028.g6) | [Four copies of Kuznetsov's Z251 circulant (complement) and three of K8 on a 7-cycle](records/K10_K14_n1028.md) | 2026-12-06 |
 | **R(K10, K16) ≥ 1337** | 1331 | – | [`K10_K16_n1336.g6`](graphs/K10_K16_n1336.g6) | [Four copies of Kuznetsov's Z328 circulant and three of K8 on a 7-cycle](records/K10_K16_n1336.md) | 2026-12-06 |
 | **R(K10, K18) ≥ 2281** | 2275 | – | [`K10_K18_n2280.g6`](graphs/K10_K18_n2280.g6) | [Four copies of Mathon's (9,9;564) graph and three of K8 on a 7-cycle](records/K10_K18_n2280.md) | 2026-12-06 |
@@ -300,4 +301,4 @@ See `CITATION.cff`. Each GitHub release is dated.
 
 ## Licence
 
-Apache License 2.0 (see `LICENSE`).
+Apache License 2.0 (see `LICENSE`), except for the [external witnesses](SOURCES.md) under MIT and CC BY 4.0.

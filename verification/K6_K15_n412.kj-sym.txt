@@ -1,0 +1,9 @@
+SHA-256 98f23626c87e91f5df9a0628581f1a358579464dc699975b83c7c9f8c55166d9
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K6_K15_n412.g6, n=412, 28569 edges; G must avoid K6, the complement K15
+mode: orbits; 4 generators, each checked to be an automorphism
+graph: |group| = 5896 enumerated; 14 vertex orbits, 29 two-level orbit pieces
+graph: no K6
+complement: |group| = 5896 enumerated; 14 vertex orbits, 51 two-level orbit pieces
+complement: no K15
+result: VALID

@@ -1,0 +1,17 @@
+SHA-256 6897e4b63f2362b55bb0fdaad0329dbe084105b55fbf7842ac7d508dc945e7a0
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4_K21_n266.g6, n=266, 8610 edges; G must avoid K4, the complement K21
+mode: base 0..251 plus 14 added vertices; 3 base generators, each checked to be an automorphism of the base
+complement (base), K21: |group| = 1008 enumerated; 1 vertex orbits, 46 two-level orbit pieces
+complement (base), K20: |group| = 1008 enumerated; 1 vertex orbits, 46 two-level orbit pieces
+complement (base), K19: |group| = 1008 enumerated; 1 vertex orbits, 46 two-level orbit pieces
+complement (base), K18: |group| = 1008 enumerated; 1 vertex orbits, 47 two-level orbit pieces
+complement (base): no K19
+complement: 107 sets of added vertices leave a search (the rest follow from the base)
+complement: no K21
+n=266 part 0/4: no K4 in the graph, no K267 in the complement
+n=266 part 1/4: no K4 in the graph, no K267 in the complement
+n=266 part 2/4: no K4 in the graph, no K267 in the complement
+n=266 part 3/4: no K4 in the graph, no K267 in the complement
+graph: no K4
+result: VALID
