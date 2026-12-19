@@ -113,7 +113,7 @@ def main():
 
     def one(rec):
         lines = []
-        tag = " (superseded)" if "superseded_by" in rec else ""
+        tag = " (superseded)" if "superseded_by" in rec or "external_superseder" in rec else ""
         lines.append(f"{rec['id']}: {rec['cell']} >= {rec['lower_bound']}{tag}")
         errs = check_record(rec, checkers, say=lines.append)
         lines += [f"    FAIL {e}" for e in errs] or ["    ok"]

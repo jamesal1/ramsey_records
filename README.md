@@ -167,7 +167,6 @@ Witnesses built from smaller graphs by a gluing construction: copies of known gr
 | **R(K6, K24) ≥ 1101** | 1092 | – | [`K6_K24_n1100.g6`](graphs/K6_K24_n1100.g6) | [Xu–Shao–Radziszowski gluing of orders 1069 and 17](records/K6_K24_n1100.md) | 2026-12-15 |
 | **R(K6, K25) ≥ 1123** | 1110 | – | [`K6_K25_n1122.g6`](graphs/K6_K25_n1122.g6) | [Xu–Shao–Radziszowski gluing of orders 1069 and 35](records/K6_K25_n1122.md) | 2026-12-15 |
 | **R(K7, K13) ≥ 515** | 513 | 6653 [AnM2/AnM3] | [`K7_K13_n514.g6`](graphs/K7_K13_n514.g6) | [Two copies of Mathon H204 with a repaired overlap](records/K7_K13_n514.md) | 2026-12-13 |
-| **R(K7, K15) ≥ 601** | 589 | 12635 [AnM2/AnM3] | [`K7_K15_n600.g6`](graphs/K7_K15_n600.g6) | [Four copies of the 150-vertex (4,14)-graph (XXER Theorem 9)](records/K7_K15_n600.md) | 2026-12-06 |
 | **R(K7, K20) ≥ 1009** | 933 | – | [`K7_K20_n1008.g6`](graphs/K7_K20_n1008.g6) | [Four copies of the Z252 (4,19)-graph (XXER Theorem 9)](records/K7_K20_n1008.md) | 2026-12-06 |
 | **R(K7, K24) ≥ 1282** | 1273 | – | [`K7_K24_n1281.g6`](graphs/K7_K24_n1281.g6) | [Xu–Shao–Radziszowski gluing of orders 1213 and 48](records/K7_K24_n1281.md) | 2026-12-16 |
 | **R(K7, K25) ≥ 1477** | 1385 | – | [`K7_K25_n1476.g6`](graphs/K7_K25_n1476.g6) | [Four copies of the 369-vertex (4,24)-graph (XXER Theorem 9)](records/K7_K25_n1476.md) | 2026-12-06 |

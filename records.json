@@ -33719,6 +33719,11 @@
   },
   {
     "id": "K7_K15_n600",
+    "external_superseder": {
+      "lower_bound": 611,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/7-15-610-1"
+    },
     "cell": "R(K7, K15)",
     "g_avoids": "K7",
     "complement_avoids": "K15",

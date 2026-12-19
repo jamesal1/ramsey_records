@@ -452,6 +452,18 @@ GLUING_INTRO = ("Witnesses built from smaller graphs by a gluing construction: c
                 "already claims a gluing record are left out.")
 
 
+def supersession_link(c, ids, from_dir=""):
+    if "superseded_by" in c:
+        sup = ids[c["superseded_by"]]
+        return link(superseder_text(sup, c), sup["page"], from_dir)
+    if "external_superseder" in c:
+        ext = c["external_superseder"]
+        if ext["lower_bound"] <= c["lower_bound"]:
+            raise ValueError(f"External bound must improve {c['cell']}")
+        return f"[≥ {ext['lower_bound']} ({ext['author']})]({ext['url']})"
+    return None
+
+
 def write_record_tables(records):
     rows = sorted(all_claims(records), key=lambda rc: (cell_key(rc[1]), -rc[1]["lower_bound"], rc[0]["found"]))
     header = ["| Bound | Before | Upper bound | Witness | How it was found | Found |",
@@ -469,8 +481,8 @@ def write_record_tables(records):
             b += " (second witness)"
         if c.get("checked_once"):
             b += " (checked once)"
-        if "superseded_by" in c:
-            sup_link = link(superseder_text(ids[c["superseded_by"]], c), ids[c["superseded_by"]]["page"])
+        sup_link = supersession_link(c, ids)
+        if sup_link:
             old.append(f"| {bound_text(c)} | {c['previous_lower_bound']} | {witness_link(r)} | {how} | {r['found']} "
                        f"| {sup_link} |")
         else:
@@ -510,9 +522,9 @@ def page_head(rec, records):
              "| Bound | Before | Upper bound | Status |", "|---|---|---|---|"]
     notes = []
     for i, c in enumerate(claims_of(rec), 1):
-        if "superseded_by" in c:
-            sup = ids[c["superseded_by"]]
-            status = "superseded by " + link(superseder_text(sup, c), sup["page"], d)
+        sup_link = supersession_link(c, ids, d)
+        if sup_link:
+            status = "superseded by " + sup_link
         else:
             status = "current record" if not (c is rec and rec.get("second_witness")) else "second witness"
             if c.get("checked_once"):
