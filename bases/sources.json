@@ -70,9 +70,5 @@
   "bases/R9_9_n564_self_relabel.g6": {
     "source": "the second 564-vertex input of the R(9,17) self-gluing witness, relabelled with the 282-vertex common part first; derived from the verified witness and checked by checkers/check_glue.py",
     "sha256": "ab0c933168c6f496d265029e7c4fbf72012a0423e5dd648b3111b6abe33a94b3"
-  },
-  "bases/Liu_H37.g6": {
-    "source": "https://doi.org/10.5281/zenodo.25075903",
-    "sha256": "bf6015c115a46b1867b2cffba9521487bd3ba7241ecec5b9f3d698b8b2a6a320"
   }
 }

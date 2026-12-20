@@ -10,7 +10,6 @@ A gluing-based witness is built by a proved construction from smaller input grap
      automorphisms (nauty) when available; for the xxer rule an input that is the graph file of a record in this
      repository (hash matching records.json, verified there with check_kj.py or check_thin.c) is not searched again;
   4. reports VALID only if all of that holds. The conclusion then follows from the theorem named in the output:
-       twins       Mitchell twin-partition gluing (proofs/TWINS.md)
        hept4       four copies of H plus three copies of a clique on the 7-cycle: R(k+1, 2p) > 4|H| + 3|C|
                    (Lean: proofs/Hept4.lean, HeptGlue.ramsey_hept; written proof proofs/HEPT4_PROOF.md)
        xsr-clique  Xu-Shao-Radziszowski 2011 Theorem 3 (DS1 2.3.h) with H = M = K_(k-1)
@@ -289,54 +288,6 @@ def check_xxer(W, a, b, spec, jobs, tmp):
           f"proofs/XXER4_PROOF.md)")
 
 
-def check_twins(W, a, b, spec, jobs, tmp):
-    """Mitchell, doi:10.5281/zenodo.25281523. Recover the twins from the witness."""
-    (ea, k), (eb, t) = parse_forbidden(a), parse_forbidden(b)
-    k, t = int(k), int(t)
-    n, m = spec["base"], spec["twins"]
-    if ea != "K" or eb != "K" or t != k + 2 or not (0 < m <= n < n + m < len(W)):
-        raise Fail("expected a (k,k) base, m copies and a (k,3) appendix")
-    mask = (1 << n) - 1
-    G = [row & mask for row in W[:n]]
-    try:
-        S = [G.index(row & mask) for row in W[n:n + m]]
-    except ValueError:
-        raise Fail("a twin does not copy a base vertex")
-    if len(set(S)) != m:
-        raise Fail("repeated original")
-    for i, u in enumerate(S):
-        for j, v in enumerate(S):
-            if ((W[n + i] >> (n + j)) ^ (G[u] >> v)) & 1:
-                raise Fail("incorrect twin adjacency")
-    if any(W[u] >> (n + m) for u in set(range(n)) - set(S)):
-        raise Fail("unmatched base vertex sees the appendix")
-    if any(not any(G[u] >> v & 1 for u, v in itertools.combinations(triple, 2))
-           for triple in itertools.combinations(S, 3)):
-        raise Fail("three independent originals")
-    H = list(range(n + m, len(W)))
-    missing = []
-    for i, u in enumerate(S):
-        if (W[u] & W[n + i]) >> (n + m):
-            raise Fail("overlapping cross neighbourhoods")
-        misses = [h for h in H if not (W[u] | W[n + i]) >> h & 1]
-        if not is_clique(W, misses):
-            raise Fail("uncovered appendix vertices do not form a clique")
-        missing.append(misses)
-    for h in H:
-        if not is_clique(W, [S[i] for i in range(m) if h in missing[i]]):
-            raise Fail("uncovered originals do not form a clique")
-
-    def induced(ids):
-        return [sum(1 << i for i, v in enumerate(ids) if W[u] >> v & 1) for u in ids]
-
-    core = S + list(range(n, len(W)))
-    print(f"  verified {n} base vertices, {m} twins, {len(H)} appendix vertices")
-    print(f"  originals in twin order: {S}")
-    kj(induced(H), a, "K3", jobs, "appendix", tmp)
-    kj(induced(core), a, f"K{len(core) + 1}", jobs, "mixed", tmp)
-    kj(G, a, a, jobs, "base", tmp)
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("graph")
@@ -351,7 +302,7 @@ def main():
     print(f"check_glue.py {args.graph} {args.a} {args.b}  rule {spec['rule']}")
     try:
         with tempfile.TemporaryDirectory() as tmp:
-            {"twins": check_twins, "hept4": check_hept4, "xsr-clique": check_xsr, "xsr": check_xsr_one_part,
+            {"hept4": check_hept4, "xsr-clique": check_xsr, "xsr": check_xsr_one_part,
              "attach": check_attach, "xxer": check_xxer}[spec["rule"]](
                 W, args.a.upper(), args.b.upper(), spec, args.jobs, tmp)
     except Fail as e:

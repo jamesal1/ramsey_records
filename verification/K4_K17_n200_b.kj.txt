@@ -1,9 +1,0 @@
-SHA-256 b8bda38b7143cd989c4c4927b67257da8436fc93bdeb821cfd187cd1c514291b
-checker: check_kj.py (kcheck.c / jcheck.c)
-graph: graphs/K4_K17_n200_b.g6, n=200, 5312 edges; G must avoid K4, the complement K17
-mode: plain kcheck.c in 4 parts
-n=200 part 0/4: no K4 in the graph, no K17 in the complement
-n=200 part 1/4: no K4 in the graph, no K17 in the complement
-n=200 part 2/4: no K4 in the graph, no K17 in the complement
-n=200 part 3/4: no K4 in the graph, no K17 in the complement
-result: VALID

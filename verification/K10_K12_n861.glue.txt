@@ -1,8 +1,0 @@
-SHA-256 79e309330c5c4e9e4b7e31f05134d6f8eeae9f9fc3f69c745ae98ab72f3e41a3
-check_glue.py graphs/K10_K12_n861.g6 K10 K12  rule twins
-  verified 797 base vertices, 25 twins, 39 appendix vertices
-  originals in twin order: [0, 26, 72, 107, 155, 203, 207, 213, 244, 265, 324, 365, 385, 431, 441, 447, 451, 540, 602, 613, 615, 680, 697, 773, 787]
-  appendix: check_kj.py K10 K3: result: VALID
-  mixed: check_kj.py K10 K90: result: VALID
-  base: check_kj.py K10 K10: result: VALID
-result: VALID
