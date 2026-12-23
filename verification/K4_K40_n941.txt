@@ -1,0 +1,8 @@
+Graph6 SHA-256 0e7b62a5b4da57c5909f8baa725d2ca788cd938aad954ab7f6f2dd0f953dd512
+Fifth-power orbit search   K4 / K40
+
+MATCH 941 vertices = Cay(Z_941, classes 10000 of index 5), g = 2, all 442270 pairs agree
+q=941 t=40 limit=35975
+progress orbit=4 done=27652/27652 nodes=118162375695 cpu_s=34454.4 workers=3
+progress orbit=6 done=1595/1595 nodes=1344 cpu_s=0.069722 workers=3
+PASS 941 40 118162377039

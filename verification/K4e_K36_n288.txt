@@ -1,0 +1,4 @@
+Graph6 SHA-256 5d2d44721a134dd2c1be695d487ca350a306169ac55c29680a1c25877b094906
+Two-layer enumeration   J4 / K36
+
+n 144 target 36 completions 0 visits 18=9086114 19=1792560 20=95966 21=2044

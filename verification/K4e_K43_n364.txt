@@ -1,0 +1,12 @@
+Graph6 SHA-256 8f35e02b050fdf21aadd121435beca9350266cdd13a447345398fd7ea4334229
+Layer and residual searches   J4 / K43
+
+K4e_K43_n364.g6 268 8dfe0771dba492274ab1501587715a813d7ec1c18d30593186adab46cfffd164
+
+Archived incremental verification
+Each step gives task count, number of forbidden sets, SHA256 of task inputs. The final line gives the full residual digest and neighborhood sizes.
+za43 184 50 2fb95777568ff50d58b1cca8c06bcb671da94d86cd4ffa27d066936207fbfbc7
+zb43 1424 8 94ecf56ae97679dddc894c3a95e96ec222f79a8deb372451b68893f443b390a4
+zc43 980 5 dc77a41f701322d7558838b221851e4c70a67602e616c97a942d5ffd296ad858
+zd43 723 0 c5a685af289d011ab275f83b150db86690a9ff4012202bed378ac433d4cf79d1
+final 268 8dfe0771dba492274ab1501587715a813d7ec1c18d30593186adab46cfffd164 [38, 39]

@@ -1,0 +1,5 @@
+Graph6 SHA-256 6efee8e9fbc55a55b049feada7768423b1d3bf7a7163b0f234cf50f515c99a53
+Layer attachment certificate   K7 / K24
+
+core 877 (1, 2) 1754 extra labels [1, 1, 1, 1, 2, 2, 2, 2]
+PASS K7_K24_n1762.g6

@@ -1,0 +1,4 @@
+Graph6 SHA-256 d2ea0f3fbcb34a740ddc0437c06d5d885ec974acd9168c559a7a72380ded9ee6
+Exact orbit search   J4 / K26
+
+|Aut|=180 orbits=1 (nauty 0.0s) orbit split: n=180: no K4 in the graph, no K26 in the complement (orbit split depth 2: 0 + 116 pieces, slowest 0.1s); no J4 in the graph (74 pair orbits) [1.4s]

@@ -1,0 +1,35 @@
+Graph6 SHA-256 0da159a4cbfb3f71b2855000491d1e15da4f60d3c29f99d716cf58b086be1f6c
+Projective cubic link searches   K7 / K25
+
+red 2631 0 link 292 excludes 5
+blue 2631 1 7 127 link 530 excludes 21
+blue 2631 1 7 163 link 518 excludes 21
+blue 2631 1 7 169 link 514 excludes 21
+blue 2631 1 7 175 link 502 excludes 21
+blue 2631 1 7 208 link 466 excludes 21
+blue 2631 1 7 118 link 444 excludes 21
+blue 2631 1 7 124 link 458 excludes 21
+blue 2631 1 7 304 link 446 excludes 21
+blue 2631 1 7 28 link 456 excludes 21
+blue 2631 1 7 22 link 438 excludes 21
+blue 2631 1 7 442 link 442 excludes 21
+blue 2631 1 7 895 link 414 excludes 21
+blue 2631 1 7 943 link 410 excludes 21
+blue 2631 1 7 574 link 386 excludes 21
+blue 2631 1 7 172 link 374 excludes 21
+blue 2631 2 11 143 link 530 excludes 21
+blue 2631 2 11 245 link 522 excludes 21
+blue 2631 2 11 254 link 502 excludes 21
+blue 2631 2 11 263 link 482 excludes 21
+blue 2631 2 11 41 link 494 excludes 21
+blue 2631 2 11 812 link 496 excludes 21
+blue 2631 2 11 821 link 466 excludes 21
+blue 2631 2 11 872 link 450 excludes 21
+blue 2631 2 11 881 link 432 excludes 21
+blue 2631 2 11 1067 link 410 excludes 21
+blue 2631 2 11 665 link 414 excludes 21
+blue 2631 2 11 779 link 402 excludes 21
+blue 2631 2 11 770 link 394 excludes 21
+blue 2631 2 11 467 link 410 excludes 21
+blue 2631 2 11 107 link 374 excludes 21
+PASS 877 K7_K25_n2634.g6

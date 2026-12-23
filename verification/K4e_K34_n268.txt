@@ -1,0 +1,5 @@
+Graph6 SHA-256 d91b551fea3541a7b2523acb12db03889c3cf8dd14f4673c49d2a7c65e40126c
+Layer and residual searches   J4 / K34
+
+K4e_K34_n268.g6 49 4eeeae3de1ec08b0657babf4f87cca566a1c776addb0ad4c6652d7cdf6a75669
+residuals passed 268

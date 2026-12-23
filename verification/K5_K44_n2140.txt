@@ -1,0 +1,6 @@
+Graph6 SHA-256 d8a01c565d04818e0cda727cc480767d6af18dea38163e41911d7dce2662ff0d
+Two-part overlap and extension check   K5 / K44
+
+Archived check, selected columns
+target matched extra lower
+44 34 4 2141

@@ -1,0 +1,7 @@
+Graph6 SHA-256 45ae070f451e19774ac4754b1404982e83a666c12f71258eb5082aff7e6fd69f
+Fifth-power orbit search   K4 / K36
+
+q=761 t=36 limit=35240
+progress orbit=7 done=8561/8561 nodes=49858790248 cpu_s=13448.5 workers=3
+progress orbit=14 done=40/40 nodes=40 cpu_s=0.005717 workers=3
+PASS 761 36 49858790288

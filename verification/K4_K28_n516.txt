@@ -1,0 +1,7 @@
+Graph6 SHA-256 72623b318dbf741fdf853a25fad40a62e059ab05ae4dfd3afb486853211dbf59
+Asymmetric copy check relative to parent   K4 / K28
+
+Parent 510 assumed independence at most 26 4a37d8dca4707b5d8bf91692370f83e3fb8bc0fd3caddb7c20cedd55d6b1d48c
+No K4. Donor order 3 anchors [0, 2, 4]
+n=6 part 0/1: no K7 in the graph, no K2 in the complement
+PASS relative to parent 516 K4 K28 72623b318dbf741fdf853a25fad40a62e059ab05ae4dfd3afb486853211dbf59

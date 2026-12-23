@@ -1,0 +1,11 @@
+Graph6 SHA-256 78d69809c925f7e2d5dfba2a877b514ac1eebcb8641928613a37f8d7c39900f4
+checkers/check_kj.py --auts   J4 / K21
+
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K4e_K21_n132.g6, n=132, 1709 edges; G must avoid J4, the complement K21
+mode: orbits; 0 generators, each checked to be an automorphism
+graph: 132/132 vertex roots, 132 edge roots, 6937 nonedge roots
+graph: no J4
+complement: 132/132 vertex roots, 132 edge roots
+complement: no K21
+result: VALID

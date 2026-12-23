@@ -1,0 +1,6 @@
+Graph6 SHA-256 7bc179e6ee5a09f4e6a997a155ebcf5f1582082c140e3a7501b7cc4d5a3fdadc
+Ordered lift certificate   K9 / K18
+
+n=48 part 0/1: no K3 in the graph, no K12 in the complement
+PASS 839 K9 demands and independent-set cap
+PASS 1728 K9 K18 7bc179e6ee5a09f4e6a997a155ebcf5f1582082c140e3a7501b7cc4d5a3fdadc

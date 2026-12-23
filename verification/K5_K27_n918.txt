@@ -1,0 +1,5 @@
+Graph6 SHA-256 8bfea5750cbd3a9f088d1c884d0ff6ad77eded43d8872d7d9d26e7ec19feac82
+Layer attachment certificate   K5 / K27
+
+core 457 (0, 2) 914 extra labels [0, 0, 2, 2]
+PASS K5_K27_n918.g6

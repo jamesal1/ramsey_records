@@ -1,0 +1,9 @@
+Graph6 SHA-256 3c660bac51877bc5d1d9c1116f50e6bfd52c55d738244fc69ed707c2cd9a9345
+checkers/check_glue.py   K9 / K14
+
+check_glue.py graphs/K9_K14_n960.g6 K9 K14  rule xxer
+  input graphs/K5_K13_n240.g6: 240 vertices
+  the witness is exactly the construction (960 vertices)
+  input: check_kj.py K5 K13: result: VALID
+  theorem: G has no K5 and no independent 13-set and l >= 5, so the four-copy graph has no K9 and no independent 14-set (Xu, Xie, Exoo and Radziszowski 2004, Theorem 9; proofs/XXER4_PROOF.md)
+result: VALID

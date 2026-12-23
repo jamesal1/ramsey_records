@@ -1,0 +1,23 @@
+Graph6 SHA-256 7f2c62f126a241f80134aa7ed6bc54c69f460c111a8507210e4a787aa48e9bc6
+Layer and residual searches   J4 / K45
+
+K4e_K45_n376.g6 {40: 392, 39: 5315} 24747
+
+V tests a 44-set plus a singleton. P tests sets using at least two vertices from each new seven-vertex block.
+376 incremental audit
+h11V and h11P give completed tasks, emitted sets and CPU seconds. V raw counts distinct completed forbidden sets, including the opposite singleton. Each edit row gives stage, pinned searches, new solutions and remaining forbidden sets in that mode. The first P run hit its time limit. It resumed at the first unfinished task in each worker and every task ID was checked.
+h11V 2917 35 1191.02
+V raw 5
+V x1V 794 0 5
+V x3V 636 0 0
+V x6V 457 0 0
+V y7V 1299 0 0
+V 2282 19a7ded2b91c1eaf4277755d1b3db9ccec13f6c4069a79e2c2fd3e7b2cf4b574
+h11P 28981 112 802.51
+P raw 112
+P x1P 4170 0 106
+P x3P 8571 0 106
+P x6P 5280 0 32
+P y7P 7725 0 0
+P 22465 d6b2fea46ac2097412bc248511b88e5cf2b769e6a34f9115e5c1a9fecee0d499
+passed

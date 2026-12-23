@@ -1,0 +1,13 @@
+Graph6 SHA-256 7ee3993b4fdfe0d6dbf572700c52a76cc07c788124f4c1103b69c1b1f6df1c68
+Coset search from graph6   K3 / K37
+
+{
+  "n": 280,
+  "k": 37,
+  "degree": 36,
+  "block": 40,
+  "tasks": 1516,
+  "intersections": 7907,
+  "nodes": 274121447,
+  "result": "PASS"
+}

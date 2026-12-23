@@ -1,0 +1,13 @@
+Graph6 SHA-256 13e148df98380855d38a8af021c867bae02f480939edd9e2d17cfb090262dd63
+Coset search from graph6   K3 / K42
+
+{
+  "n": 340,
+  "k": 42,
+  "degree": 41,
+  "block": 85,
+  "tasks": 62306,
+  "intersections": 17804389,
+  "nodes": 1947517922,
+  "result": "PASS"
+}

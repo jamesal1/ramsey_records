@@ -1,0 +1,9 @@
+Graph6 SHA-256 dc8079c477e879b2d8c795fdcdbb990cfedd3794feb35ad2c4b7666e5867e0f9
+Projective cubic link searches   K6 / J16
+
+red 417 0 link 46 excludes 4
+blue 417 1 7 link 123 excludes 13
+blue 417 2 11 link 123 excludes 13
+blue 417 0 link 184 excludes 14
+blue 417 418 link 139 excludes 14
+PASS 139 K6_K16e_n420.g6

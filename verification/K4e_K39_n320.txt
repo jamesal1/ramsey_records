@@ -1,0 +1,6 @@
+Graph6 SHA-256 85e049ab062de0c2c153807c2e84ca0811842d45b8dff43c5c6c524ae97fe59a
+Diamond and independent-set check   J4 / K39
+
+J4_K39_n320.g6 degree 47 triangles 1920 max common neighbors on an edge 1 85e049ab062de0c2c153807c2e84ca0811842d45b8dff43c5c6c524ae97fe59a
+72 held-out controls matched exhaustive subset tests, all four outcomes
+No red J4 or blue K39 by exact inverse-pair class check

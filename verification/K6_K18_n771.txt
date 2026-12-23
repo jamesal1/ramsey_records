@@ -1,0 +1,10 @@
+Graph6 SHA-256 ba34bbd454537bf7f14382b001b2c03ff962f03608668a7c1cfe149b322d428a
+Finite-field link search   K6 / K18
+
+PASS unrooted and link comparisons 16 3 7
+PASS unrooted and link comparisons 25 6 9
+PASS unrooted and link comparisons 49 5 12
+red 768 0 link 85 excludes 4
+blue 768 1 7 link 228 excludes 15
+blue 768 2 14 link 228 excludes 15
+PASS K6_K18_n771.g6

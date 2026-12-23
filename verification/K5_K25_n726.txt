@@ -1,0 +1,5 @@
+Graph6 SHA-256 fb7e651db2e4ff7b6915b43f6ca6587b430ccc8e9b909b2241924bb089f6d0eb
+Ordered lift certificate   K5 / K25
+
+n=121 part 0/1: no K3 in the graph, no K22 in the complement
+PASS 726 K5 K25 fb7e651db2e4ff7b6915b43f6ca6587b430ccc8e9b909b2241924bb089f6d0eb

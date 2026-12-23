@@ -1,0 +1,6 @@
+Graph6 SHA-256 ef192fcc5e754ada10cc4d1ec5151ab3db4f14d5c48327d525358c7e31d3d770
+Two-part overlap and extension check   K5 / K50
+
+Archived check, selected columns
+target matched extra deleted lower
+50 38 8 0 2383

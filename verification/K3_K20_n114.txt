@@ -1,0 +1,11 @@
+Graph6 SHA-256 25591b09332ecfb078d83c4d403a052090facbd2f7e306cf2fe65c8c008ea549
+checkers/check_kj.py --auts   K3 / K20
+
+checker: check_kj.py (kcheck.c / jcheck.c)
+graph: graphs/K3_K20_n114.g6, n=114, 981 edges; G must avoid K3, the complement K20
+mode: orbits; 5 generators, each checked to be an automorphism
+graph: |group| = 162 enumerated; 19 vertex orbits, 0 two-level orbit pieces
+graph: no K3
+complement: |group| = 162 enumerated; 19 vertex orbits, 267 two-level orbit pieces
+complement: no K20
+result: VALID

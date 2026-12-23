@@ -1,0 +1,6 @@
+Graph6 SHA-256 f3b3f00d93315ce6dfe90400533fffb9999ee745ddca82b6bfae7756be7268e4
+Two-part overlap and extension check   K5 / K48
+
+Archived check, selected columns
+target matched extra lower
+48 37 9 2299

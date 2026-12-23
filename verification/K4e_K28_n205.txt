@@ -1,0 +1,5 @@
+Graph6 SHA-256 6afc6b5e5864dd446b290bd9f76ee985ce5c0c9e832643cd7172c857018d0b17
+Diamond and independent-set check   J4 / K28
+
+J4_K28_n205.g6 degree 34 triangles 820 max common neighbors on an edge 1 6afc6b5e5864dd446b290bd9f76ee985ce5c0c9e832643cd7172c857018d0b17
+n=205 part 0/1: no K4 in the graph, no K28 in the complement through the --through vertices

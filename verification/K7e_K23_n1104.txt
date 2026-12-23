@@ -1,0 +1,19 @@
+Graph6 SHA-256 3f1688022e0d849b331db4ea908009bd15e96d5802fc2da8d8c181c3f0173b89
+Projective cubic link searches   J7 / K23
+
+red 1101 0 link 122 excludes 5
+red 1101 1 link 124 excludes 5
+red 1101 2 link 124 excludes 5
+blue 1101 1 7 49 link 228 excludes 19
+blue 1101 1 7 55 link 212 excludes 19
+blue 1101 1 7 151 link 196 excludes 19
+blue 1101 1 7 298 link 180 excludes 19
+blue 1101 1 7 280 link 164 excludes 19
+blue 1101 1 7 40 link 164 excludes 19
+blue 1101 2 14 98 link 228 excludes 19
+blue 1101 2 14 110 link 204 excludes 19
+blue 1101 2 14 185 link 196 excludes 19
+blue 1101 2 14 71 link 192 excludes 19
+blue 1101 2 14 215 link 188 excludes 19
+blue 1101 2 14 80 link 172 excludes 19
+PASS 367 K7e_K23_n1104.g6

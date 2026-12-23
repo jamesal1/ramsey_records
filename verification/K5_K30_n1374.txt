@@ -1,0 +1,5 @@
+Graph6 SHA-256 fb346189e617e519803bf93715e51326f843f044bcfd067a13d78af9505abb28
+Layer attachment certificate   K5 / K30
+
+core 457 (1, 2, 3) 1371 extra labels [2, 2, 2]
+PASS K5_K30_n1374.g6

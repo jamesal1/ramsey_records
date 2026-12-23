@@ -1,0 +1,17 @@
+Graph6 SHA-256 61f14e108f607641936c2791cca6fdddb8ed2a90e54adf9f6b79eb6fe23b535a
+Projective cubic link searches   J7 / K19
+
+red 849 0 link 94 excludes 5
+red 849 1 link 96 excludes 5
+red 849 2 link 96 excludes 5
+blue 849 1 10 19 link 168 excludes 15
+blue 849 1 10 145 link 168 excludes 15
+blue 849 1 10 256 link 156 excludes 15
+blue 849 1 10 196 link 156 excludes 15
+blue 849 1 10 148 link 132 excludes 15
+blue 849 2 17 32 link 168 excludes 15
+blue 849 2 17 56 link 172 excludes 15
+blue 849 2 17 158 link 152 excludes 15
+blue 849 2 17 44 link 132 excludes 15
+blue 849 2 17 221 link 136 excludes 15
+PASS 283 K7e_K19_n852.g6

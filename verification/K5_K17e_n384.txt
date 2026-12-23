@@ -1,0 +1,9 @@
+Graph6 SHA-256 56d531f03490c35c3fea8e4d4482445bda4ade5306a71371c6061b721ef4e935
+Projective cubic link searches   K5 / J17
+
+red 381 0 link 42 excludes 3
+blue 381 1 10 link 112 excludes 14
+blue 381 2 29 link 112 excludes 14
+blue 381 0 link 168 excludes 15
+blue 381 382 link 127 excludes 15
+PASS 127 K5_K17e_n384.g6

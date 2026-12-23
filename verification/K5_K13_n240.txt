@@ -1,0 +1,7 @@
+Graph6 SHA-256 4c357c22a729c3d7ccfcc4e9279447868a83f75500d10cb9120e20f162c49e33
+Projective cubic link searches   K5 / K13
+
+red 237 0 link 26 excludes 3
+blue 237 1 7 link 69 excludes 10
+blue 237 2 14 link 69 excludes 10
+PASS 79 K5_K13_n240.g6

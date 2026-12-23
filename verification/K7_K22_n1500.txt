@@ -1,0 +1,23 @@
+Graph6 SHA-256 ea5d2c0ae2f044673b52e3894023c96fdd1ac585ede58ce7b6003dcee3081da4
+Projective cubic link searches   K7 / K22
+
+red 1497 0 link 166 excludes 5
+blue 1497 1 16 31 link 296 excludes 18
+blue 1497 1 16 46 link 300 excludes 18
+blue 1497 1 16 61 link 296 excludes 18
+blue 1497 1 16 136 link 268 excludes 18
+blue 1497 1 16 130 link 256 excludes 18
+blue 1497 1 16 58 link 244 excludes 18
+blue 1497 1 16 343 link 240 excludes 18
+blue 1497 1 16 424 link 240 excludes 18
+blue 1497 1 16 274 link 236 excludes 18
+blue 1497 2 35 68 link 296 excludes 18
+blue 1497 2 35 101 link 296 excludes 18
+blue 1497 2 35 134 link 284 excludes 18
+blue 1497 2 35 185 link 260 excludes 18
+blue 1497 2 35 350 link 256 excludes 18
+blue 1497 2 35 209 link 248 excludes 18
+blue 1497 2 35 455 link 224 excludes 18
+blue 1497 2 35 140 link 224 excludes 18
+blue 1497 2 35 296 link 200 excludes 18
+PASS 499 K7_K22_n1500.g6

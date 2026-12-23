@@ -1,0 +1,7 @@
+Graph6 SHA-256 a4df034fa32bb5a7a497dcbf83217acbfc11803335ce6a2608022254c6d79ac6
+Finite-field link search   K7 / K20
+
+red pair 1029 0 link 114 excludes 5
+blue pair 1029 1 link 456 excludes 18
+blue pair 1029 2 link 456 excludes 18
+PASS K7_K20_n1032.g6

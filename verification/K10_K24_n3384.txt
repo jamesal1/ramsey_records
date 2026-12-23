@@ -1,0 +1,8 @@
+Graph6 SHA-256 f3d4ee381ec040ed52cb1000a47d1813626b3ba9756c5ad3b1cd29ece8cd3c37
+Ordered lift certificate   K10 / K24
+
+PASS empty base weighted cap 4
+PASS single states 76395 solutions 0
+PASS double states 8624221 solutions 0
+n=94 part 0/1: no K3 in the graph, no K18 in the complement
+PASS 3384 K10 K24 f3d4ee381ec040ed52cb1000a47d1813626b3ba9756c5ad3b1cd29ece8cd3c37

@@ -1,0 +1,7 @@
+Graph6 SHA-256 39ff4e1fa065053ab9a0b87dd5651bba41e73e4bd5c2cac024e2aff5529bfb1e
+Quartic determinant graph   J5 / J23
+
+PASS 200 held-out decisions
+39ff4e1fa065053ab9a0b87dd5651bba41e73e4bd5c2cac024e2aff5529bfb1e
+PASS 328 J5 K23 496800
+PASS 328 J5 J23 886526

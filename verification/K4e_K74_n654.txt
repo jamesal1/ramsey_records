@@ -1,0 +1,7 @@
+Graph6 SHA-256 281020d8693ca6c5d62a2917458c3e187ac5bb533cef89b045dd1a0d7c5b4c77
+Six layers and joint counting   J4 / K74
+
+PASS ordinary supports 27
+PASS joint 108 6 1 13 independent subsets
+n=108 part 0/1: no K3 in the graph, no K19 in the complement
+PASS 654 J4 K74 281020d8693ca6c5d62a2917458c3e187ac5bb533cef89b045dd1a0d7c5b4c77

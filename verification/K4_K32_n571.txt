@@ -1,0 +1,7 @@
+Graph6 SHA-256 7156a017407a7936583b449a650dc6d6735064fd26070536255c655ab26c8d41
+Fifth-power orbit search   K4 / K32
+
+q=571 t=32 limit=35890
+progress orbit=5 done=4592/4592 nodes=570753111 cpu_s=126.592 workers=5
+progress orbit=3 done=4/4 nodes=4 cpu_s=0.000796 workers=5
+PASS 571 32 570753115

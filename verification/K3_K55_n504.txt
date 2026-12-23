@@ -1,0 +1,7 @@
+Graph6 SHA-256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Exact coset search   K3 / K55
+
+Including boundary controls {'FAIL': 131, 'PASS': 129}
+Layer controls {'FAIL': 72, 'PASS': 72}
+start n=504 k=55 b=84 jobs=58383
+PASS 504 84 55 58383 30194953 1465134971901

@@ -1,0 +1,9 @@
+Graph6 SHA-256 5c65054833222fcb3d4c3441fe521d38a48d0cdf60e2bfe13991fe39b324b307
+kcheck.c in five parts   K4 / K24
+
+4 0 211.46 n=370 part 4/5: no K4 in the graph, no K24 in the complement
+3 0 217.221 n=370 part 3/5: no K4 in the graph, no K24 in the complement
+2 0 224.023 n=370 part 2/5: no K4 in the graph, no K24 in the complement
+1 0 230.301 n=370 part 1/5: no K4 in the graph, no K24 in the complement
+0 0 231.455 n=370 part 0/5: no K4 in the graph, no K24 in the complement
+[True, True, True, True, True]

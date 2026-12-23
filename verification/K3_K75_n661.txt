@@ -1,0 +1,7 @@
+Graph6 SHA-256 33c1e91ac99bc048b9466ae994bda87438d09b892907ab4825321d58ce720f83
+Six layers and joint counting   K3 / K75
+
+PASS ordinary supports 27
+PASS joint 108 13 2 183 independent subsets
+n=108 part 0/1: no K3 in the graph, no K19 in the complement
+PASS 661 K3 K75 33c1e91ac99bc048b9466ae994bda87438d09b892907ab4825321d58ce720f83

@@ -1,0 +1,5 @@
+Graph6 SHA-256 0c2d5937d0e57c63c458cdabaeced506e813515ba5b37bbc12450e3758154556
+Diamond and independent-set check   J4 / K32
+
+J4_K32_n253.g6 degree 40 triangles 1265 max common neighbors on an edge 1 0c2d5937d0e57c63c458cdabaeced506e813515ba5b37bbc12450e3758154556
+48 held-out controls matched exhaustive subset tests, all four outcomes

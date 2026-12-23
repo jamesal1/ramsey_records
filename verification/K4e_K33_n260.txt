@@ -1,0 +1,6 @@
+Graph6 SHA-256 234252e3fbf61a4e6ae77ac570ac05495865de22682bf5750fb312915f6a6e18
+Diamond and independent-set check   J4 / K33
+
+J4_K33_n260.g6 degree 40 triangles 1040 max common neighbors on an edge 1 234252e3fbf61a4e6ae77ac570ac05495865de22682bf5750fb312915f6a6e18
+48 held-out controls matched exhaustive subset tests, all four outcomes
+No red J4 or blue K33 by exact Cayley check through zero

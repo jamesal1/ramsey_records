@@ -443,13 +443,11 @@ def witness_link(rec, from_dir=""):
     return link(f"`{os.path.basename(p)}`", p, from_dir)
 
 
-GLUING_INTRO = ("Witnesses built from smaller graphs by a gluing construction: copies of known graphs, or a small "
-                "gadget, joined by a fixed rule. Each page names the lemma that proves the construction and the input "
-                "graphs. These records rest on the lemma, not on a search of the whole graph: `checkers/check_glue.py` "
-                "checks the lemma's hypotheses (the inputs, with `kcheck.c`/`jcheck.c`, and the clique it uses) and that "
-                "the witness is exactly the lemma's construction. Records added before this section existed were "
-                "checked directly when they were added. Cells where B. Jang (github.com/8rulerstar/ramsey-lower-bounds) "
-                "already claims a gluing record are left out.")
+GLUING_INTRO = (
+    "These witnesses combine smaller graphs. Each page gives the inputs and verification method. "
+    "See the [copy constructions](proofs/COPIES.md), [optional layers](proofs/OPTIONAL.md) "
+    "and [four-copy rule](proofs/XXER4_PROOF.md) for the arguments behind the checks."
+)
 
 
 def supersession_link(c, ids, from_dir=""):
