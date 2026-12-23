@@ -5,9 +5,9 @@ title: "New lower bounds for small Ramsey numbers"
 abstract: >-
   Explicit graphs, with exact checkers, improving lower bounds for two-colour Ramsey numbers
   of complete graphs and complete graphs minus an edge, compared with Radziszowski's dynamic
-  survey Small Ramsey Numbers (DS1.18, April 2026), Tables I and IIIa.
-version: "1.0.0"
-date-released: "2026-11-19"
+  survey Small Ramsey Numbers (DS1.18, April 2026), Tables I, II and IIIa.
+version: "1.1.0"
+date-released: "2026-12-23"
 authors:
   - family-names: "Liu"
     given-names: "James A."
