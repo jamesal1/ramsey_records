@@ -1,0 +1,6 @@
+K9_K25_n3564    R(K9, K25) ≥ 3565
+Graph6 SHA-256  2f2d7a0224e10b13ebadcb24609e3bd823eac1818b88be7a4a9cbf9433f9fc63
+Ordered double lift
+Construction replay
+
+PASS 3564 K9 K25 2f2d7a0224e10b13ebadcb24609e3bd823eac1818b88be7a4a9cbf9433f9fc63

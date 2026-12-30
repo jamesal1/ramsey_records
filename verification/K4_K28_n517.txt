@@ -1,0 +1,8 @@
+K4_K28_n517    R(K4, K28) ≥ 518
+Graph6 SHA-256  ab3c8d9f4a676035de71cefcd49f9cca81c8252ae8d9edc3c1748ebce367badc
+Core and tail projection
+Archived exact check (excerpt)
+
+n=517 part 0/1: no K4 in the graph, no K518 in the complement
+Tail independent subsets incl empty 15 max 2
+PASS K4_K28_n517.g6 518 ab3c8d9f4a676035de71cefcd49f9cca81c8252ae8d9edc3c1748ebce367badc

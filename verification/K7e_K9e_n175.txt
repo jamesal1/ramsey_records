@@ -1,0 +1,8 @@
+K7e_K9e_n175    R(K7-e, K9-e) ≥ 176
+Graph6 SHA-256  50d460faeb8bf7b95e3ae9c9136e813014436849336a2bfff08fbd4b5def3bb8
+Pair links in both colours
+Archived exact check (excerpt)
+
+points 175 degree {88} digest 50d460faeb8bf7b9
+no J 7 links 174 orders 42 54
+no J 9 links 174 orders 41 51

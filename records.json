@@ -268,7 +268,12 @@
         82
       ]
     },
-    "section": "gluing"
+    "section": "gluing",
+    "external_superseder": {
+      "lower_bound": 1219,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/10-14-1218-1"
+    }
   },
   {
     "id": "K10_K16_n1336",
@@ -422,7 +427,12 @@
     "replay_command": "python checkers/projection.py graphs/K10_K19_n2335.g6 10 19 564 39 3",
     "method_short": "Four layers of Mathon H564 with a split core",
     "method": "We used four layers of Mathon\u2019s 564-vertex graph and a 39-vertex (10,3) appendix. The last 40 vertices duplicate selected core vertices. For each doubled vertex we partitioned a closed neighbourhood on the other side between the two copies.\n\nThe [projection argument](../proofs/split-projection.md) bounds the independence number by 16 + 2 = 18. The construction check also tested the input graphs and ruled out cliques of size 10 across the two sides.",
-    "found": "2026-12-17"
+    "found": "2026-12-17",
+    "external_superseder": {
+      "lower_bound": 2542,
+      "author": "Poojan Vachharajani, 273t \u2212 2645",
+      "url": "https://doi.org/10.5281/zenodo.25695017"
+    }
   },
   {
     "id": "K10_K20_n2414",
@@ -463,7 +473,12 @@
     "replay_command": "python checkers/reverse_projection.py graphs/K10_K20_n2414.g6 10 20 564 91 4",
     "method_short": "Four layers of Mathon H564 with a split appendix",
     "method": "We used four layers of Mathon\u2019s 564-vertex graph and a 91-vertex (10,4) appendix. The last 67 vertices duplicate selected appendix vertices. For each doubled vertex we partitioned a closed neighbourhood on the other side between the two copies.\n\nThe [projection argument](../proofs/split-projection.md) bounds the independence number by 16 + 3 = 19. The construction check also tested the input graphs and ruled out cliques of size 10 across the two sides.",
-    "found": "2026-12-17"
+    "found": "2026-12-17",
+    "external_superseder": {
+      "lower_bound": 2815,
+      "author": "Poojan Vachharajani, 273t \u2212 2645",
+      "url": "https://doi.org/10.5281/zenodo.25695017"
+    }
   },
   {
     "id": "K10_K21_n2497",
@@ -509,6 +524,53 @@
       "author": "Will Mitchell",
       "lower_bound": 2711,
       "url": "https://www.ramseygraphs.org/graph/10-21-2710-1"
+    },
+    "superseded_by": "K9_K21_n2592"
+  },
+  {
+    "id": "K10_K22_n2960",
+    "g_avoids": "K10",
+    "complement_avoids": "K22",
+    "cell": "R(K10, K22)",
+    "lower_bound": 2961,
+    "found": "2026-12-25",
+    "vertices": 2960,
+    "edges": 1869876,
+    "files": {
+      "graph6": {
+        "path": "graphs/K10_K22_n2960.g6",
+        "sha256": "c8c8cdeaa916a60e336517830e47bd14122c8927dd413c72a991ad18058dad45"
+      },
+      "matrix": {
+        "path": "graphs/K10_K22_n2960.txt",
+        "sha256": "37ae5f5773b24340492654151762ceae7eba44a18f1c22c219df04218f31e05b"
+      }
+    },
+    "invariants": {
+      "min_degree": 600,
+      "max_degree": 1299
+    },
+    "page": "records/K10_K22_n2960.md",
+    "previous_lower_bound": 2952,
+    "previous_source": "project comparison for the attachment search on double lifts",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Double lift with optional edges",
+    "method": "Two ordered six-label lifts on 81 points with 44 added vertices. Repair of the attachment sets gives 12 independently optional blocks of 36 edges. Each block joins one extra vertex to a whole fibre. The upper graph excludes K10 and the lower graph excludes the forbidden independent set. Consequently any subset of the 432 optional edges is allowed. The projection check also handles the two-point exception.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K10_K22_n2960",
+    "verification": [
+      {
+        "checker": "Double lift and projection",
+        "result": "VALID",
+        "log": "verification/K10_K22_n2960.txt",
+        "date": "2026-12-25"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 3361,
+      "author": "Poojan Vachharajani, 273t \u2212 2645",
+      "url": "https://doi.org/10.5281/zenodo.25695017"
     }
   },
   {
@@ -551,7 +613,7 @@
     "method_short": "Four layers of Mathon H564 with a split appendix",
     "method": "We used four layers of Mathon\u2019s 564-vertex graph and a 203-vertex (10,6) appendix. The last 103 vertices duplicate selected appendix vertices. For each doubled vertex we partitioned a closed neighbourhood on the other side between the two copies.\n\nThe [projection argument](../proofs/split-projection.md) bounds the independence number by 16 + 5 = 21. The construction check also tested the input graphs and ruled out cliques of size 10 across the two sides.",
     "found": "2026-12-17",
-    "superseded_by": "K9_K22_n2808"
+    "superseded_by": "K10_K22_n2960"
   },
   {
     "id": "K10_K22_n2488",
@@ -611,6 +673,52 @@
     "superseded_by": "K10_K22_n2562"
   },
   {
+    "id": "K10_K23_n3286",
+    "g_avoids": "K10",
+    "complement_avoids": "K23",
+    "cell": "R(K10, K23)",
+    "lower_bound": 3287,
+    "found": "2026-12-25",
+    "vertices": 3286,
+    "edges": 2281479,
+    "files": {
+      "graph6": {
+        "path": "graphs/K10_K23_n3286.g6",
+        "sha256": "c5ee72212922ff0cec096a6b29d572eb6c936de070ec663c2a83030ae7de9e3e"
+      },
+      "matrix": {
+        "path": "graphs/K10_K23_n3286.txt",
+        "sha256": "38e61c8c1b6eca57d405262c081441e80d58f6186159e0ee5c7a6c4c47f0e41a"
+      }
+    },
+    "invariants": {
+      "min_degree": 605,
+      "max_degree": 1422
+    },
+    "page": "records/K10_K23_n3286.md",
+    "previous_lower_bound": 3278,
+    "previous_source": "project comparison for the attachment search on double lifts",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Double lift with optional edges",
+    "method": "Two ordered six-label lifts on 90 points with 46 added vertices. Repair of the attachment sets gives 12 independently optional blocks of 36 edges. Each block joins one extra vertex to a whole fibre. The upper graph excludes K10 and the lower graph excludes the forbidden independent set. Consequently any subset of the 432 optional edges is allowed. The projection check also handles the two-point exception.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K10_K23_n3286",
+    "verification": [
+      {
+        "checker": "Double lift and projection",
+        "result": "VALID",
+        "log": "verification/K10_K23_n3286.txt",
+        "date": "2026-12-25"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 3634,
+      "author": "Poojan Vachharajani, 273t \u2212 2645",
+      "url": "https://doi.org/10.5281/zenodo.25695017"
+    }
+  },
+  {
     "id": "K10_K23_n3024",
     "g_avoids": "K10",
     "complement_avoids": "K23",
@@ -649,7 +757,54 @@
         "log": "verification/K10_K23_n3024.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K10_K23_n3286"
+  },
+  {
+    "id": "K10_K24_n3611",
+    "g_avoids": "K10",
+    "complement_avoids": "K24",
+    "cell": "R(K10, K24)",
+    "lower_bound": 3612,
+    "found": "2026-12-25",
+    "vertices": 3611,
+    "edges": 2731095,
+    "files": {
+      "graph6": {
+        "path": "graphs/K10_K24_n3611.g6",
+        "sha256": "34f2fa6a518400b7265e627fa0ad6df1fc0312382f2efba935c9f9ca87bffe17"
+      },
+      "matrix": {
+        "path": "graphs/K10_K24_n3611.txt",
+        "sha256": "2b84d582e250d0d5ff35cd788fe4bfeff0ea520b5e776eae7132974db6379403"
+      }
+    },
+    "invariants": {
+      "min_degree": 606,
+      "max_degree": 1546
+    },
+    "page": "records/K10_K24_n3611.md",
+    "previous_lower_bound": 3602,
+    "previous_source": "project comparison for the attachment search on double lifts",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Double lift with optional edges",
+    "method": "Two ordered six-label lifts on 99 points with 47 added vertices. Repair of the attachment sets gives 12 independently optional blocks of 36 edges. Each block joins one extra vertex to a whole fibre. The upper graph excludes K10 and the lower graph excludes the forbidden independent set. Consequently any subset of the 432 optional edges is allowed. The projection check also handles the two-point exception.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K10_K24_n3611",
+    "verification": [
+      {
+        "checker": "Double lift and projection",
+        "result": "VALID",
+        "log": "verification/K10_K24_n3611.txt",
+        "date": "2026-12-25"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 3907,
+      "author": "Poojan Vachharajani, 273t \u2212 2645",
+      "url": "https://doi.org/10.5281/zenodo.25695017"
+    }
   },
   {
     "id": "K10_K24_n3384",
@@ -690,7 +845,8 @@
         "log": "verification/K10_K24_n3384.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K10_K24_n3611"
   },
   {
     "id": "K10_K24_n2936",
@@ -748,6 +904,52 @@
     },
     "section": "gluing",
     "superseded_by": "K10_K24_n3384"
+  },
+  {
+    "id": "K10_K25_n3980",
+    "g_avoids": "K10",
+    "complement_avoids": "K25",
+    "cell": "R(K10, K25)",
+    "lower_bound": 3981,
+    "found": "2026-12-25",
+    "vertices": 3980,
+    "edges": 2794580,
+    "files": {
+      "graph6": {
+        "path": "graphs/K10_K25_n3980.g6",
+        "sha256": "0c214729b4efc08d3a11c6645093f332241ffea9ad4623c1ee9717d8221f8750"
+      },
+      "matrix": {
+        "path": "graphs/K10_K25_n3980.txt",
+        "sha256": "524f3b7b62330071cf11160a330dfbaf170e50d85912302040adb616f615f074"
+      }
+    },
+    "invariants": {
+      "min_degree": 873,
+      "max_degree": 1439
+    },
+    "page": "records/K10_K25_n3980.md",
+    "previous_lower_bound": 3957,
+    "previous_source": "project comparison for the eight-label fibre search",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Seven and eight labels",
+    "method": "Seven labels per point of the 564-vertex Mathon graph, widened to eight on four disjoint independent sets of 8 points each. A three-colour assignment bounds independence by 24. Each independent set has its own eight-label type. A base nonedge gives no contacts. For base edges, the two endpoint types determine the contact matrix. This permits edges between different wide classes.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K10_K25_n3980",
+    "verification": [
+      {
+        "checker": "Fibre constraints and base",
+        "result": "VALID",
+        "log": "verification/K10_K25_n3980.txt",
+        "date": "2026-12-25"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 4180,
+      "author": "Poojan Vachharajani, 273t \u2212 2645",
+      "url": "https://doi.org/10.5281/zenodo.25695017"
+    }
   },
   {
     "id": "K10e_K23_n2399",
@@ -6920,6 +7122,47 @@
     "prior_verification": "checked with kcheck.c (exact K/K decision) in the OpenEvolve atlas update when found (2026-12-01)"
   },
   {
+    "id": "K3_K31_n212",
+    "g_avoids": "K3",
+    "complement_avoids": "K31",
+    "cell": "R(K3, K31)",
+    "lower_bound": 213,
+    "found": "2026-12-28",
+    "vertices": 212,
+    "edges": 3180,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K31_n212.g6",
+        "sha256": "df7950f77f087bc6e19dec13065967b9e900176bc7f5e87e0a67f0d1bb55e68b"
+      },
+      "matrix": {
+        "path": "graphs/K3_K31_n212.txt",
+        "sha256": "c76d6f53a98aa91f3600d3f6e6dca79b25c9f7f6bd35eea93708058a61b4ba7b"
+      }
+    },
+    "invariants": {
+      "min_degree": 30,
+      "max_degree": 30
+    },
+    "page": "records/K3_K31_n212.md",
+    "previous_lower_bound": 211,
+    "previous_source": "[K3_K31_n210](K3_K31_n210.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Bicirculant with an order-four swap",
+    "method": "Use two copies of Z/106. Within the first use steps \u00b1{1,20,25,30,36,42,47,49,53} and within the second use \u00b1{12,20,21,23,36,39,45,52,53}. Join x in the first copy to x + t in the second for t in {5,9,13,19,22,24,53,82,84,87,93,97,101}. The swap takes (i,x) to (1\u2212i,23x). Its square negates x. Allowing zero shift in this swap gave a 30-regular triangle-free graph with independence number 30.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K3_K31_n212",
+    "verification": [
+      {
+        "checker": "Bicirculant split search",
+        "result": "VALID",
+        "log": "verification/K3_K31_n212.txt",
+        "date": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "K3_K31_n210",
     "cell": "R(K3, K31)",
     "g_avoids": "K3",
@@ -6962,7 +7205,8 @@
         "date": "2026-12-02"
       }
     ],
-    "prior_verification": "checked with kcheck.c (exact K/K decision) in the OpenEvolve atlas update when found (2026-12-01)"
+    "prior_verification": "checked with kcheck.c (exact K/K decision) in the OpenEvolve atlas update when found (2026-12-01)",
+    "superseded_by": "K3_K31_n212"
   },
   {
     "id": "K3_K32_n220",
@@ -8022,6 +8266,89 @@
     "found": "2026-12-17"
   },
   {
+    "id": "K3_K50_n440",
+    "g_avoids": "K3",
+    "complement_avoids": "K50",
+    "cell": "R(K3, K50)",
+    "lower_bound": 441,
+    "found": "2026-12-29",
+    "vertices": 440,
+    "edges": 10780,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K50_n440.g6",
+        "sha256": "09e83a674645cf1b30a6ad1874b257b98925588c3bfa94e4f5b4b276f2ad15cd"
+      },
+      "matrix": {
+        "path": "graphs/K3_K50_n440.txt",
+        "sha256": "adf9662b50787252852ba43f5fc19c44ea74909240c0d7c48e21635c71ac2ac5"
+      }
+    },
+    "invariants": {
+      "min_degree": 49,
+      "max_degree": 49
+    },
+    "page": "records/K3_K50_n440.md",
+    "previous_lower_bound": 436,
+    "previous_source": "R(3,49) \u2265 433 plus 3 (DS1 2.3.e). The starting bound is from R(3,49): [K3_K49_n432](K3_K49_n432.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Four layers on Z/11 \u00d7 Z/5 \u00d7 Z/8",
+    "method": "Use triples modulo (11,5,8) with product (i,j,z)(v,w,h) = (i + (\u22121)^z v, j + 2^z w, z + h). Number them by i + 11(j + 5z). The neighbours of vertex zero in the matrix are the Cayley steps. Their counts by z modulo four are 5, 11, 22, 11. Allowing these counts to vary gave this graph.\n\nEvery neighbourhood is an independent 49-set. To exclude 50, use the action x \u21a6 j + 2^z x modulo five. The stabilizer of 2 has five cosets. Translate a vertex of a fullest coset to the identity and choose the least normalized prefix. A maximum of ten forces exactly ten in each coset. Otherwise keep the first eleven and allow further vertices in that coset. Exact completion searches excluded both possibilities.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K3_K50_n440",
+    "verification": [
+      {
+        "checker": "Coset completion search",
+        "result": "VALID",
+        "log": "verification/K3_K50_n440.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K3_K50_n440_b",
+    "g_avoids": "K3",
+    "complement_avoids": "K50",
+    "cell": "R(K3, K50)",
+    "lower_bound": 441,
+    "found": "2026-12-29",
+    "vertices": 440,
+    "edges": 10780,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K50_n440_b.g6",
+        "sha256": "541fa6604a3cc1e7177e7f5da756aade4b1b45779771f5453299802b04e0e538"
+      },
+      "matrix": {
+        "path": "graphs/K3_K50_n440_b.txt",
+        "sha256": "2c5510ee5a1a3a35b7bb2122270865b1031438a1e66225d62d3ae1d19840e0de"
+      }
+    },
+    "invariants": {
+      "min_degree": 49,
+      "max_degree": 49
+    },
+    "page": "records/K3_K50_n440_b.md",
+    "previous_lower_bound": 436,
+    "previous_source": "R(3,49) \u2265 433 plus 3 (DS1 2.3.e). The starting bound is from R(3,49): [K3_K49_n432](K3_K49_n432.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Four layers on Z/22 \u00d7 Z/5 \u00d7 Z/4",
+    "method": "Use triples modulo (22,5,4) with product (i,j,z)(v,w,h) = (i + (\u22121)^z v, j + 2^z w, z + h). Number them by i + 22(j + 5z). The neighbours of vertex zero in the matrix are the Cayley steps. Their counts by z modulo four are 15, 12, 10, 12. Allowing these counts to vary gave this graph.\n\nEvery neighbourhood is an independent 49-set. To exclude 50, use the action x \u21a6 j + 2^z x modulo five. The stabilizer of 3 has five cosets. Translate a vertex of a fullest coset to the identity and choose the least normalized prefix. A maximum of ten forces exactly ten in each coset. Otherwise keep the first eleven and allow further vertices in that coset. Exact completion searches excluded both possibilities.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K3_K50_n440_b",
+    "verification": [
+      {
+        "checker": "Coset completion search",
+        "result": "VALID",
+        "log": "verification/K3_K50_n440_b.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "second_witness": true
+  },
+  {
     "id": "K3_K51_n444",
     "g_avoids": "K3",
     "complement_avoids": "K51",
@@ -8154,6 +8481,47 @@
     ]
   },
   {
+    "id": "K3_K54_n472",
+    "g_avoids": "K3",
+    "complement_avoids": "K54",
+    "cell": "R(K3, K54)",
+    "lower_bound": 473,
+    "found": "2026-12-27",
+    "vertices": 472,
+    "edges": 12372,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K54_n472.g6",
+        "sha256": "627b9e67071f3061d722f002a68905975d1e975933fef06d63b660afec74d3da"
+      },
+      "matrix": {
+        "path": "graphs/K3_K54_n472.txt",
+        "sha256": "a5933f84a8bc8808153d0858328b6d5e348f5fb2e73503da69e365551f9a18a9"
+      }
+    },
+    "invariants": {
+      "min_degree": 52,
+      "max_degree": 53
+    },
+    "page": "records/K3_K54_n472.md",
+    "previous_lower_bound": 472,
+    "previous_source": "R(3,53) \u2265 469 plus 3 (DS1 2.3.e). The starting bound is from R(3,53): [K3_K53_n468](K3_K53_n468.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace vertices 0, 269, 3, 270, 160, 163 of the 468-vertex triangle-free Cayley graph with a triangle-free graph on 10 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 2, 2, 2, 1, 1, respectively. The [parent](K3_K53_n468.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 1.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K53_n468.g6 graphs/K3_K54_n472.g6 53 54 K3 0 269 3 270 160 163",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K54_n472.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K3_K55_n504",
     "g_avoids": "K3",
     "complement_avoids": "K55",
@@ -8194,6 +8562,293 @@
         "result": "VALID",
         "log": "verification/K3_K55_n504.txt",
         "date": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "K3_K56_n508",
+    "g_avoids": "K3",
+    "complement_avoids": "K56",
+    "cell": "R(K3, K56)",
+    "lower_bound": 509,
+    "found": "2026-12-27",
+    "vertices": 508,
+    "edges": 13820,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K56_n508.g6",
+        "sha256": "dcb9b6365fbce5723f146fd40b24a450e3313c00ec1e2c30862434a5880ac89e"
+      },
+      "matrix": {
+        "path": "graphs/K3_K56_n508.txt",
+        "sha256": "0a2567df6ec445d4015d81c7b419e89c405e933dc47f95d23228082f0776e1e1"
+      }
+    },
+    "invariants": {
+      "min_degree": 54,
+      "max_degree": 55
+    },
+    "page": "records/K3_K56_n508.md",
+    "previous_lower_bound": 508,
+    "previous_source": "R(3,55) \u2265 505 plus 3 (DS1 2.3.e). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace vertices 0, 228, 1, 229, 234, 235 of the 504-vertex triangle-free Cayley graph with a triangle-free graph on 10 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 2, 2, 2, 1, 1, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 1.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K3_K56_n508.g6 55 56 K3 0 228 1 229 234 235",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K56_n508.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K3_K57_n513",
+    "g_avoids": "K3",
+    "complement_avoids": "K57",
+    "cell": "R(K3, K57)",
+    "lower_bound": 514,
+    "found": "2026-12-27",
+    "vertices": 513,
+    "edges": 14082,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K57_n513.g6",
+        "sha256": "7728306b338fa7e34b825ce72b9813e044caa818418c2aeb5030a28e44552d62"
+      },
+      "matrix": {
+        "path": "graphs/K3_K57_n513.txt",
+        "sha256": "6af8c559057714ca1fc72bb76931a0a93dbc6d5d21307c18bdca57f5c290b7b4"
+      }
+    },
+    "invariants": {
+      "min_degree": 51,
+      "max_degree": 56
+    },
+    "page": "records/K3_K57_n513.md",
+    "previous_lower_bound": 512,
+    "previous_source": "R(3,3) + R(3,55) + 1 = 6 + 505 + 1 (gluing bound, DS1 2.3.h). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a K\u2083,\u2083 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 by a triangle-free block of order 15. The ten nonempty neighbourhood types have separately optimized contacts. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 2.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K3_K57_n513.g6 55 57 K3 0 228 1 229 234 235",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K57_n513.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K3_K58_n518",
+    "g_avoids": "K3",
+    "complement_avoids": "K58",
+    "cell": "R(K3, K58)",
+    "lower_bound": 519,
+    "found": "2026-12-27",
+    "vertices": 518,
+    "edges": 14339,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K58_n518.g6",
+        "sha256": "bfc2084b41abe74f6aa1be4eb97ea45671db991dfd0e88ea4ab92e9cddc853d2"
+      },
+      "matrix": {
+        "path": "graphs/K3_K58_n518.txt",
+        "sha256": "33cc75ef10f78dae49a2b7ed67b5f841bfb6e749869aad1643249f09859e57a6"
+      }
+    },
+    "invariants": {
+      "min_degree": 51,
+      "max_degree": 57
+    },
+    "page": "records/K3_K58_n518.md",
+    "previous_lower_bound": 516,
+    "previous_source": "R(3,4) + R(3,55) + 2 = 9 + 505 + 2 (gluing bound, DS1 2.3.h). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a K\u2083,\u2083 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 by a triangle-free block of order 20. The ten nonempty neighbourhood types have separately optimized contacts. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 3.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K3_K58_n518.g6 55 58 K3 0 228 1 229 234 235",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K58_n518.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K3_K59_n523",
+    "g_avoids": "K3",
+    "complement_avoids": "K59",
+    "cell": "R(K3, K59)",
+    "lower_bound": 524,
+    "found": "2026-12-27",
+    "vertices": 523,
+    "edges": 14573,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K59_n523.g6",
+        "sha256": "ede7d10a87528c27de62658fa45471bd1ff0372e62f2218241d0dd49ecd068f5"
+      },
+      "matrix": {
+        "path": "graphs/K3_K59_n523.txt",
+        "sha256": "ae7607026a9d4838dbc912ab5cd16d24edb8022589df50b2f2e3394cc40d053b"
+      }
+    },
+    "invariants": {
+      "min_degree": 6,
+      "max_degree": 58
+    },
+    "page": "records/K3_K59_n523.md",
+    "previous_lower_bound": 522,
+    "previous_source": "R(3,5) + R(3,55) + 3 = 14 + 505 + 3 (gluing bound, DS1 2.3.h). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a K\u2083,\u2083 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 by a triangle-free block of order 25. The ten nonempty neighbourhood types have separately optimized contacts. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 4.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K3_K59_n523.g6 55 59 K3 0 228 1 229 234 235",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K59_n523.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K3_K60_n528",
+    "g_avoids": "K3",
+    "complement_avoids": "K60",
+    "cell": "R(K3, K60)",
+    "lower_bound": 529,
+    "found": "2026-12-27",
+    "vertices": 528,
+    "edges": 14841,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K60_n528.g6",
+        "sha256": "3d123e16a37b759fe1dd35db636f098ef7335d3d289a2d747600d9e95fe221ea"
+      },
+      "matrix": {
+        "path": "graphs/K3_K60_n528.txt",
+        "sha256": "5d78b884fa56e5405487c0900b01c2f443108e29ca502e2fea7c069a6889bdd6"
+      }
+    },
+    "invariants": {
+      "min_degree": 7,
+      "max_degree": 59
+    },
+    "page": "records/K3_K60_n528.md",
+    "previous_lower_bound": 527,
+    "previous_source": "R(3,6) + R(3,55) + 4 = 18 + 505 + 4 (gluing bound, DS1 2.3.h). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a K\u2083,\u2083 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 by a triangle-free block of order 30. The ten nonempty neighbourhood types have separately optimized contacts. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 5.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K3_K60_n528.g6 55 60 K3 0 228 1 229 234 235",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K60_n528.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K3_K61_n533",
+    "g_avoids": "K3",
+    "complement_avoids": "K61",
+    "cell": "R(K3, K61)",
+    "lower_bound": 534,
+    "found": "2026-12-27",
+    "vertices": 533,
+    "edges": 15017,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K61_n533.g6",
+        "sha256": "4c78ef1d530c580ffe808a1e035795c9d5b24b5f5e2f86b49bae417de7aabf62"
+      },
+      "matrix": {
+        "path": "graphs/K3_K61_n533.txt",
+        "sha256": "9ca7204ac90ede708fa839501dff8521cc6a8eb40165ba190ba8c1e5f739261a"
+      }
+    },
+    "invariants": {
+      "min_degree": 8,
+      "max_degree": 60
+    },
+    "page": "records/K3_K61_n533.md",
+    "previous_lower_bound": 533,
+    "previous_source": "R(3,7) + R(3,55) + 5 = 23 + 505 + 5 (gluing bound, DS1 2.3.h). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a K\u2083,\u2083 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 by a triangle-free block of order 35. The ten nonempty neighbourhood types have separately optimized contacts. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 6.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K3_K61_n533.g6 55 61 K3 0 228 1 229 234 235",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K61_n533.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K3_K62_n539",
+    "g_avoids": "K3",
+    "complement_avoids": "K62",
+    "cell": "R(K3, K62)",
+    "lower_bound": 540,
+    "found": "2026-12-27",
+    "vertices": 539,
+    "edges": 15316,
+    "files": {
+      "graph6": {
+        "path": "graphs/K3_K62_n539.g6",
+        "sha256": "8741e80cfe49e71b1ed04b2ec77147ffa6578f35e94e008bc383cc3c7c645a14"
+      },
+      "matrix": {
+        "path": "graphs/K3_K62_n539.txt",
+        "sha256": "31d223dfbca1b3000edd37d2c95b042deae8b95fdadd2a6349c37950426fbf74"
+      }
+    },
+    "invariants": {
+      "min_degree": 9,
+      "max_degree": 61
+    },
+    "page": "records/K3_K62_n539.md",
+    "previous_lower_bound": 539,
+    "previous_source": "R(3,8) + R(3,55) + 6 = 28 + 505 + 6 (gluing bound, DS1 2.3.h). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a K\u2083,\u2083 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 by a triangle-free block of order 41. The ten nonempty neighbourhood types have separately optimized contacts. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 7.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K3_K62_n539.g6 55 62 K3 0 228 1 229 234 235",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K3_K62_n539.txt",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -8447,7 +9102,12 @@
         "date": "2026-12-10"
       }
     ],
-    "prior_verification": "Independently checked with kcheck.c in the OpenEvolve project (source record, 2026-12-10)."
+    "prior_verification": "Independently checked with kcheck.c in the OpenEvolve project (source record, 2026-12-10).",
+    "external_superseder": {
+      "lower_bound": 106,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-11-105-1"
+    }
   },
   {
     "id": "K4_K13e_n131",
@@ -8534,7 +9194,12 @@
     ],
     "method_short": "Simulated annealing",
     "method": "Simulated annealing produced this graph on 151 vertices. It improves the [earlier 150-vertex witness](K4_K14_n150.md) by one vertex.",
-    "found": "2026-12-12"
+    "found": "2026-12-12",
+    "external_superseder": {
+      "lower_bound": 169,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-14-168-1"
+    }
   },
   {
     "id": "K4_K14_n150",
@@ -8662,7 +9327,12 @@
         "date": "2026-12-06"
       }
     ],
-    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)"
+    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)",
+    "external_superseder": {
+      "lower_bound": 148,
+      "author": "Poojan Vachharajani via R(4,13)",
+      "url": "https://www.ramseygraphs.org/graph/4-13-147-1"
+    }
   },
   {
     "id": "K4_K15_n164",
@@ -8707,7 +9377,12 @@
     ],
     "method_short": "Tabu search, adapted from AlphaEvolve",
     "method": "We used tabu search adapted from AlphaEvolve\u2019s R(4,13) method. The resulting graph has 164 vertices, two more than the earlier AlphaEvolve witness.",
-    "found": "2026-12-13"
+    "found": "2026-12-13",
+    "external_superseder": {
+      "lower_bound": 190,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-15-189-1"
+    }
   },
   {
     "id": "K4_K16e_n164",
@@ -8977,7 +9652,12 @@
         "date": "2026-11-26"
       }
     ],
-    "prior_verification": "checked by the search's own exact clique test (circulant_checker.c, every forbidden subgraph in G and its complement) when found (2026-11-26)"
+    "prior_verification": "checked by the search's own exact clique test (circulant_checker.c, every forbidden subgraph in G and its complement) when found (2026-11-26)",
+    "external_superseder": {
+      "lower_bound": 214,
+      "author": "Poojan Vachharajani via R(4,16)",
+      "url": "https://www.ramseygraphs.org/graph/4-16-213-1"
+    }
   },
   {
     "id": "K4_K18_n214",
@@ -9022,7 +9702,12 @@
     ],
     "method_short": "Tabu search",
     "method": "We used tabu repair to obtain a graph three vertices larger than our [previous witness](K4_K18_n211.md). Both checks examined the final graph directly.",
-    "found": "2026-12-12"
+    "found": "2026-12-12",
+    "external_superseder": {
+      "lower_bound": 256,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-18-255-1"
+    }
   },
   {
     "id": "K4_K18_n211",
@@ -9285,6 +9970,11 @@
           195
         ]
       }
+    },
+    "external_superseder": {
+      "lower_bound": 235,
+      "author": "Poojan Vachharajani via R(4,17)",
+      "url": "https://www.ramseygraphs.org/graph/4-17-234-1"
     }
   },
   {
@@ -9521,7 +10211,12 @@
         "date": "2026-12-04"
       }
     ],
-    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-02)"
+    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-02)",
+    "external_superseder": {
+      "lower_bound": 280,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-19-279-1"
+    }
   },
   {
     "id": "K4_K19_n238",
@@ -10010,7 +10705,12 @@
         "date": "2026-12-02"
       }
     ],
-    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)"
+    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)",
+    "external_superseder": {
+      "lower_bound": 256,
+      "author": "Poojan Vachharajani via R(4,18)",
+      "url": "https://www.ramseygraphs.org/graph/4-18-255-1"
+    }
   },
   {
     "id": "K4_K20_n258",
@@ -10273,7 +10973,12 @@
         ]
       }
     },
-    "section": "gluing"
+    "section": "gluing",
+    "external_superseder": {
+      "lower_bound": 301,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-20-300-1"
+    }
   },
   {
     "id": "K4_K20_n252",
@@ -11474,7 +12179,12 @@
         "date": "2026-12-02"
       }
     ],
-    "prior_verification": "checked in the OpenEvolve repository (2026-12-02): independence number below 22 through one vertex and the single edge orbit with kcheck.c (cyclotomic J test)"
+    "prior_verification": "checked in the OpenEvolve repository (2026-12-02): independence number below 22 through one vertex and the single edge orbit with kcheck.c (cyclotomic J test)",
+    "external_superseder": {
+      "lower_bound": 322,
+      "author": "Poojan Vachharajani via R(4,21)",
+      "url": "https://www.ramseygraphs.org/graph/4-21-321-1"
+    }
   },
   {
     "id": "K4_K23_n319",
@@ -11785,7 +12495,12 @@
         ]
       }
     },
-    "section": "gluing"
+    "section": "gluing",
+    "external_superseder": {
+      "lower_bound": 364,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-23-363-1"
+    }
   },
   {
     "id": "K4_K24_n370",
@@ -12046,7 +12761,12 @@
         "date": "2026-12-22"
       }
     ],
-    "prior_verification": "Separate check relative to the previous graph."
+    "prior_verification": "Separate check relative to the previous graph.",
+    "external_superseder": {
+      "lower_bound": 385,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/4-24-384-1"
+    }
   },
   {
     "id": "K4_K24_n369",
@@ -12729,6 +13449,48 @@
     "prior_verification": "checked in the OpenEvolve repository (2026-12-02) with check_orbits.py (K4/J25, automorphism group of order 52098, one vertex orbit and one nonedge orbit) and with the edge-orbit test of the cyclotomic J check"
   },
   {
+    "id": "K4_K28_n517",
+    "g_avoids": "K4",
+    "complement_avoids": "K28",
+    "cell": "R(K4, K28)",
+    "lower_bound": 518,
+    "found": "2026-12-23",
+    "vertices": 517,
+    "edges": 26697,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4_K28_n517.g6",
+        "sha256": "ab3c8d9f4a676035de71cefcd49f9cca81c8252ae8d9edc3c1748ebce367badc"
+      },
+      "matrix": {
+        "path": "graphs/K4_K28_n517.txt",
+        "sha256": "6807b2e3602a10b9a8168ccba7c2cf3ea8be9a2ff36df47701565da0d29a6826"
+      }
+    },
+    "invariants": {
+      "min_degree": 6,
+      "max_degree": 107
+    },
+    "page": "records/K4_K28_n517.md",
+    "previous_lower_bound": 517,
+    "previous_source": "[K4_K28_n516](K4_K28_n516.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Pentagonal fibres on a projective cover",
+    "method": "Start with [Will Mitchell\u2019s 510-vertex projective cover](https://www.ramseygraphs.org/graph/4-27-510-1), which has independence number at most 26. Add 4 copies of core vertices and a donor of order 3. The copies come from pentagonal fibres. Removing selected edges between copies gives more freedom to attach the donor. The check excludes K4 directly. For each of the 15 independent subsets of the added vertices, enough independent anchors can be restored in the core to limit the increase in independence to 1.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K4_K28_n517",
+    "verification": [
+      {
+        "checker": "Core and tail projection",
+        "result": "VALID",
+        "log": "verification/K4_K28_n517.txt",
+        "date": "2026-12-23"
+      }
+    ],
+    "section": "gluing"
+  },
+  {
     "id": "K4_K28_n516",
     "g_avoids": "K4",
     "complement_avoids": "K28",
@@ -12768,7 +13530,50 @@
         "log": "verification/K4_K28_n516.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K4_K28_n517"
+  },
+  {
+    "id": "K4_K29_n528",
+    "g_avoids": "K4",
+    "complement_avoids": "K29",
+    "cell": "R(K4, K29)",
+    "lower_bound": 529,
+    "found": "2026-12-23",
+    "vertices": 528,
+    "edges": 27398,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4_K29_n528.g6",
+        "sha256": "65ec2e0ebe43a51a9eacf623c2ccbc30225f84f02165dde245ca200d617a4fa6"
+      },
+      "matrix": {
+        "path": "graphs/K4_K29_n528.txt",
+        "sha256": "7ddfdb1118270a5bea00cffdeaeb05f060277165595b5866b65014ab7798f7b5"
+      }
+    },
+    "invariants": {
+      "min_degree": 11,
+      "max_degree": 111
+    },
+    "page": "records/K4_K29_n528.md",
+    "previous_lower_bound": 525,
+    "previous_source": "[K4_K29_n524](K4_K29_n524.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Asymmetric copies on a projective cover",
+    "method": "Start with [Will Mitchell\u2019s 510-vertex projective cover](https://www.ramseygraphs.org/graph/4-27-510-1), which has independence number at most 26. Add 10 copies of core vertices and a donor of order 8. We let the copies lose edges and chose the donor contacts separately. The check excludes K4 directly. For each of the 273 independent subsets of the added vertices, enough independent anchors can be restored in the core to limit the increase in independence to 2.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K4_K29_n528",
+    "verification": [
+      {
+        "checker": "Core and tail projection",
+        "result": "VALID",
+        "log": "verification/K4_K29_n528.txt",
+        "date": "2026-12-23"
+      }
+    ],
+    "section": "gluing"
   },
   {
     "id": "K4_K29_n524",
@@ -12810,7 +13615,50 @@
         "log": "verification/K4_K29_n524.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K4_K29_n528"
+  },
+  {
+    "id": "K4_K30_n541",
+    "g_avoids": "K4",
+    "complement_avoids": "K30",
+    "cell": "R(K4, K30)",
+    "lower_bound": 542,
+    "found": "2026-12-23",
+    "vertices": 541,
+    "edges": 27970,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4_K30_n541.g6",
+        "sha256": "5bdb5086d3d190e10dba2d9764580b62ea71f8d528deeece695b6502cf2ab68f"
+      },
+      "matrix": {
+        "path": "graphs/K4_K30_n541.txt",
+        "sha256": "23a74d4677a324cbed109a2cb042f709dff0de5434748e24bf351a0cf6b1d059"
+      }
+    },
+    "invariants": {
+      "min_degree": 16,
+      "max_degree": 115
+    },
+    "page": "records/K4_K30_n541.md",
+    "previous_lower_bound": 538,
+    "previous_source": "[K4_K30_n537](K4_K30_n537.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Pentagonal fibres on a projective cover",
+    "method": "Start with [Will Mitchell\u2019s 510-vertex projective cover](https://www.ramseygraphs.org/graph/4-27-510-1), which has independence number at most 26. Add 14 copies of core vertices and a donor of order 17. The copies come from pentagonal fibres. Removing selected edges between copies gives more freedom to attach the donor. The check excludes K4 directly. For each of the 3,356 independent subsets of the added vertices, enough independent anchors can be restored in the core to limit the increase in independence to 3.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K4_K30_n541",
+    "verification": [
+      {
+        "checker": "Core and tail projection",
+        "result": "VALID",
+        "log": "verification/K4_K30_n541.txt",
+        "date": "2026-12-23"
+      }
+    ],
+    "section": "gluing"
   },
   {
     "id": "K4_K30_n537",
@@ -12852,7 +13700,50 @@
         "log": "verification/K4_K30_n537.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K4_K30_n541"
+  },
+  {
+    "id": "K4_K31_n553",
+    "g_avoids": "K4",
+    "complement_avoids": "K31",
+    "cell": "R(K4, K31)",
+    "lower_bound": 554,
+    "found": "2026-12-23",
+    "vertices": 553,
+    "edges": 28672,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4_K31_n553.g6",
+        "sha256": "b13b469e2ef1efdac1eb00ba30411ca872a835606e8a0ba0b33af388da4f763c"
+      },
+      "matrix": {
+        "path": "graphs/K4_K31_n553.txt",
+        "sha256": "473762133e5609b4c5cb3b39199f602e6d356cc1112dbbba0d72dde42283e73b"
+      }
+    },
+    "invariants": {
+      "min_degree": 19,
+      "max_degree": 119
+    },
+    "page": "records/K4_K31_n553.md",
+    "previous_lower_bound": 549,
+    "previous_source": "[K4_K31_n548](K4_K31_n548.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Pentagonal fibres on a projective cover",
+    "method": "Start with [Will Mitchell\u2019s 510-vertex projective cover](https://www.ramseygraphs.org/graph/4-27-510-1), which has independence number at most 26. Add 19 copies of core vertices and a donor of order 24. The copies come from pentagonal fibres. Removing selected edges between copies gives more freedom to attach the donor. The check excludes K4 directly. For each of the 31,565 independent subsets of the added vertices, enough independent anchors can be restored in the core to limit the increase in independence to 4.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K4_K31_n553",
+    "verification": [
+      {
+        "checker": "Core and tail projection",
+        "result": "VALID",
+        "log": "verification/K4_K31_n553.txt",
+        "date": "2026-12-23"
+      }
+    ],
+    "section": "gluing"
   },
   {
     "id": "K4_K31_n548",
@@ -12894,7 +13785,8 @@
         "log": "verification/K4_K31_n548.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K4_K31_n553"
   },
   {
     "id": "K4_K32_n571",
@@ -26336,6 +27228,498 @@
     ]
   },
   {
+    "id": "K4e_K57_n514",
+    "g_avoids": "J4",
+    "complement_avoids": "K57",
+    "cell": "R(K4-e, K57)",
+    "lower_bound": 515,
+    "found": "2026-12-27",
+    "vertices": 514,
+    "edges": 13902,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K57_n514.g6",
+        "sha256": "90caec653731034565c56ae5581a8f4973951c3df7a4476d713421d153c4cdd9"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K57_n514.txt",
+        "sha256": "b6e725debb6f57f23d57111c713e446935e5187d6c1e66a0f8ccdc84cd71f1cb"
+      }
+    },
+    "invariants": {
+      "min_degree": 5,
+      "max_degree": 57
+    },
+    "page": "records/K4e_K57_n514.md",
+    "previous_lower_bound": 513,
+    "previous_source": "R(3,3) + R(3,55) + 2 = 6 + 505 + 2 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace vertices 0, 419, 165, 345, 82, 153 of the 504-vertex triangle-free Cayley graph with a diamond-free graph on 16 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 2, 2, 1, 2, 2, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 2.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K57_n514.g6 55 57 J4 0 419 165 345 82 153",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K57_n514.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K58_n520",
+    "g_avoids": "J4",
+    "complement_avoids": "K58",
+    "cell": "R(K4-e, K58)",
+    "lower_bound": 521,
+    "found": "2026-12-28",
+    "vertices": 520,
+    "edges": 14172,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K58_n520.g6",
+        "sha256": "8846ba00af302f35c628e137832e2e984e8b63818d1825dfad97fba371c8941e"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K58_n520.txt",
+        "sha256": "3aef959e2e88ccb95e5b0cdea4f5671183587584979603798f636e86831e5429"
+      }
+    },
+    "invariants": {
+      "min_degree": 8,
+      "max_degree": 60
+    },
+    "page": "records/K4e_K58_n520.md",
+    "previous_lower_bound": 517,
+    "previous_source": "R(3,4) + R(3,55) + 3 = 9 + 505 + 3 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a five-vertex path in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free block of order 21. Each of the 10 nonempty neighbourhood types has its own contact set. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 3.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K58_n520.g6 55 58 J4 0 257 255 16 435",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K58_n520.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K59_n526",
+    "g_avoids": "J4",
+    "complement_avoids": "K59",
+    "cell": "R(K4-e, K59)",
+    "lower_bound": 527,
+    "found": "2026-12-28",
+    "vertices": 526,
+    "edges": 14465,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K59_n526.g6",
+        "sha256": "92debe0ec509529e08c0a2b774893d6edd7c6cd06fde2a9711cf6fa7e8458a64"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K59_n526.txt",
+        "sha256": "89d13be31568cd0ceb97e21fa6116064886e81b2b071f69ba250507ca47a2ef7"
+      }
+    },
+    "invariants": {
+      "min_degree": 9,
+      "max_degree": 62
+    },
+    "page": "records/K4e_K59_n526.md",
+    "previous_lower_bound": 523,
+    "previous_source": "R(3,5) + R(3,55) + 4 = 14 + 505 + 4 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a five-cycle in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free block of order 27. Each of the 9 nonempty neighbourhood types has its own contact set. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 4.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K59_n526.g6 55 59 J4 0 165 419 367 40",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K59_n526.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K60_n533",
+    "g_avoids": "J4",
+    "complement_avoids": "K60",
+    "cell": "R(K4-e, K60)",
+    "lower_bound": 534,
+    "found": "2026-12-28",
+    "vertices": 533,
+    "edges": 14632,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K60_n533.g6",
+        "sha256": "ad97e8ffbb1129296c832b29104b5039209116adcaf0599cc03eeff3480a8ba8"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K60_n533.txt",
+        "sha256": "9c2aaa47e5d6a36668f2b27d378863948f444d8588b7c0073cbf369e7fb755dd"
+      }
+    },
+    "invariants": {
+      "min_degree": 10,
+      "max_degree": 63
+    },
+    "page": "records/K4e_K60_n533.md",
+    "previous_lower_bound": 528,
+    "previous_source": "R(3,6) + R(3,55) + 5 = 18 + 505 + 5 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a five-cycle in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free block of order 34. Each of the 9 nonempty neighbourhood types has its own contact set. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 5.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K60_n533.g6 55 60 J4 0 165 419 367 40",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K60_n533.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K61_n539",
+    "g_avoids": "J4",
+    "complement_avoids": "K61",
+    "cell": "R(K4-e, K61)",
+    "lower_bound": 540,
+    "found": "2026-12-28",
+    "vertices": 539,
+    "edges": 15007,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K61_n539.g6",
+        "sha256": "9f04ce38cb22a1023f9f09a83013ddfebd0df39e4c0829a01b268a405385d7f3"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K61_n539.txt",
+        "sha256": "2c5f5bec3df0f9e84bc2386bcd7ca272f30083b2ee23b9b504c5187a47630817"
+      }
+    },
+    "invariants": {
+      "min_degree": 11,
+      "max_degree": 65
+    },
+    "page": "records/K4e_K61_n539.md",
+    "previous_lower_bound": 534,
+    "previous_source": "R(3,7) + R(3,55) + 6 = 23 + 505 + 6 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a five-cycle in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free block of order 40. Each of the 9 nonempty neighbourhood types has its own contact set. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 6.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K61_n539.g6 55 61 J4 0 165 419 367 40",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K61_n539.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K62_n545",
+    "g_avoids": "J4",
+    "complement_avoids": "K62",
+    "cell": "R(K4-e, K62)",
+    "lower_bound": 546,
+    "found": "2026-12-28",
+    "vertices": 545,
+    "edges": 15216,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K62_n545.g6",
+        "sha256": "b2372c827b8c0e4eb3debb0d72088217ae1fc80780bab007fe91e69c3244f866"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K62_n545.txt",
+        "sha256": "14c7354363203411b85b6df727c5bdc5e6444b78d7f0ce69f259b34cc9a49355"
+      }
+    },
+    "invariants": {
+      "min_degree": 12,
+      "max_degree": 66
+    },
+    "page": "records/K4e_K62_n545.md",
+    "previous_lower_bound": 540,
+    "previous_source": "R(3,8) + R(3,55) + 7 = 28 + 505 + 7 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Neighbourhood types",
+    "method": "Replace a five-cycle in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free block of order 46. Each of the 9 nonempty neighbourhood types has its own contact set. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 7.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K62_n545.g6 55 62 J4 0 165 419 367 40",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K62_n545.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K63_n551",
+    "g_avoids": "J4",
+    "complement_avoids": "K63",
+    "cell": "R(K4-e, K63)",
+    "lower_bound": 552,
+    "found": "2026-12-27",
+    "vertices": 551,
+    "edges": 14620,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K63_n551.g6",
+        "sha256": "2590bfab356843581b042dd3a40f835b8ce6502a78ace681e48f1fe63c0183e0"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K63_n551.txt",
+        "sha256": "34f6be23071e4a6816ef1667bb625af03972c77d6752e700b849c414d4c6a2d2"
+      }
+    },
+    "invariants": {
+      "min_degree": 13,
+      "max_degree": 67
+    },
+    "page": "records/K4e_K63_n551.md",
+    "previous_lower_bound": 549,
+    "previous_source": "R(3,9) + R(3,55) + 8 = 36 + 505 + 8 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace vertices 0, 255, 257 of the 504-vertex triangle-free Cayley graph with a diamond-free graph on 50 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 6, 8, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 8.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K63_n551.g6 55 63 J4 0 255 257",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K63_n551.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K64_n559",
+    "g_avoids": "J4",
+    "complement_avoids": "K64",
+    "cell": "R(K4-e, K64)",
+    "lower_bound": 560,
+    "found": "2026-12-27",
+    "vertices": 559,
+    "edges": 15034,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K64_n559.g6",
+        "sha256": "74ffbe3977e86126a1dec06a9b7e88c9325bb6385ff2e77f2f1396999c7b1f4a"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K64_n559.txt",
+        "sha256": "54945e08847da93bda8697c475db0dd98bedcae09abffa1f402a118630035c08"
+      }
+    },
+    "invariants": {
+      "min_degree": 14,
+      "max_degree": 69
+    },
+    "page": "records/K4e_K64_n559.md",
+    "previous_lower_bound": 554,
+    "previous_source": "R(3,10) + R(3,55) + 9 = 40 + 505 + 9 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace path 0\u2013255\u2013257 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free graph on 58 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 10, 10, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 9.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K64_n559.g6 55 64 J4 0 255 257",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K64_n559.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K65_n567",
+    "g_avoids": "J4",
+    "complement_avoids": "K65",
+    "cell": "R(K4-e, K65)",
+    "lower_bound": 568,
+    "found": "2026-12-27",
+    "vertices": 567,
+    "edges": 15236,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K65_n567.g6",
+        "sha256": "15edec067065053106a8e4a97dbd838db5e55c41156e687dc3844d896591f783"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K65_n567.txt",
+        "sha256": "b66561d73242993a7673925650fffb38dab0e7a3956374fd140bb3664142ee2e"
+      }
+    },
+    "invariants": {
+      "min_degree": 14,
+      "max_degree": 71
+    },
+    "page": "records/K4e_K65_n567.md",
+    "previous_lower_bound": 562,
+    "previous_source": "R(3,11) + R(3,55) + 10 = 47 + 505 + 10 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace path 0\u2013255\u2013257 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free graph on 66 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 11, 11, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 10.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K65_n567.g6 55 65 J4 0 255 257",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K65_n567.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K66_n573",
+    "g_avoids": "J4",
+    "complement_avoids": "K66",
+    "cell": "R(K4-e, K66)",
+    "lower_bound": 574,
+    "found": "2026-12-27",
+    "vertices": 573,
+    "edges": 15362,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K66_n573.g6",
+        "sha256": "f581142f016e551f79f11bb598c50463f5154ad36afc5c00f525c2b275672c43"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K66_n573.txt",
+        "sha256": "b935be8ed389b002045fd57fc76034e4c24e43144998a6e169a32b64a2e64564"
+      }
+    },
+    "invariants": {
+      "min_degree": 13,
+      "max_degree": 72
+    },
+    "page": "records/K4e_K66_n573.md",
+    "previous_lower_bound": 569,
+    "previous_source": "R(3,12) + R(3,55) + 11 = 53 + 505 + 11 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace path 0\u2013255\u2013257 in the 504-vertex Cayley graph on A\u2084 \u00d7 C42 with a diamond-free graph on 72 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 12, 11, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 11.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K66_n573.g6 55 66 J4 0 255 257",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K66_n573.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K67_n579",
+    "g_avoids": "J4",
+    "complement_avoids": "K67",
+    "cell": "R(K4-e, K67)",
+    "lower_bound": 580,
+    "found": "2026-12-27",
+    "vertices": 579,
+    "edges": 15389,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K67_n579.g6",
+        "sha256": "903b7107aa44e7424c278ddd55a8ba95c8e2e7d5490deb0faa9652049ce1eeb5"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K67_n579.txt",
+        "sha256": "fa0e36a3f48a969f22b6a28b39792884204ecb7c54875e547c467ef1c167d9af"
+      }
+    },
+    "invariants": {
+      "min_degree": 16,
+      "max_degree": 72
+    },
+    "page": "records/K4e_K67_n579.md",
+    "previous_lower_bound": 578,
+    "previous_source": "R(3,13) + R(3,55) + 12 = 61 + 505 + 12 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace vertices 0, 255, 257 of the 504-vertex triangle-free Cayley graph with a diamond-free graph on 78 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 9, 13, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 12.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K67_n579.g6 55 67 J4 0 255 257",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K67_n579.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "K4e_K68_n585",
+    "g_avoids": "J4",
+    "complement_avoids": "K68",
+    "cell": "R(K4-e, K68)",
+    "lower_bound": 586,
+    "found": "2026-12-27",
+    "vertices": 585,
+    "edges": 15665,
+    "files": {
+      "graph6": {
+        "path": "graphs/K4e_K68_n585.g6",
+        "sha256": "d1d9493990925ffbd2ca5bec8df3717d983360a050a7f781ae8c549ab617a0ed"
+      },
+      "matrix": {
+        "path": "graphs/K4e_K68_n585.txt",
+        "sha256": "147a0cbcc86b1fa3d9f0a3d48a37652a346d062866c87ce2bc341909ad32b23f"
+      }
+    },
+    "invariants": {
+      "min_degree": 17,
+      "max_degree": 73
+    },
+    "page": "records/K4e_K68_n585.md",
+    "previous_lower_bound": 585,
+    "previous_source": "R(3,14) + R(3,55) + 13 = 67 + 505 + 13 (JiLSX, DS1 3.1(k)). The starting bound is from R(3,55): [K3_K55_n504](K3_K55_n504.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Independent contact sets",
+    "method": "Replace vertices 0, 255, 257 of the 504-vertex triangle-free Cayley graph with a diamond-free graph on 84 vertices. Join the surviving neighbourhoods to disjoint independent sets of sizes 2, 11, 14, respectively. The [parent](K3_K55_n504.md) supplies the original independence bound. For each collection of surviving neighbourhood types, the checker removes their contacts from the block. It compares the largest remaining independent set with the number of deleted vertices we can put back into the parent. The difference is at most 13.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/replacement.py graphs/K3_K55_n504.g6 graphs/K4e_K68_n585.g6 55 68 J4 0 255 257",
+    "verification": [
+      {
+        "checker": "Block replacement",
+        "result": "VALID",
+        "log": "verification/K4e_K68_n585.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K4e_K70_n606",
     "g_avoids": "J4",
     "complement_avoids": "K70",
@@ -27152,6 +28536,52 @@
     "superseded_by": "K5_K13_n238"
   },
   {
+    "id": "K5_K14_n276",
+    "g_avoids": "K5",
+    "complement_avoids": "K14",
+    "cell": "R(K5, K14)",
+    "lower_bound": 277,
+    "found": "2026-12-23",
+    "vertices": 276,
+    "edges": 13284,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K14_n276.g6",
+        "sha256": "ff215ec0336019071cea10bdfb498e4909b812444dafc0a178f0c0f282138df7"
+      },
+      "matrix": {
+        "path": "graphs/K5_K14_n276.txt",
+        "sha256": "c5af2208e7fda178a86721de1420d5305b3df6e61108da9ce248f3cfaa948494"
+      }
+    },
+    "invariants": {
+      "min_degree": 88,
+      "max_degree": 98
+    },
+    "page": "records/K5_K14_n276.md",
+    "previous_lower_bound": 271,
+    "previous_source": "[K5_K14_n270](K5_K14_n270.md)",
+    "upper_bound": 1081,
+    "upper_source": "S. P. Radziszowski, Small Ramsey Numbers, Electron. J. Combin. DS1.18 (24 April 2026), Table Ia, upper bound [AnM3/AnM4]",
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 46 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. The base comes from complementing Exoo\u2019s 46-vertex graph. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 10 gives at most 13 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K14_n276.g6 14",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K14_n276.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 277,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-14-276-1"
+    }
+  },
+  {
     "id": "K5_K14_n270",
     "g_avoids": "K5",
     "complement_avoids": "K14",
@@ -27190,7 +28620,96 @@
         "log": "verification/K5_K14_n270.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K14_n276"
+  },
+  {
+    "id": "K5_K15_n312",
+    "g_avoids": "K5",
+    "complement_avoids": "K15",
+    "cell": "R(K5, K15)",
+    "lower_bound": 313,
+    "found": "2026-12-24",
+    "vertices": 312,
+    "edges": 16854,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K15_n312.g6",
+        "sha256": "0ae55a368414c398e23b3393c9e4a5ec320f82c76a7f12f481407dfe9cddc214"
+      },
+      "matrix": {
+        "path": "graphs/K5_K15_n312.txt",
+        "sha256": "5d5384dd25986b5a888716e7d56d02708be17460a7d6eca8efe84a410ad15291"
+      }
+    },
+    "invariants": {
+      "min_degree": 104,
+      "max_degree": 109
+    },
+    "page": "records/K5_K15_n312.md",
+    "previous_lower_bound": 301,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-15-300-1)",
+    "upper_bound": 1341,
+    "upper_source": "S. P. Radziszowski, Small Ramsey Numbers, Electron. J. Combin. DS1.18 (24 April 2026), Table Ia, upper bound [AnM3/AnM4]",
+    "method_short": "Six labels with free directions",
+    "method": "Replace each of 52 triangle-free base points by K\u2083,\u2083. A base edge gives a complete join. A nonedge gives a cyclic matching within each triple of labels. Choose the direction of each matching separately. There are 24 cyclically directed independent triples, so no vertex ordering gives these directions. The base has independence at most 11. The matching rule adds at most three to that bound, and a direct search excludes K5.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K5_K15_n312",
+    "verification": [
+      {
+        "checker": "Free directions and K5 search",
+        "result": "VALID",
+        "log": "verification/K5_K15_n312.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 313,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-15-312-1"
+    }
+  },
+  {
+    "id": "K5_K15_n308",
+    "g_avoids": "K5",
+    "complement_avoids": "K15",
+    "cell": "R(K5, K15)",
+    "lower_bound": 309,
+    "found": "2026-12-23",
+    "vertices": 308,
+    "edges": 16360,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K15_n308.g6",
+        "sha256": "02c636590f56f80d29d710106b8fbe8a69c07189b9c1a872cc99cb986a3a5427"
+      },
+      "matrix": {
+        "path": "graphs/K5_K15_n308.txt",
+        "sha256": "807764aa9d851392012b9f7cfa6ed2782225e358c2fa711f4f51921ef626644e"
+      }
+    },
+    "invariants": {
+      "min_degree": 61,
+      "max_degree": 108
+    },
+    "page": "records/K5_K15_n308.md",
+    "previous_lower_bound": 292,
+    "previous_source": "project comparison for the ordered lifts with mixed fibre sizes",
+    "upper_bound": 1341,
+    "upper_source": "S. P. Radziszowski, Small Ramsey Numbers, Electron. J. Combin. DS1.18 (24 April 2026), Table Ia, upper bound [AnM3/AnM4]",
+    "method_short": "A two-label exception",
+    "method": "Use the ordered six-label construction at 51 points of a 52-point triangle-free graph. At the remaining point use a single edge with no matching across base nonedges. The exceptional point alone has independence number one. The [312-vertex successor](K5_K15_n312.md) keeps all six labels everywhere by allowing more directions.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K5_K15_n308",
+    "verification": [
+      {
+        "checker": "Mixed fibre lift",
+        "result": "VALID",
+        "log": "verification/K5_K15_n308.txt",
+        "date": "2026-12-23"
+      }
+    ],
+    "superseded_by": "K5_K15_n312"
   },
   {
     "id": "K5_K15_n286",
@@ -27772,6 +29291,53 @@
       "author": "E. Kuznetsov",
       "lower_bound": 292,
       "url": "https://www.ramseygraphs.org/graph/5-15-291-1"
+    },
+    "superseded_by": "K5_K15_n308"
+  },
+  {
+    "id": "K5_K16_n360",
+    "g_avoids": "K5",
+    "complement_avoids": "K16",
+    "cell": "R(K5, K16)",
+    "lower_bound": 361,
+    "found": "2026-12-24",
+    "vertices": 360,
+    "edges": 21750,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K16_n360.g6",
+        "sha256": "3208dd1666235160c141716708a2b753844e102c64e0f23de072adb6476e07d2"
+      },
+      "matrix": {
+        "path": "graphs/K5_K16_n360.txt",
+        "sha256": "d18bd315dcc14f5d7afe81974f4f0eb4a51d88f41486677458a2d02083fb7864"
+      }
+    },
+    "invariants": {
+      "min_degree": 112,
+      "max_degree": 122
+    },
+    "page": "records/K5_K16_n360.md",
+    "previous_lower_bound": 337,
+    "previous_source": "[K5_K16_n336](K5_K16_n336.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 60 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 12 gives at most 15 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K16_n360.g6 16",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K16_n360.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 361,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-16-360-1"
     }
   },
   {
@@ -27813,7 +29379,8 @@
         "log": "verification/K5_K16_n336.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K16_n360"
   },
   {
     "id": "K5_K16_n312",
@@ -28143,6 +29710,52 @@
     "superseded_by": "K5_K16_n336"
   },
   {
+    "id": "K5_K17_n390",
+    "g_avoids": "K5",
+    "complement_avoids": "K17",
+    "cell": "R(K5, K17)",
+    "lower_bound": 391,
+    "found": "2026-12-24",
+    "vertices": 390,
+    "edges": 24945,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K17_n390.g6",
+        "sha256": "f5d81cff85d5b51602c23e8091dc9a4a26e442e650aca6adf5b8c0ee1adc3801"
+      },
+      "matrix": {
+        "path": "graphs/K5_K17_n390.txt",
+        "sha256": "fe0f62892f3ff3dedcd0ec2685bb02af5c778097aef9a80f1ad2cfdcadba77a0"
+      }
+    },
+    "invariants": {
+      "min_degree": 117,
+      "max_degree": 132
+    },
+    "page": "records/K5_K17_n390.md",
+    "previous_lower_bound": 388,
+    "previous_source": "Xu\u2013Shao\u2013Radziszowski construction, DS1.18 [XSR2]",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 65 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 13 gives at most 16 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K17_n390.g6 17",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K17_n390.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 391,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/5-17-390-1"
+    }
+  },
+  {
     "id": "K5_K17e_n384",
     "g_avoids": "K5",
     "complement_avoids": "J17",
@@ -28184,6 +29797,52 @@
     ]
   },
   {
+    "id": "K5_K18_n438",
+    "g_avoids": "K5",
+    "complement_avoids": "K18",
+    "cell": "R(K5, K18)",
+    "lower_bound": 439,
+    "found": "2026-12-24",
+    "vertices": 438,
+    "edges": 31005,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K18_n438.g6",
+        "sha256": "59bd5cd101c8c98b69068f885ec226a5a774ff39abd2a185f94b3e4a254d8466"
+      },
+      "matrix": {
+        "path": "graphs/K5_K18_n438.txt",
+        "sha256": "5412d783cc51f5a573850d05cbb75636c1561bdb2cb9023d4bcca27ce8b1148d"
+      }
+    },
+    "invariants": {
+      "min_degree": 135,
+      "max_degree": 145
+    },
+    "page": "records/K5_K18_n438.md",
+    "previous_lower_bound": 433,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-18-432-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 73 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 14 gives at most 17 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K18_n438.g6 18",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K18_n438.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 439,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/5-18-438-1"
+    }
+  },
+  {
     "id": "K5_K18_n420",
     "g_avoids": "K5",
     "complement_avoids": "K18",
@@ -28222,7 +29881,54 @@
         "log": "verification/K5_K18_n420.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K18_n438"
+  },
+  {
+    "id": "K5_K19_n486",
+    "g_avoids": "K5",
+    "complement_avoids": "K19",
+    "cell": "R(K5, K19)",
+    "lower_bound": 487,
+    "found": "2026-12-24",
+    "vertices": 486,
+    "edges": 37299,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K19_n486.g6",
+        "sha256": "58305f9c83a6f92e02bed70d6e2f3b204bc2c8bccf606c71126297b18cdb4ca1"
+      },
+      "matrix": {
+        "path": "graphs/K5_K19_n486.txt",
+        "sha256": "a0533c93f330237eb93121b08066780ad94245ce834b230ff56a51a8979d33f7"
+      }
+    },
+    "invariants": {
+      "min_degree": 148,
+      "max_degree": 158
+    },
+    "page": "records/K5_K19_n486.md",
+    "previous_lower_bound": 481,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-19-480-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 81 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 15 gives at most 18 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K19_n486.g6 19",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K19_n486.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 487,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-19-486-1"
+    }
   },
   {
     "id": "K5_K19_n468",
@@ -28263,7 +29969,8 @@
         "log": "verification/K5_K19_n468.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K19_n486"
   },
   {
     "id": "K5_K19_n420",
@@ -28686,6 +30393,47 @@
     "superseded_by": "K5_K19_n468"
   },
   {
+    "id": "K5_K20_n540",
+    "g_avoids": "K5",
+    "complement_avoids": "K20",
+    "cell": "R(K5, K20)",
+    "lower_bound": 541,
+    "found": "2026-12-24",
+    "vertices": 540,
+    "edges": 45300,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K20_n540.g6",
+        "sha256": "b24d4bce8e94d96010bb02dffa1bc92d4a315e9d18c20c0c81592884c9555ca9"
+      },
+      "matrix": {
+        "path": "graphs/K5_K20_n540.txt",
+        "sha256": "cfb11ee48da21f1b42762b35c31a860a499574fd0782ea4fc837f69da02b78bb"
+      }
+    },
+    "invariants": {
+      "min_degree": 162,
+      "max_degree": 172
+    },
+    "page": "records/K5_K20_n540.md",
+    "previous_lower_bound": 523,
+    "previous_source": "[Poojan Vachharajani, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-20-522-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 90 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 16 gives at most 19 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K20_n540.g6 20",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K20_n540.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K5_K20_n504",
     "g_avoids": "K5",
     "complement_avoids": "K20",
@@ -28724,7 +30472,8 @@
         "log": "verification/K5_K20_n504.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K20_n540"
   },
   {
     "id": "K5_K20_n440",
@@ -29630,6 +31379,47 @@
     "superseded_by": "K5_K20_n432"
   },
   {
+    "id": "K5_K21_n594",
+    "g_avoids": "K5",
+    "complement_avoids": "K21",
+    "cell": "R(K5, K21)",
+    "lower_bound": 595,
+    "found": "2026-12-24",
+    "vertices": 594,
+    "edges": 53967,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K21_n594.g6",
+        "sha256": "e777ba48ef2dcd4d04143bf6f30e82cccde9155d77dbd6a329d60fc9ef79c8e1"
+      },
+      "matrix": {
+        "path": "graphs/K5_K21_n594.txt",
+        "sha256": "43a8292b2badb37b3bf430b56bd5805dd4878ded36013b0487c6e9fa9107c305"
+      }
+    },
+    "invariants": {
+      "min_degree": 176,
+      "max_degree": 186
+    },
+    "page": "records/K5_K21_n594.md",
+    "previous_lower_bound": 589,
+    "previous_source": "[Poojan Vachharajani, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-21-588-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 99 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 17 gives at most 20 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K21_n594.g6 21",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K21_n594.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K5_K21_n564",
     "g_avoids": "K5",
     "complement_avoids": "K21",
@@ -29668,7 +31458,8 @@
         "log": "verification/K5_K21_n564.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K21_n594"
   },
   {
     "id": "K5_K21_n448",
@@ -30202,6 +31993,52 @@
     "superseded_by": "K5_K21_n448"
   },
   {
+    "id": "K5_K22_n648",
+    "g_avoids": "K5",
+    "complement_avoids": "K22",
+    "cell": "R(K5, K22)",
+    "lower_bound": 649,
+    "found": "2026-12-24",
+    "vertices": 648,
+    "edges": 63480,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K22_n648.g6",
+        "sha256": "a98239d5fed52dd6a27dea5e410f099212de7815dc56f839c90bbf626a52863b"
+      },
+      "matrix": {
+        "path": "graphs/K5_K22_n648.txt",
+        "sha256": "f0725819cb7462f1b9fb619f2b9897512e7e369a29d7e15366541dcd2c953d56"
+      }
+    },
+    "invariants": {
+      "min_degree": 190,
+      "max_degree": 200
+    },
+    "page": "records/K5_K22_n648.md",
+    "previous_lower_bound": 631,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-22-630-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 108 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 18 gives at most 21 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K22_n648.g6 22",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K22_n648.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 649,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-22-648-1"
+    }
+  },
+  {
     "id": "K5_K22_n600",
     "g_avoids": "K5",
     "complement_avoids": "K22",
@@ -30240,7 +32077,8 @@
         "log": "verification/K5_K22_n600.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K22_n648"
   },
   {
     "id": "K5_K22_n506",
@@ -30708,6 +32546,47 @@
     "superseded_by": "K5_K22_n600"
   },
   {
+    "id": "K5_K23_n684",
+    "g_avoids": "K5",
+    "complement_avoids": "K23",
+    "cell": "R(K5, K23)",
+    "lower_bound": 685,
+    "found": "2026-12-24",
+    "vertices": 684,
+    "edges": 69492,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K23_n684.g6",
+        "sha256": "949afa4a4a04ea17819029f4fe3404d248b53fa74f1e77945867a2032d57e20d"
+      },
+      "matrix": {
+        "path": "graphs/K5_K23_n684.txt",
+        "sha256": "e49298c61b57d4152cfb9fe37978fb6fb489a77e55e3d37ce346485ecc0d4023"
+      }
+    },
+    "invariants": {
+      "min_degree": 176,
+      "max_degree": 211
+    },
+    "page": "records/K5_K23_n684.md",
+    "previous_lower_bound": 661,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-23-660-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 114 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 19 gives at most 22 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K23_n684.g6 23",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K23_n684.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K5_K23_n636",
     "g_avoids": "K5",
     "complement_avoids": "K23",
@@ -30746,7 +32625,8 @@
         "log": "verification/K5_K23_n636.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K23_n684"
   },
   {
     "id": "K5_K23_n610",
@@ -31461,6 +33341,47 @@
     "superseded_by": "K5_K23_n610"
   },
   {
+    "id": "K5_K24_n720",
+    "g_avoids": "K5",
+    "complement_avoids": "K24",
+    "cell": "R(K5, K24)",
+    "lower_bound": 721,
+    "found": "2026-12-24",
+    "vertices": 720,
+    "edges": 75870,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K24_n720.g6",
+        "sha256": "7cb7dbda0c47d8482dcbf0e47d0a0eb57131c8b5e5d5ee87433781e42f563945"
+      },
+      "matrix": {
+        "path": "graphs/K5_K24_n720.txt",
+        "sha256": "e7affd9b97dfe825e2b3caa1ab4bc082c5e495577f553ec88b61e7cbf4d6da80"
+      }
+    },
+    "invariants": {
+      "min_degree": 197,
+      "max_degree": 217
+    },
+    "page": "records/K5_K24_n720.md",
+    "previous_lower_bound": 685,
+    "previous_source": "[K5_K24_n684](K5_K24_n684.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 120 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 20 gives at most 23 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K24_n720.g6 24",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K24_n720.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K5_K24_n684",
     "g_avoids": "K5",
     "complement_avoids": "K24",
@@ -31498,6 +33419,48 @@
         "result": "VALID",
         "log": "verification/K5_K24_n684.txt",
         "date": "2026-12-23"
+      }
+    ],
+    "superseded_by": "K5_K24_n720"
+  },
+  {
+    "id": "K5_K25_n780",
+    "g_avoids": "K5",
+    "complement_avoids": "K25",
+    "cell": "R(K5, K25)",
+    "lower_bound": 781,
+    "found": "2026-12-24",
+    "vertices": 780,
+    "edges": 88320,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K25_n780.g6",
+        "sha256": "622b817056223b41b77e5ef507de86296fee0fc47fa037ff5ee38882f766f7a1"
+      },
+      "matrix": {
+        "path": "graphs/K5_K25_n780.txt",
+        "sha256": "31d92e840b3968358671991787a923d5e8f4c91a97089c582e9e916e0a4c4d09"
+      }
+    },
+    "invariants": {
+      "min_degree": 212,
+      "max_degree": 232
+    },
+    "page": "records/K5_K25_n780.md",
+    "previous_lower_bound": 727,
+    "previous_source": "[K5_K25_n726](K5_K25_n726.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 130 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 21 gives at most 24 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K25_n780.g6 25",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K25_n780.txt",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -31540,7 +33503,8 @@
         "log": "verification/K5_K25_n726.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K25_n780"
   },
   {
     "id": "K5_K25_n631",
@@ -31613,6 +33577,47 @@
     "superseded_by": "K5_K25_n726"
   },
   {
+    "id": "K5_K26_n840",
+    "g_avoids": "K5",
+    "complement_avoids": "K26",
+    "cell": "R(K5, K26)",
+    "lower_bound": 841,
+    "found": "2026-12-24",
+    "vertices": 840,
+    "edges": 101670,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K26_n840.g6",
+        "sha256": "057f83648c48bcebd8e3d021c4f269c7391ef831e400e04c59fa3f3a69c8d4c8"
+      },
+      "matrix": {
+        "path": "graphs/K5_K26_n840.txt",
+        "sha256": "4e06bb89a8df16350a8b56e8314c826da9f56d328791f60a7119a36df0c93b05"
+      }
+    },
+    "invariants": {
+      "min_degree": 227,
+      "max_degree": 247
+    },
+    "page": "records/K5_K26_n840.md",
+    "previous_lower_bound": 757,
+    "previous_source": "[K5_K26_n756](K5_K26_n756.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Ordered six-label lift",
+    "method": "Order the 140 vertices of a triangle-free graph so the ordered pentagon obstruction is absent. Replace each vertex by K\u2083,\u2083. Join adjacent fibres completely. Across a nonedge, match each label to its successor within its triple in the forward direction. The checker recovers the base in order and tests the [ordered lift conditions](../proofs/ORDERED.md). Its independence bound of 22 gives at most 25 in the lift.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check.py graphs/K5_K26_n840.g6 26",
+    "verification": [
+      {
+        "checker": "Ordered six-label lift",
+        "result": "VALID",
+        "log": "verification/K5_K26_n840.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K5_K26_n756",
     "g_avoids": "K5",
     "complement_avoids": "K26",
@@ -31651,7 +33656,8 @@
         "log": "verification/K5_K26_n756.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K26_n840"
   },
   {
     "id": "K5_K27_n918",
@@ -32360,7 +34366,12 @@
         "log": "verification/K5_K44_n2140.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 2142,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-44-2141-1"
+    }
   },
   {
     "id": "K5_K45_n2162",
@@ -32402,7 +34413,12 @@
         "log": "verification/K5_K45_n2162.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 2179,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-45-2178-1"
+    }
   },
   {
     "id": "K5_K46_n2209",
@@ -32444,7 +34460,12 @@
         "log": "verification/K5_K46_n2209.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 2229,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-46-2228-1"
+    }
   },
   {
     "id": "K5_K47_n2249",
@@ -32486,7 +34507,54 @@
         "log": "verification/K5_K47_n2249.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 2257,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/5-47-2256-1"
+    }
+  },
+  {
+    "id": "K5_K48_n2316",
+    "g_avoids": "K5",
+    "complement_avoids": "K48",
+    "cell": "R(K5, K48)",
+    "lower_bound": 2317,
+    "found": "2026-12-29",
+    "vertices": 2316,
+    "edges": 480173,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K48_n2316.g6",
+        "sha256": "b4967d28c40ec50c8152659071ac58488d645613abcfe8c4aecda54b30cee318"
+      },
+      "matrix": {
+        "path": "graphs/K5_K48_n2316.txt",
+        "sha256": "49cfc4d96b12eb79a6823db921d2fbef99cb570aadca29c3a90496f3317b5949"
+      }
+    },
+    "invariants": {
+      "min_degree": 139,
+      "max_degree": 613
+    },
+    "page": "records/K5_K48_n2316.md",
+    "previous_lower_bound": 2307,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-48-2306-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Projective core with extra copies",
+    "method": "Combine the [1,832-vertex quartic determinant graph](K5_K31_n1832.md) with the [438-vertex six-label donor](K5_K18_n438.md). Match 33 vertices across the two graphs and fit 13 additional copies around that matching. This gives 1,832 + 438 + 33 + 13 = 2,316 vertices. The construction check uses the core certificate, checks the donor and tests the contacts of the copies.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K5_K48_n2316",
+    "verification": [
+      {
+        "checker": "Matched copies and donor",
+        "result": "VALID",
+        "log": "verification/K5_K48_n2316.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "section": "gluing"
   },
   {
     "id": "K5_K48_n2298",
@@ -32528,7 +34596,50 @@
         "log": "verification/K5_K48_n2298.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K48_n2316"
+  },
+  {
+    "id": "K5_K49_n2366",
+    "g_avoids": "K5",
+    "complement_avoids": "K49",
+    "cell": "R(K5, K49)",
+    "lower_bound": 2367,
+    "found": "2026-12-29",
+    "vertices": 2366,
+    "edges": 488264,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K49_n2366.g6",
+        "sha256": "82667366729a8dd46b80820fdc1460263433e3380bdf898944b37cef7f4ad224"
+      },
+      "matrix": {
+        "path": "graphs/K5_K49_n2366.txt",
+        "sha256": "0dd73d87b4441b17385a4c5f6db2ca535d91942c0b404c8c26f2fdc1a33b2a73"
+      }
+    },
+    "invariants": {
+      "min_degree": 152,
+      "max_degree": 624
+    },
+    "page": "records/K5_K49_n2366.md",
+    "previous_lower_bound": 2356,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-49-2355-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Projective core with extra copies",
+    "method": "Combine the [1,832-vertex quartic determinant graph](K5_K31_n1832.md) with the [486-vertex six-label donor](K5_K19_n486.md). Match 36 vertices across the two graphs and fit 12 additional copies around that matching. This gives 1,832 + 486 + 36 + 12 = 2,366 vertices. The construction check uses the core certificate, checks the donor and tests the contacts of the copies.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K5_K49_n2366",
+    "verification": [
+      {
+        "checker": "Matched copies and donor",
+        "result": "VALID",
+        "log": "verification/K5_K49_n2366.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "section": "gluing"
   },
   {
     "id": "K5_K49_n2346",
@@ -32570,7 +34681,50 @@
         "log": "verification/K5_K49_n2346.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K49_n2366"
+  },
+  {
+    "id": "K5_K50_n2422",
+    "g_avoids": "K5",
+    "complement_avoids": "K50",
+    "cell": "R(K5, K50)",
+    "lower_bound": 2423,
+    "found": "2026-12-29",
+    "vertices": 2422,
+    "edges": 498253,
+    "files": {
+      "graph6": {
+        "path": "graphs/K5_K50_n2422.g6",
+        "sha256": "510ff50499f9ea83bfccd75879df70b8cb01b18504b45c45bb746ad2b719995d"
+      },
+      "matrix": {
+        "path": "graphs/K5_K50_n2422.txt",
+        "sha256": "33a576cd84bde3a1448edc79eb7ca7aeeadbeac9af181fad3c5e240c9fcf3e61"
+      }
+    },
+    "invariants": {
+      "min_degree": 165,
+      "max_degree": 640
+    },
+    "page": "records/K5_K50_n2422.md",
+    "previous_lower_bound": 2392,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/5-50-2391-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Projective core with extra copies",
+    "method": "Combine the [1,832-vertex quartic determinant graph](K5_K31_n1832.md) with the [540-vertex six-label donor](K5_K20_n540.md). Match 38 vertices across the two graphs and fit 12 additional copies around that matching. This gives 1,832 + 540 + 38 + 12 = 2,422 vertices. The construction check uses the core certificate, checks the donor and tests the contacts of the copies.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K5_K50_n2422",
+    "verification": [
+      {
+        "checker": "Matched copies and donor",
+        "result": "VALID",
+        "log": "verification/K5_K50_n2422.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "section": "gluing"
   },
   {
     "id": "K5_K50_n2382",
@@ -32612,7 +34766,8 @@
         "log": "verification/K5_K50_n2382.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K5_K50_n2422"
   },
   {
     "id": "K5_K6e_n48",
@@ -33496,7 +35651,12 @@
         "date": "2026-11-26"
       }
     ],
-    "prior_verification": "checked by the search's own exact clique test (circulant_checker.c, every forbidden subgraph in G and its complement) when found (2026-11-25)"
+    "prior_verification": "checked by the search's own exact clique test (circulant_checker.c, every forbidden subgraph in G and its complement) when found (2026-11-25)",
+    "external_superseder": {
+      "lower_bound": 190,
+      "author": "Poojan Vachharajani via R(4,15)",
+      "url": "https://www.ramseygraphs.org/graph/4-15-189-1"
+    }
   },
   {
     "id": "K5e_K15e_n170",
@@ -33746,7 +35906,12 @@
         "date": "2026-11-26"
       }
     ],
-    "prior_verification": "checked by the search's own exact clique test (circulant_checker.c, every forbidden subgraph in G and its complement) when found (2026-11-26)"
+    "prior_verification": "checked by the search's own exact clique test (circulant_checker.c, every forbidden subgraph in G and its complement) when found (2026-11-26)",
+    "external_superseder": {
+      "lower_bound": 214,
+      "author": "Poojan Vachharajani via R(4,16)",
+      "url": "https://www.ramseygraphs.org/graph/4-16-213-1"
+    }
   },
   {
     "id": "K5e_K17_n216",
@@ -33791,7 +35956,12 @@
         "date": "2026-12-02"
       }
     ],
-    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)"
+    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)",
+    "external_superseder": {
+      "lower_bound": 235,
+      "author": "Poojan Vachharajani via R(4,17)",
+      "url": "https://www.ramseygraphs.org/graph/4-17-234-1"
+    }
   },
   {
     "id": "K5e_K17e_n208",
@@ -33836,7 +36006,12 @@
         "date": "2026-11-29"
       }
     ],
-    "prior_verification": "checked by the search's own exact clique oracle (circulant_checker.c) when found, and again with check_orbits.py (automorphism orbits + kcheck.c) in the OpenEvolve repository (2026-11-28)"
+    "prior_verification": "checked by the search's own exact clique oracle (circulant_checker.c) when found, and again with check_orbits.py (automorphism orbits + kcheck.c) in the OpenEvolve repository (2026-11-28)",
+    "external_superseder": {
+      "lower_bound": 214,
+      "author": "Poojan Vachharajani via R(4,16)",
+      "url": "https://www.ramseygraphs.org/graph/4-16-213-1"
+    }
   },
   {
     "id": "K5e_K18_n228",
@@ -33881,7 +36056,12 @@
         "date": "2026-12-02"
       }
     ],
-    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)"
+    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)",
+    "external_superseder": {
+      "lower_bound": 256,
+      "author": "Poojan Vachharajani via R(4,18)",
+      "url": "https://www.ramseygraphs.org/graph/4-18-255-1"
+    }
   },
   {
     "id": "K5e_K18e_n216",
@@ -33972,7 +36152,12 @@
         "date": "2026-12-02"
       }
     ],
-    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)"
+    "prior_verification": "checked with check_orbits.py (automorphism orbits of the graph, kcheck.c on each orbit representative's neighbourhood or common neighbourhood) in the OpenEvolve repository (2026-12-02)",
+    "external_superseder": {
+      "lower_bound": 280,
+      "author": "Poojan Vachharajani via R(4,19)",
+      "url": "https://www.ramseygraphs.org/graph/4-19-279-1"
+    }
   },
   {
     "id": "K5e_K19e_n240",
@@ -34017,7 +36202,12 @@
         "date": "2026-12-06"
       }
     ],
-    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)"
+    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)",
+    "external_superseder": {
+      "lower_bound": 256,
+      "author": "Poojan Vachharajani via R(4,18)",
+      "url": "https://www.ramseygraphs.org/graph/4-18-255-1"
+    }
   },
   {
     "id": "K5e_K19e_n238",
@@ -34508,7 +36698,12 @@
         "date": "2026-12-04"
       }
     ],
-    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-03)"
+    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-03)",
+    "external_superseder": {
+      "lower_bound": 301,
+      "author": "Poojan Vachharajani via R(4,20)",
+      "url": "https://www.ramseygraphs.org/graph/4-20-300-1"
+    }
   },
   {
     "id": "K5e_K20e_n252",
@@ -34802,7 +36997,12 @@
         "date": "2026-12-06"
       }
     ],
-    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)"
+    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)",
+    "external_superseder": {
+      "lower_bound": 322,
+      "author": "Poojan Vachharajani via R(4,21)",
+      "url": "https://www.ramseygraphs.org/graph/4-21-321-1"
+    }
   },
   {
     "id": "K5e_K22_n315",
@@ -35092,7 +37292,12 @@
         "date": "2026-12-06"
       }
     ],
-    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)"
+    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)",
+    "external_superseder": {
+      "lower_bound": 343,
+      "author": "Poojan Vachharajani via R(4,22)",
+      "url": "https://www.ramseygraphs.org/graph/4-22-342-1"
+    }
   },
   {
     "id": "K5e_K22e_n294",
@@ -35137,7 +37342,12 @@
         "date": "2026-12-06"
       }
     ],
-    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)"
+    "prior_verification": "checked with kcheck.c in the OpenEvolve atlas update when found (2026-12-05)",
+    "external_superseder": {
+      "lower_bound": 322,
+      "author": "Poojan Vachharajani via R(4,21)",
+      "url": "https://www.ramseygraphs.org/graph/4-21-321-1"
+    }
   },
   {
     "id": "K5e_K23_n325",
@@ -35469,7 +37679,12 @@
         "log": "verification/K5e_K23e_n328.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 343,
+      "author": "Poojan Vachharajani via R(4,22)",
+      "url": "https://www.ramseygraphs.org/graph/4-22-342-1"
+    }
   },
   {
     "id": "K5e_K24_n381",
@@ -35789,7 +38004,12 @@
         "date": "2026-12-04"
       }
     ],
-    "prior_verification": "checked with kcheck.c split by stabilizer orbits (depth 2) in the OpenEvolve atlas update when found (2026-12-04)"
+    "prior_verification": "checked with kcheck.c split by stabilizer orbits (depth 2) in the OpenEvolve atlas update when found (2026-12-04)",
+    "external_superseder": {
+      "lower_bound": 385,
+      "author": "Poojan Vachharajani via R(4,24)",
+      "url": "https://www.ramseygraphs.org/graph/4-24-384-1"
+    }
   },
   {
     "id": "K5e_K8_n72",
@@ -45360,7 +47580,12 @@
     ],
     "method_short": "Tabu repair of a four-copy construction",
     "method": "We began with a four-copy construction and used tabu search to repair the remaining forbidden subgraphs. Both checks examined the final graph directly, so the bound does not depend on the construction surviving the repairs.",
-    "found": "2026-12-13"
+    "found": "2026-12-13",
+    "external_superseder": {
+      "lower_bound": 673,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/7-14-672-1"
+    }
   },
   {
     "id": "K7_K14e_n514",
@@ -46952,6 +49177,52 @@
     "superseded_by": "K7_K13_n514"
   },
   {
+    "id": "K7_K15_n635",
+    "g_avoids": "K7",
+    "complement_avoids": "K15",
+    "cell": "R(K7, K15)",
+    "lower_bound": 636,
+    "found": "2026-12-23",
+    "vertices": 635,
+    "edges": 93980,
+    "files": {
+      "graph6": {
+        "path": "graphs/K7_K15_n635.g6",
+        "sha256": "41e7573972d7289bb68b2584bd211c23d7a0206926025557256408e4a3955ce8"
+      },
+      "matrix": {
+        "path": "graphs/K7_K15_n635.txt",
+        "sha256": "0ed1482629c0268252116ef7f6dfde203210c00b12cbce33f26951143c96a2e0"
+      }
+    },
+    "invariants": {
+      "min_degree": 296,
+      "max_degree": 296
+    },
+    "page": "records/K7_K15_n635.md",
+    "previous_lower_bound": 611,
+    "previous_source": "project comparison for the five-label order search",
+    "upper_bound": 12635,
+    "upper_source": "S. P. Radziszowski, Small Ramsey Numbers, Electron. J. Combin. DS1.18 (24 April 2026), Table Ia, upper bound [AnM2/AnM3]",
+    "method_short": "Five labels in a new order",
+    "method": "Permute the vertices of the graph of nonzero cubes modulo 127 until no increasing heptagon has every side absent and every chord present. Replace each vertex by a pentagon, with edges at distance two. A base edge gives a complete join. A base nonedge matches each label to its successor modulo five in the forward direction.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K7_K15_n635",
+    "verification": [
+      {
+        "checker": "Five-label lift",
+        "result": "VALID",
+        "log": "verification/K7_K15_n635.txt",
+        "date": "2026-12-23"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 799,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/7-15-798-1"
+    }
+  },
+  {
     "id": "K7_K15_n600",
     "external_superseder": {
       "lower_bound": 611,
@@ -47000,7 +49271,100 @@
       "rule": "xxer",
       "input": "graphs/K4_K14_n150.g6"
     },
-    "section": "gluing"
+    "section": "gluing",
+    "superseded_by": "K7_K15_n635"
+  },
+  {
+    "id": "K7_K16_n727",
+    "g_avoids": "K7",
+    "complement_avoids": "K16",
+    "cell": "R(K7, K16)",
+    "lower_bound": 728,
+    "found": "2026-12-25",
+    "vertices": 727,
+    "edges": 91317,
+    "files": {
+      "graph6": {
+        "path": "graphs/K7_K16_n727.g6",
+        "sha256": "9c26c700988665fa2ef87265d14b47a2afe3e4c100baa0cc936e4552a88228f9"
+      },
+      "matrix": {
+        "path": "graphs/K7_K16_n727.txt",
+        "sha256": "df36a1a10b59c248d3a91acd75d5738f5366b56918eb5d250229f38a4cfeb49d"
+      }
+    },
+    "invariants": {
+      "min_degree": 162,
+      "max_degree": 267
+    },
+    "page": "records/K7_K16_n727.md",
+    "previous_lower_bound": 713,
+    "previous_source": "project comparison for the eight-label fibre search",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Seven and eight labels",
+    "method": "Seven labels per point of the 101-vertex Paley graph, widened to eight on four disjoint independent sets of 5 points each. A three-colour assignment bounds independence by 15. Each independent set has its own eight-label type. A base nonedge gives no contacts. For base edges, the two endpoint types determine the contact matrix. This permits edges between different wide classes.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K7_K16_n727",
+    "verification": [
+      {
+        "checker": "Fibre constraints and base",
+        "result": "VALID",
+        "log": "verification/K7_K16_n727.txt",
+        "date": "2026-12-25"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 925,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/7-16-924-1"
+    }
+  },
+  {
+    "id": "K7_K17_n755",
+    "g_avoids": "K7",
+    "complement_avoids": "K17",
+    "cell": "R(K7, K17)",
+    "lower_bound": 756,
+    "found": "2026-12-23",
+    "vertices": 755,
+    "edges": 126300,
+    "files": {
+      "graph6": {
+        "path": "graphs/K7_K17_n755.g6",
+        "sha256": "b5ffeb17a72d981741319524250a3db2765d93873577d7d7b6d9d9595605b170"
+      },
+      "matrix": {
+        "path": "graphs/K7_K17_n755.txt",
+        "sha256": "7639856c5db35671b2d7fbb110134f148f5b3a7747571f62cd527a0248d2a0e5"
+      }
+    },
+    "invariants": {
+      "min_degree": 272,
+      "max_degree": 352
+    },
+    "page": "records/K7_K17_n755.md",
+    "previous_lower_bound": 736,
+    "previous_source": "project comparison for the five-label order search",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Five labels in a new order",
+    "method": "Permute the vertices of the 151-vertex base for R(4,14) until no increasing heptagon has every side absent and every chord present. Replace each vertex by a pentagon, with edges at distance two. A base edge gives a complete join. A base nonedge matches each label to its successor modulo five in the forward direction.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K7_K17_n755",
+    "verification": [
+      {
+        "checker": "Five-label lift",
+        "result": "VALID",
+        "log": "verification/K7_K17_n755.txt",
+        "date": "2026-12-23"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 1051,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/7-17-1050-1"
+    }
   },
   {
     "id": "K7_K20_n1032",
@@ -47041,7 +49405,12 @@
         "log": "verification/K7_K20_n1032.txt",
         "date": "2026-12-22"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 1387,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/7-20-1386-1"
+    }
   },
   {
     "id": "K7_K20_n1008",
@@ -47091,6 +49460,52 @@
     "superseded_by": "K7_K20_n1032"
   },
   {
+    "id": "K7_K21_n1222",
+    "g_avoids": "K7",
+    "complement_avoids": "K21",
+    "cell": "R(K7, K21)",
+    "lower_bound": 1223,
+    "found": "2026-12-26",
+    "vertices": 1222,
+    "edges": 216186,
+    "files": {
+      "graph6": {
+        "path": "graphs/K7_K21_n1222.g6",
+        "sha256": "2274f88193f139a4d2dbde84ab17b78d519dfb781ce09686dabb04356807428e"
+      },
+      "matrix": {
+        "path": "graphs/K7_K21_n1222.txt",
+        "sha256": "6fcea2369314ed92bec20a5f9ea129c23c5c332a81f8537b15cf8c5ba7a83ef2"
+      }
+    },
+    "invariants": {
+      "min_degree": 307,
+      "max_degree": 604
+    },
+    "page": "records/K7_K21_n1222.md",
+    "previous_lower_bound": 1214,
+    "previous_source": "project comparison for the mixed fibre search, DS1.18 [SLLL]",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Mixed twelve- and thirteen-label fibres",
+    "method": "Twelve labels per point of the 101-vertex Paley graph (Jang D12 rule), widened to thirteen on two disjoint independent sets of 5 points each, with a different 13-label type on each set. A four-colour assignment bounds independence by 20. The two wide types have different contact tables. The verifier checks their compatibility and bounds cliques over the base.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K7_K21_n1222",
+    "verification": [
+      {
+        "checker": "Mixed fibre constraints",
+        "result": "VALID",
+        "log": "verification/K7_K21_n1222.txt",
+        "date": "2026-12-26"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 1492,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/7-21-1491-1"
+    }
+  },
+  {
     "id": "K7_K22_n1500",
     "g_avoids": "K7",
     "complement_avoids": "K22",
@@ -47129,7 +49544,12 @@
         "log": "verification/K7_K22_n1500.txt",
         "date": "2026-12-22"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 1576,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/7-22-1575-1"
+    }
   },
   {
     "id": "K7_K24_n1762",
@@ -47170,7 +49590,12 @@
         "log": "verification/K7_K24_n1762.txt",
         "date": "2026-12-22"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 1786,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/7-24-1785-1"
+    }
   },
   {
     "id": "K7_K24_n1281",
@@ -47441,6 +49866,88 @@
     },
     "section": "gluing",
     "superseded_by": "K7_K25_n2634"
+  },
+  {
+    "id": "K7e_K11e_n205",
+    "g_avoids": "J7",
+    "complement_avoids": "J11",
+    "cell": "R(K7-e, K11-e)",
+    "lower_bound": 206,
+    "found": "2026-12-25",
+    "vertices": 205,
+    "edges": 10065,
+    "files": {
+      "graph6": {
+        "path": "graphs/K7e_K11e_n205.g6",
+        "sha256": "1b3cefc4171de97653cc676ed33fcae027a3d2ce65071d35a39ecb0e4172a757"
+      },
+      "matrix": {
+        "path": "graphs/K7e_K11e_n205.txt",
+        "sha256": "8aba05c7dd28fe21363ad11f9bf164f14122eacd6f4872a7dd0137146e7e7897"
+      }
+    },
+    "invariants": {
+      "min_degree": 84,
+      "max_degree": 104
+    },
+    "page": "records/K7e_K11e_n205.md",
+    "previous_lower_bound": 204,
+    "previous_source": "R(K7-e,K10) \u2265 204 by containment. The starting bound is from R(6,10): Kuznetsov circulants (arXiv:1505.07186)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "A partial sixth label",
+    "method": "Start with the [five-label Klein quadric](K7e_K9e_n175.md). Add a sixth label on 30 of its 35 points using five disjoint sets of projective flags. Each extra vertex has one designated ordinary label to which all its pairs are blue. For other pairs use the polar product as the relation bit. Equal points give blue pairs. Subject to that exception, join different points exactly when the relation bit equals the indicator that the labels agree. We checked common neighbourhoods in both colours.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K7e_K11e_n205",
+    "verification": [
+      {
+        "checker": "Pair links in both colours",
+        "result": "VALID",
+        "log": "verification/K7e_K11e_n205.txt",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "K7e_K13e_n300",
+    "g_avoids": "J7",
+    "complement_avoids": "J13",
+    "cell": "R(K7-e, K13-e)",
+    "lower_bound": 301,
+    "found": "2026-12-25",
+    "vertices": 300,
+    "edges": 17400,
+    "files": {
+      "graph6": {
+        "path": "graphs/K7e_K13e_n300.g6",
+        "sha256": "178b41a0a1f3a96b24686becaccb2dc82da2e14c8073eb970d0cc96f71c37529"
+      },
+      "matrix": {
+        "path": "graphs/K7e_K13e_n300.txt",
+        "sha256": "c0e83f036c4bfc1eece5ff23da4ffcce3706221d329201fc38fc593271b2e3c8"
+      }
+    },
+    "invariants": {
+      "min_degree": 116,
+      "max_degree": 116
+    },
+    "page": "records/K7e_K13e_n300.md",
+    "previous_lower_bound": 295,
+    "previous_source": "by containment from [Alexander Russell\u2019s R(6,12) graph](https://www.ramseygraphs.org/graph/6-12-294-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Five labels on signed roots",
+    "method": "Each of the 60 roots of D\u2086 chooses two signed coordinates. Set the relation bit to one when the signed supports are disjoint, except for opposite roots. Use five labels per point. Equal points give blue pairs. Join different points exactly when the relation bit equals the indicator that the labels agree. We checked common neighbourhoods in both colours.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K7e_K13e_n300",
+    "verification": [
+      {
+        "checker": "Pair links in both colours",
+        "result": "VALID",
+        "log": "verification/K7e_K13e_n300.txt",
+        "date": "2026-12-25"
+      }
+    ]
   },
   {
     "id": "K7e_K19_n852",
@@ -48163,6 +50670,88 @@
     "prior_verification": "checked by the search's own exact clique oracle when found, and again with a full jcheck.c profile in the OpenEvolve repository (2026-11-27)"
   },
   {
+    "id": "K7e_K9e_n175",
+    "g_avoids": "J7",
+    "complement_avoids": "J9",
+    "cell": "R(K7-e, K9-e)",
+    "lower_bound": 176,
+    "found": "2026-12-25",
+    "vertices": 175,
+    "edges": 7700,
+    "files": {
+      "graph6": {
+        "path": "graphs/K7e_K9e_n175.g6",
+        "sha256": "50d460faeb8bf7b95e3ae9c9136e813014436849336a2bfff08fbd4b5def3bb8"
+      },
+      "matrix": {
+        "path": "graphs/K7e_K9e_n175.txt",
+        "sha256": "83ced45954a06ff01a508008eb72fed70e119275c7fd50c3a3c5fbe2a986285b"
+      }
+    },
+    "invariants": {
+      "min_degree": 88,
+      "max_degree": 88
+    },
+    "page": "records/K7e_K9e_n175.md",
+    "previous_lower_bound": 146,
+    "previous_source": "R(K6,K9-e) \u2265 146 by containment. The starting bound is from R(K6,K9-e): [K6_K9e_n145](K6_K9e_n145.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Five labels on the Klein quadric",
+    "method": "Take the 35 nonzero binary vectors satisfying x\u2081x\u2082 + x\u2083x\u2084 + x\u2085x\u2086 = 0 modulo two. Use the polar product as the relation bit. Use five labels per point. Equal points give blue pairs. Join different points exactly when the relation bit equals the indicator that the labels agree. We checked common neighbourhoods in both colours.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K7e_K9e_n175",
+    "verification": [
+      {
+        "checker": "Pair links in both colours",
+        "result": "VALID",
+        "log": "verification/K7e_K9e_n175.txt",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "K8_K10_n348",
+    "g_avoids": "K8",
+    "complement_avoids": "K10",
+    "cell": "R(K8, K10)",
+    "lower_bound": 349,
+    "found": "2026-12-25",
+    "vertices": 348,
+    "edges": 26213,
+    "files": {
+      "graph6": {
+        "path": "graphs/K8_K10_n348.g6",
+        "sha256": "adf765dee348d5ae04dc661e398141bf56b001c595234d97281065a3e61020e8"
+      },
+      "matrix": {
+        "path": "graphs/K8_K10_n348.txt",
+        "sha256": "013863ffa4d7d78ff493bd718000aa5ea93202da19093222f70ec5fccc80db81"
+      }
+    },
+    "invariants": {
+      "min_degree": 104,
+      "max_degree": 164
+    },
+    "page": "records/K8_K10_n348.md",
+    "previous_lower_bound": 345,
+    "previous_source": "[Cremer, arXiv 2610.12122](https://arxiv.org/abs/2610.12122)",
+    "upper_bound": 4402,
+    "upper_source": "S. P. Radziszowski, Small Ramsey Numbers, Electron. J. Combin. DS1.18 (24 April 2026), Table Ia, upper bound [AnM3]",
+    "method_short": "Seven and eight labels",
+    "method": "Seven labels per point of the 48-vertex Exoo graph, widened to eight on four disjoint independent sets of 3 points each. A three-colour assignment bounds independence by 9. Each independent set has its own eight-label type. A base nonedge gives no contacts. For base edges, the two endpoint types determine the contact matrix. This permits edges between different wide classes.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K8_K10_n348",
+    "verification": [
+      {
+        "checker": "Fibre constraints and base",
+        "result": "VALID",
+        "log": "verification/K8_K10_n348.txt",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "K8_K14_n834",
     "cell": "R(K8, K14)",
     "g_avoids": "K8",
@@ -48220,6 +50809,53 @@
     "section": "gluing"
   },
   {
+    "id": "K8_K16_n936",
+    "g_avoids": "K8",
+    "complement_avoids": "K16",
+    "cell": "R(K8, K16)",
+    "lower_bound": 937,
+    "found": "2026-12-25",
+    "vertices": 936,
+    "edges": 149421,
+    "files": {
+      "graph6": {
+        "path": "graphs/K8_K16_n936.g6",
+        "sha256": "1536a9e6a8955e8b055dbd591f63b65f0bdd354dc2d66a8aeb01f5f41dcd9ce4"
+      },
+      "matrix": {
+        "path": "graphs/K8_K16_n936.txt",
+        "sha256": "1dca16275bb13d4e08215347fef7b32752ca442a3237ace5eac5d05944d5ba8b"
+      }
+    },
+    "invariants": {
+      "min_degree": 81,
+      "max_degree": 364
+    },
+    "page": "records/K8_K16_n936.md",
+    "previous_lower_bound": 923,
+    "previous_source": "[earlier split projection](K8_K16_n922.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Split projection on Mathon layers",
+    "method": "Start from four layers of the 204-vertex Mathon graph. Double 62 vertices and add a 58-vertex appendix. Changing one endpoint leaves a graph on the 62 pairs and 58 appendix vertices with independence at most three. The checker reconstructs the graph, tests the base and projection, and excludes K8 on all 936 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K8_K16_n936",
+    "verification": [
+      {
+        "checker": "Split projection",
+        "result": "VALID",
+        "log": "verification/K8_K16_n936.txt",
+        "date": "2026-12-25"
+      }
+    ],
+    "section": "gluing",
+    "external_superseder": {
+      "lower_bound": 967,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/8-16-966-1"
+    }
+  },
+  {
     "id": "K8_K16_n922",
     "cell": "R(K8, K16)",
     "g_avoids": "K8",
@@ -48258,7 +50894,8 @@
     "replay_command": "python checkers/projection.py graphs/K8_K16_n922.g6 8 16 204 58 4",
     "method_short": "Four layers of Mathon H204 with a split core",
     "method": "We used four layers of Mathon\u2019s 204-vertex graph and a 58-vertex (8,4) appendix. The last 48 vertices duplicate selected core vertices. For each doubled vertex we partitioned a closed neighbourhood on the other side between the two copies.\n\nThe [projection argument](../proofs/split-projection.md) bounds the independence number by 12 + 3 = 15. The construction check also tested the input graphs and ruled out cliques of size 8 across the two sides.",
-    "found": "2026-12-17"
+    "found": "2026-12-17",
+    "superseded_by": "K8_K16_n936"
   },
   {
     "id": "K8_K16_n890",
@@ -48316,6 +50953,47 @@
     "superseded_by": "K8_K16_n922"
   },
   {
+    "id": "K8_K19_n1452",
+    "g_avoids": "K8",
+    "complement_avoids": "K19",
+    "cell": "R(K8, K19)",
+    "lower_bound": 1453,
+    "found": "2026-12-25",
+    "vertices": 1452,
+    "edges": 367008,
+    "files": {
+      "graph6": {
+        "path": "graphs/K8_K19_n1452.g6",
+        "sha256": "2c686a40a1aabdaf83be195fcb7f9a1b8a9abdcfdfd092e52c79a387b13ebd05"
+      },
+      "matrix": {
+        "path": "graphs/K8_K19_n1452.txt",
+        "sha256": "629269da2e5c27175e1500d3d41a74fdb3969eef0672efe14d2b19a2116391a4"
+      }
+    },
+    "invariants": {
+      "min_degree": 322,
+      "max_degree": 527
+    },
+    "page": "records/K8_K19_n1452.md",
+    "previous_lower_bound": 1429,
+    "previous_source": "Jang theorem D (heptagon gluing of three graphs over a common part)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Seven and eight labels",
+    "method": "Seven labels per point of the 204-vertex Mathon graph, widened to eight on four disjoint independent sets of 6 points each. A three-colour assignment bounds independence by 18. Each independent set has its own eight-label type. A base nonedge gives no contacts. For base edges, the two endpoint types determine the contact matrix. This permits edges between different wide classes.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K8_K19_n1452",
+    "verification": [
+      {
+        "checker": "Fibre constraints and base",
+        "result": "VALID",
+        "log": "verification/K8_K19_n1452.txt",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  {
     "id": "K8_K22_n1634",
     "cell": "R(K8, K22)",
     "g_avoids": "K8",
@@ -48367,7 +51045,12 @@
         347
       ]
     },
-    "section": "gluing"
+    "section": "gluing",
+    "external_superseder": {
+      "lower_bound": 1933,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/8-22-1932-1"
+    }
   },
   {
     "id": "K8_K23_n1777",
@@ -50192,7 +52875,12 @@
     "replay_command": "mkdir -p build\ngcc -O3 -fopenmp -DMAXW=2048 checkers/cyc_verify.c -o build/cyc_verify\nbuild/cyc_verify 1777 3 100 K8 K23 --method pairs",
     "method_short": "Cubic residues modulo 1777",
     "method": "We tested unions of multiplicative classes in the additive group of integers modulo 1777. With primitive root 5, join two vertices when their difference is a power of 5 whose exponent modulo 3 belongs to {0}. The graph has degree 592.\n\nTranslations and multiplication by powers of 5 raised to multiples of 3 preserve adjacency. The exact search uses these maps to fix representatives of small subsets on both sides. The graph6 file was separately matched to the formula.",
-    "found": "2026-12-18"
+    "found": "2026-12-18",
+    "external_superseder": {
+      "lower_bound": 2101,
+      "author": "Will Mitchell",
+      "url": "https://www.ramseygraphs.org/graph/8-23-2100-1"
+    }
   },
   {
     "id": "K8_K25_n2719",
@@ -57859,7 +60547,12 @@
     "replay_command": "mkdir -p build\ngcc -O3 -fopenmp -DMAXW=2048 checkers/cyc_verify.c -o build/cyc_verify\nbuild/cyc_verify 1237 3 100 J8 J22 --method pairs",
     "method_short": "Cubic residues modulo 1237",
     "method": "We tested unions of multiplicative classes in the additive group of integers modulo 1237. With primitive root 2, join two vertices when their difference is a power of 2 whose exponent modulo 3 belongs to {0}. The graph has degree 412.\n\nTranslations and multiplication by powers of 2 raised to multiples of 3 preserve adjacency. The exact search uses these maps to fix representatives of small subsets on both sides. The graph6 file was separately matched to the formula.",
-    "found": "2026-12-18"
+    "found": "2026-12-18",
+    "external_superseder": {
+      "lower_bound": 1492,
+      "author": "Will Mitchell via R(7,21)",
+      "url": "https://www.ramseygraphs.org/graph/7-21-1491-1"
+    }
   },
   {
     "id": "K8e_K24_n1801",
@@ -63533,7 +66226,12 @@
         "date": "2026-12-23"
       }
     ],
-    "checked_once": true
+    "checked_once": true,
+    "external_superseder": {
+      "lower_bound": 973,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/9-14-972-1"
+    }
   },
   {
     "id": "K9_K14_n952",
@@ -63621,7 +66319,12 @@
         "log": "verification/K9_K15_n1152.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 1225,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/9-15-1224-1"
+    }
   },
   {
     "id": "K9_K16_n1368",
@@ -63662,7 +66365,12 @@
         "log": "verification/K9_K16_n1368.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 1405,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/9-16-1404-1"
+    }
   },
   {
     "id": "K9_K16_n1145",
@@ -64383,6 +67091,52 @@
     "superseded_by": "K9_K17_n1620"
   },
   {
+    "id": "K9_K18_n1800",
+    "g_avoids": "K9",
+    "complement_avoids": "K18",
+    "cell": "R(K9, K18)",
+    "lower_bound": 1801,
+    "found": "2026-12-26",
+    "vertices": 1800,
+    "edges": 739800,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9_K18_n1800.g6",
+        "sha256": "d69d26cd83af79611b5552f85adef47dfb58aea589f2434f2bbe42e62aff0884"
+      },
+      "matrix": {
+        "path": "graphs/K9_K18_n1800.txt",
+        "sha256": "b20d156c71f7a841b003ef0445efbf7c4bc6023067530b10bc439dbad2afbb63"
+      }
+    },
+    "invariants": {
+      "min_degree": 787,
+      "max_degree": 837
+    },
+    "page": "records/K9_K18_n1800.md",
+    "previous_lower_bound": 1729,
+    "previous_source": "[K9_K18_n1728](K9_K18_n1728.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Two ordered six-label lifts",
+    "method": "Delete two vertices from the 52-point parent. Search for a cyclic order avoiding the pentagon and the 839 patterns required to exclude K9. Apply the [six-label lift](../proofs/ORDERED.md) twice in this order. The 50-point triangle-free base has independence at most 11. Each lift adds at most three, giving at most 17 on 1,800 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check9.py graphs/K9_K18_n1800.g6 1800 9 18",
+    "verification": [
+      {
+        "checker": "Ordered double lift",
+        "result": "VALID",
+        "log": "verification/K9_K18_n1800.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_match": {
+      "lower_bound": 1801,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/9-18-1800-1"
+    }
+  },
+  {
     "id": "K9_K18_n1728",
     "g_avoids": "K9",
     "complement_avoids": "K18",
@@ -64421,7 +67175,8 @@
         "log": "verification/K9_K18_n1728.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K9_K18_n1800"
   },
   {
     "id": "K9_K19_n1944",
@@ -64462,7 +67217,58 @@
         "log": "verification/K9_K19_n1944.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "external_superseder": {
+      "lower_bound": 2089,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/9-19-2088-1"
+    }
+  },
+  {
+    "id": "K9_K20_n2232",
+    "g_avoids": "K9",
+    "complement_avoids": "K20",
+    "cell": "R(K9, K20)",
+    "lower_bound": 2233,
+    "found": "2026-12-26",
+    "vertices": 2232,
+    "edges": 1086804,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9_K20_n2232.g6",
+        "sha256": "6d50b254f138269bb3e4f39b7d1ef59173c8438f7aa53442434d6e7ebcabfbce"
+      },
+      "matrix": {
+        "path": "graphs/K9_K20_n2232.txt",
+        "sha256": "90142c14fc98bcb92e99cbddd676f12f9bef7a4f518e643f45936e7409daf3fd"
+      }
+    },
+    "invariants": {
+      "min_degree": 894,
+      "max_degree": 1019
+    },
+    "page": "records/K9_K20_n2232.md",
+    "previous_lower_bound": 2197,
+    "previous_source": "[earlier double lift](K9_K20_n2196.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Two ordered six-label lifts",
+    "method": "Use 62 of the 63 points of a modified three-layer graph. Search for a cyclic order avoiding the pentagon and the 839 patterns required to exclude K9. Apply the [six-label lift](../proofs/ORDERED.md) twice in this order. The 62-point triangle-free base has independence at most 13. Each lift adds at most three, giving at most 19 on 2,232 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check9.py graphs/K9_K20_n2232.g6 2232 9 20",
+    "verification": [
+      {
+        "checker": "Ordered double lift",
+        "result": "VALID",
+        "log": "verification/K9_K20_n2232.txt",
+        "date": "2026-12-29"
+      }
+    ],
+    "external_superseder": {
+      "lower_bound": 2269,
+      "author": "Poojan Vachharajani",
+      "url": "https://www.ramseygraphs.org/graph/9-20-2268-1"
+    }
   },
   {
     "id": "K9_K20_n2196",
@@ -64503,7 +67309,8 @@
         "log": "verification/K9_K20_n2196.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K9_K20_n2232"
   },
   {
     "id": "K9_K20_n1680",
@@ -64553,6 +67360,47 @@
     "superseded_by": "K9_K20_n2196"
   },
   {
+    "id": "K9_K21_n2592",
+    "g_avoids": "K9",
+    "complement_avoids": "K21",
+    "cell": "R(K9, K21)",
+    "lower_bound": 2593,
+    "found": "2026-12-26",
+    "vertices": 2592,
+    "edges": 1473984,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9_K21_n2592.g6",
+        "sha256": "869c4ddd767236b160c7c8ea7e15d93753dfde049960359c8611cde0d3379747"
+      },
+      "matrix": {
+        "path": "graphs/K9_K21_n2592.txt",
+        "sha256": "ffb50e70a1d01e5cecb3685c1a2ba509b9ef4b377a9ea98abd527ff92e716643"
+      }
+    },
+    "invariants": {
+      "min_degree": 1104,
+      "max_degree": 1154
+    },
+    "page": "records/K9_K21_n2592.md",
+    "previous_lower_bound": 2521,
+    "previous_source": "[Poojan Vachharajani, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/9-21-2520-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Two ordered six-label lifts",
+    "method": "Use a modified four-layer graph with 36 columns of width two. Search for a cyclic order avoiding the pentagon and the 839 patterns required to exclude K9. Apply the [six-label lift](../proofs/ORDERED.md) twice in this order. The 72-point triangle-free base has independence at most 14. Each lift adds at most three, giving at most 20 on 2,592 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check9.py graphs/K9_K21_n2592.g6 2592 9 21",
+    "verification": [
+      {
+        "checker": "Ordered double lift",
+        "result": "VALID",
+        "log": "verification/K9_K21_n2592.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K9_K21_n2448",
     "g_avoids": "K9",
     "complement_avoids": "K21",
@@ -64590,6 +67438,48 @@
         "result": "VALID",
         "log": "verification/K9_K21_n2448.txt",
         "date": "2026-12-23"
+      }
+    ],
+    "superseded_by": "K9_K21_n2592"
+  },
+  {
+    "id": "K9_K22_n2844",
+    "g_avoids": "K9",
+    "complement_avoids": "K22",
+    "cell": "R(K9, K22)",
+    "lower_bound": 2845,
+    "found": "2026-12-26",
+    "vertices": 2844,
+    "edges": 1745982,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9_K22_n2844.g6",
+        "sha256": "81b52052d940c97c49cc844fa157d2f3e2df0dfb08f09e8d46733fc44ce65ff6"
+      },
+      "matrix": {
+        "path": "graphs/K9_K22_n2844.txt",
+        "sha256": "976ec3da4ddc6dba197e7ddb0a02143e0757cafe38ab7c21d07413f1942ff1cd"
+      }
+    },
+    "invariants": {
+      "min_degree": 1156,
+      "max_degree": 1256
+    },
+    "page": "records/K9_K22_n2844.md",
+    "previous_lower_bound": 2809,
+    "previous_source": "[K9_K22_n2808](K9_K22_n2808.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Two ordered six-label lifts",
+    "method": "Retain 79 of 81 points of a modified four-layer graph. Search for a cyclic order avoiding the pentagon and the 839 patterns required to exclude K9. Apply the [six-label lift](../proofs/ORDERED.md) twice in this order. The 79-point triangle-free base has independence at most 15. Each lift adds at most three, giving at most 21 on 2,844 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check9.py graphs/K9_K22_n2844.g6 2844 9 22",
+    "verification": [
+      {
+        "checker": "Ordered double lift",
+        "result": "VALID",
+        "log": "verification/K9_K22_n2844.txt",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -64632,6 +67522,48 @@
         "log": "verification/K9_K22_n2808.txt",
         "date": "2026-12-23"
       }
+    ],
+    "superseded_by": "K9_K22_n2844"
+  },
+  {
+    "id": "K9_K23_n3060",
+    "g_avoids": "K9",
+    "complement_avoids": "K23",
+    "cell": "R(K9, K23)",
+    "lower_bound": 3061,
+    "found": "2026-12-26",
+    "vertices": 3060,
+    "edges": 1991610,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9_K23_n3060.g6",
+        "sha256": "501d327865d9a910af07a490f1485758968cdb2bf7610c5bb1cb66eb746f92a8"
+      },
+      "matrix": {
+        "path": "graphs/K9_K23_n3060.txt",
+        "sha256": "725d4ad21345ac43f221e97a092036ef342332f4ccee411b319e98e5459295b4"
+      }
+    },
+    "invariants": {
+      "min_degree": 1222,
+      "max_degree": 1347
+    },
+    "page": "records/K9_K23_n3060.md",
+    "previous_lower_bound": 2917,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/9-23-2916-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Two ordered six-label lifts",
+    "method": "Choose 85 points from the 90-point base. Search for a cyclic order avoiding the pentagon and the 839 patterns required to exclude K9. Apply the [six-label lift](../proofs/ORDERED.md) twice in this order. The 85-point triangle-free base has independence at most 16. Each lift adds at most three, giving at most 22 on 3,060 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check9.py graphs/K9_K23_n3060.g6 3060 9 23",
+    "verification": [
+      {
+        "checker": "Ordered double lift",
+        "result": "VALID",
+        "log": "verification/K9_K23_n3060.txt",
+        "date": "2026-12-29"
+      }
     ]
   },
   {
@@ -64672,6 +67604,48 @@
         "result": "VALID",
         "log": "verification/K9_K23_n2880.txt",
         "date": "2026-12-23"
+      }
+    ],
+    "superseded_by": "K9_K23_n3060"
+  },
+  {
+    "id": "K9_K24_n3348",
+    "g_avoids": "K9",
+    "complement_avoids": "K24",
+    "cell": "R(K9, K24)",
+    "lower_bound": 3349,
+    "found": "2026-12-26",
+    "vertices": 3348,
+    "edges": 2367090,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9_K24_n3348.g6",
+        "sha256": "741dbb8bc4ab56441eda23b91d447a1cf5ac5a4e7c4e385fc8c67ad131177fb6"
+      },
+      "matrix": {
+        "path": "graphs/K9_K24_n3348.txt",
+        "sha256": "b74e9a57599952d7e99e40acf0284d2b6133651305a9c81e0ede7defcf0bd2e3"
+      }
+    },
+    "invariants": {
+      "min_degree": 1335,
+      "max_degree": 1460
+    },
+    "page": "records/K9_K24_n3348.md",
+    "previous_lower_bound": 3133,
+    "previous_source": "[K9_K24_n3132](K9_K24_n3132.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Two ordered six-label lifts",
+    "method": "Choose 93 points from the 99-point base. Search for a cyclic order avoiding the pentagon and the 839 patterns required to exclude K9. Apply the [six-label lift](../proofs/ORDERED.md) twice in this order. The 93-point triangle-free base has independence at most 17. Each lift adds at most three, giving at most 23 on 3,348 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check9.py graphs/K9_K24_n3348.g6 3348 9 24",
+    "verification": [
+      {
+        "checker": "Ordered double lift",
+        "result": "VALID",
+        "log": "verification/K9_K24_n3348.txt",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -64714,7 +67688,8 @@
         "log": "verification/K9_K24_n3132.txt",
         "date": "2026-12-23"
       }
-    ]
+    ],
+    "superseded_by": "K9_K24_n3348"
   },
   {
     "id": "K9_K24_n2440",
@@ -64764,6 +67739,47 @@
     "superseded_by": "K9_K24_n3132"
   },
   {
+    "id": "K9_K25_n3564",
+    "g_avoids": "K9",
+    "complement_avoids": "K25",
+    "cell": "R(K9, K25)",
+    "lower_bound": 3565,
+    "found": "2026-12-26",
+    "vertices": 3564,
+    "edges": 2659482,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9_K25_n3564.g6",
+        "sha256": "2f2d7a0224e10b13ebadcb24609e3bd823eac1818b88be7a4a9cbf9433f9fc63"
+      },
+      "matrix": {
+        "path": "graphs/K9_K25_n3564.txt",
+        "sha256": "848d24579f7416847a5294f960a447e6e9dc4739e8634e50a03c83efe1414663"
+      }
+    },
+    "invariants": {
+      "min_degree": 1426,
+      "max_degree": 1551
+    },
+    "page": "records/K9_K25_n3564.md",
+    "previous_lower_bound": 3529,
+    "previous_source": "[Will Mitchell, Ramsey Graph Repository](https://www.ramseygraphs.org/graph/9-25-3528-1)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Two ordered six-label lifts",
+    "method": "Choose 99 points from the 108-point base. Search for a cyclic order avoiding the pentagon and the 839 patterns required to exclude K9. Apply the [six-label lift](../proofs/ORDERED.md) twice in this order. The 99-point triangle-free base has independence at most 18. Each lift adds at most three, giving at most 24 on 3,564 vertices.",
+    "checked_once": true,
+    "replay_command": "python3 checkers/ordered/check9.py graphs/K9_K25_n3564.g6 3564 9 25",
+    "verification": [
+      {
+        "checker": "Ordered double lift",
+        "result": "VALID",
+        "log": "verification/K9_K25_n3564.txt",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
     "id": "K9_K25_n3312",
     "g_avoids": "K9",
     "complement_avoids": "K25",
@@ -64801,6 +67817,130 @@
         "result": "VALID",
         "log": "verification/K9_K25_n3312.txt",
         "date": "2026-12-23"
+      }
+    ],
+    "superseded_by": "K9_K25_n3564"
+  },
+  {
+    "id": "K9e_K10e_n384",
+    "g_avoids": "J9",
+    "complement_avoids": "J10",
+    "cell": "R(K9-e, K10-e)",
+    "lower_bound": 385,
+    "found": "2026-12-25",
+    "vertices": 384,
+    "edges": 38976,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9e_K10e_n384.g6",
+        "sha256": "a1912ac4b1953026f078b3bd9e092d4801f3bd870539e41f65c1412742112974"
+      },
+      "matrix": {
+        "path": "graphs/K9e_K10e_n384.txt",
+        "sha256": "e5bd5030186d44cf3203eef414abc6216dcaf7d9ef0dafe35dd474203d4e600e"
+      }
+    },
+    "invariants": {
+      "min_degree": 203,
+      "max_degree": 203
+    },
+    "page": "records/K9e_K10e_n384.md",
+    "previous_lower_bound": 329,
+    "previous_source": "R(K9-e,K9) \u2265 329 by containment. The starting bound is from R(8,9): Kuznetsov circulants (arXiv:1505.07186)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Binary quadratic distance",
+    "method": "Use 6 labels at each of 64 binary vectors of length six. Equal vectors give blue pairs. On distinct vectors evaluate Q(z) = z\u2081z\u2082 + z\u2083z\u2084 + z\u2085z\u2086 modulo two on their difference. Join them when Q is one within a label or zero across labels. Translations and label permutations reduce the check to 127 common neighbourhoods per colour. In each we exclude a clique two vertices smaller than the forbidden graph.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K9e_K10e_n384",
+    "verification": [
+      {
+        "checker": "Pair links in both colours",
+        "result": "VALID",
+        "log": "verification/K9e_K10e_n384.txt",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "K9e_K11e_n448",
+    "g_avoids": "J9",
+    "complement_avoids": "J11",
+    "cell": "R(K9-e, K11-e)",
+    "lower_bound": 449,
+    "found": "2026-12-25",
+    "vertices": 448,
+    "edges": 53312,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9e_K11e_n448.g6",
+        "sha256": "9af46970b8bdc9c6ccf8618238cd362b32dce0d58e36d290efe594a06293b3ac"
+      },
+      "matrix": {
+        "path": "graphs/K9e_K11e_n448.txt",
+        "sha256": "47744c35b634b3e375ebdbb3454116b15b6302fe9a839122e4251386ed7378b2"
+      }
+    },
+    "invariants": {
+      "min_degree": 238,
+      "max_degree": 238
+    },
+    "page": "records/K9e_K11e_n448.md",
+    "previous_lower_bound": 345,
+    "previous_source": "R(K9-e,K10) \u2265 345 by containment. The starting bound is from R(8,10): [Cremer, arXiv 2610.12122](https://arxiv.org/abs/2610.12122)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Binary quadratic distance",
+    "method": "Use 7 labels at each of 64 binary vectors of length six. Equal vectors give blue pairs. On distinct vectors evaluate Q(z) = z\u2081z\u2082 + z\u2083z\u2084 + z\u2085z\u2086 modulo two on their difference. Join them when Q is one within a label or zero across labels. Translations and label permutations reduce the check to 127 common neighbourhoods per colour. In each we exclude a clique two vertices smaller than the forbidden graph.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K9e_K11e_n448",
+    "verification": [
+      {
+        "checker": "Pair links in both colours",
+        "result": "VALID",
+        "log": "verification/K9e_K11e_n448.txt",
+        "date": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "K9e_K12e_n512",
+    "g_avoids": "J9",
+    "complement_avoids": "J12",
+    "cell": "R(K9-e, K12-e)",
+    "lower_bound": 513,
+    "found": "2026-12-25",
+    "vertices": 512,
+    "edges": 69888,
+    "files": {
+      "graph6": {
+        "path": "graphs/K9e_K12e_n512.g6",
+        "sha256": "6800ca8268d071ac21fd4f536ac64e3310dd4a6eee693339dd90ef292a3bee78"
+      },
+      "matrix": {
+        "path": "graphs/K9e_K12e_n512.txt",
+        "sha256": "e3b7b31d9b133209e7e287ae0022b883743c98d10d99620d446706b0713dc462"
+      }
+    },
+    "invariants": {
+      "min_degree": 273,
+      "max_degree": 273
+    },
+    "page": "records/K9e_K12e_n512.md",
+    "previous_lower_bound": 465,
+    "previous_source": "by containment from R(K9-e, K11) \u2265 465, using the fourfold construction on [116 vertices](K6_K8e_n116.md)",
+    "upper_bound": null,
+    "upper_source": null,
+    "method_short": "Binary quadratic distance",
+    "method": "Use 8 labels at each of 64 binary vectors of length six. Equal vectors give blue pairs. On distinct vectors evaluate Q(z) = z\u2081z\u2082 + z\u2083z\u2084 + z\u2085z\u2086 modulo two on their difference. Join them when Q is one within a label or zero across labels. Translations and label permutations reduce the check to 127 common neighbourhoods per colour. In each we exclude a clique two vertices smaller than the forbidden graph.",
+    "checked_once": true,
+    "replay_command": "python3 tools/recheck.py K9e_K12e_n512",
+    "verification": [
+      {
+        "checker": "Pair links in both colours",
+        "result": "VALID",
+        "log": "verification/K9e_K12e_n512.txt",
+        "date": "2026-12-25"
       }
     ]
   }

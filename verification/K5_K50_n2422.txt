@@ -1,0 +1,7 @@
+K5_K50_n2422    R(K5, K50) ≥ 2423
+Graph6 SHA-256  510ff50499f9ea83bfccd75879df70b8cb01b18504b45c45bb746ad2b719995d
+Matched copies and donor
+Archived exact check (excerpt)
+
+PASS R(5,20) >= 541: 90 base points, 90 full, 0 pairs; directions consistent True; base check exit 0; alpha(pairs) 0 <= 13; K5 check exit 0
+PASS K5_K50_n2422.g6 ordinary 38 extras 12 distinct 12 core edges 6 bound 2423 sha256 510ff50499f9ea83bfccd75879df70b8cb01b18504b45c45bb746ad2b719995d

@@ -1,0 +1,7 @@
+K5_K15_n308    R(K5, K15) ≥ 309
+Graph6 SHA-256  02c636590f56f80d29d710106b8fbe8a69c07189b9c1a872cc99cb986a3a5427
+Mixed fibre lift
+Archived exact check (excerpt)
+
+n=52 part 0/1: no K3 in the graph, no K12 in the complement
+PASS 308 K5 K15 pairs [29] 02c636590f56f80d29d710106b8fbe8a69c07189b9c1a872cc99cb986a3a5427

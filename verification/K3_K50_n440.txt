@@ -1,0 +1,8 @@
+K3_K50_n440    R(K3, K50) ≥ 441
+Graph6 SHA-256  09e83a674645cf1b30a6ad1874b257b98925588c3bfa94e4f5b4b276f2ad15cd
+Coset completion search
+Archived exact check (excerpt)
+
+s=10 groups=45841 relaxed_hits=42 assigned=4764482 direct=510248
+s=11 groups=238006 relaxed_hits=269 assigned=4940794 direct=547750
+PASS 440 88 50 1341845 10763274 24209896549

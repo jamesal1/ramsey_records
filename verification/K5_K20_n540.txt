@@ -1,0 +1,6 @@
+K5_K20_n540    R(K5, K20) ≥ 541
+Graph6 SHA-256  b24d4bce8e94d96010bb02dffa1bc92d4a315e9d18c20c0c81592884c9555ca9
+Ordered six-label lift
+Construction replay
+
+PASS 540 K5 K20 b24d4bce8e94d96010bb02dffa1bc92d4a315e9d18c20c0c81592884c9555ca9

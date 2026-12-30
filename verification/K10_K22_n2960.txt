@@ -1,0 +1,10 @@
+K10_K22_n2960    R(K10, K22) ≥ 2961
+Graph6 SHA-256  c8c8cdeaa916a60e336517830e47bd14122c8927dd413c72a991ad18058dad45
+Double lift and projection
+Archived exact check (excerpt)
+
+PASS compressed 22 points 125 H edges 378 free blocks 12
+PASS K10_K22_n2960.g6 c8c8cdeaa916a60e336517830e47bd14122c8927dd413c72a991ad18058dad45
+PASS empty base weighted cap 4
+PASS single states 76395 solutions 0
+PASS double states 8624221 solutions 0

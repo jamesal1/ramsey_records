@@ -1,0 +1,7 @@
+K5_K48_n2316    R(K5, K48) ≥ 2317
+Graph6 SHA-256  b4967d28c40ec50c8152659071ac58488d645613abcfe8c4aecda54b30cee318
+Matched copies and donor
+Archived exact check (excerpt)
+
+PASS R(5,18) >= 439: 73 base points, 73 full, 0 pairs; directions consistent True; base check exit 0; alpha(pairs) 0 <= 11; K5 check exit 0
+PASS K5_K48_n2316.g6 ordinary 33 extras 13 distinct 12 core edges 5 bound 2317 sha256 b4967d28c40ec50c8152659071ac58488d645613abcfe8c4aecda54b30cee318

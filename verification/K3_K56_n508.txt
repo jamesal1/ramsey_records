@@ -1,0 +1,9 @@
+K3_K56_n508    R(K3, K56) ≥ 509
+Graph6 SHA-256  dcb9b6365fbce5723f146fd40b24a450e3313c00ec1e2c30862434a5880ac89e
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 10 contact types 10 union pairs 64
+PASS 508 K3 K56 dcb9b6365fbce5723f146fd40b24a450e3313c00ec1e2c30862434a5880ac89e

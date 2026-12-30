@@ -1,0 +1,9 @@
+K7e_K11e_n205    R(K7-e, K11-e) ≥ 206
+Graph6 SHA-256  1b3cefc4171de97653cc676ed33fcae027a3d2ce65071d35a39ecb0e4172a757
+Pair links in both colours
+Archived exact check (excerpt)
+
+Order and digest, then target, number of pairs, minimum and maximum link order
+205 1b3cefc4171de97653cc676ed33fcae027a3d2ce65071d35a39ecb0e4172a757
+7 20910 30 72
+11 20910 47 87

@@ -1,0 +1,7 @@
+K7_K15_n635    R(K7, K15) ≥ 636
+Graph6 SHA-256  41e7573972d7289bb68b2584bd211c23d7a0206926025557256408e4a3955ce8
+Five-label lift
+Archived exact check (excerpt)
+
+n=127 part 0/1: no K4 in the graph, no K12 in the complement
+PASS 635 K7 K15 41e7573972d7289bb68b2584bd211c23d7a0206926025557256408e4a3955ce8

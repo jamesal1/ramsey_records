@@ -1,0 +1,6 @@
+K5_K19_n486    R(K5, K19) ≥ 487
+Graph6 SHA-256  58305f9c83a6f92e02bed70d6e2f3b204bc2c8bccf606c71126297b18cdb4ca1
+Ordered six-label lift
+Construction replay
+
+PASS 486 K5 K19 58305f9c83a6f92e02bed70d6e2f3b204bc2c8bccf606c71126297b18cdb4ca1

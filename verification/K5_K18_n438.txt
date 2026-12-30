@@ -1,0 +1,6 @@
+K5_K18_n438    R(K5, K18) ≥ 439
+Graph6 SHA-256  59bd5cd101c8c98b69068f885ec226a5a774ff39abd2a185f94b3e4a254d8466
+Ordered six-label lift
+Construction replay
+
+PASS 438 K5 K18 59bd5cd101c8c98b69068f885ec226a5a774ff39abd2a185f94b3e4a254d8466

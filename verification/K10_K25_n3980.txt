@@ -1,0 +1,9 @@
+K10_K25_n3980    R(K10, K25) ≥ 3981
+Graph6 SHA-256  0c214729b4efc08d3a11c6645093f332241ffea9ad4623c1ee9717d8221f8750
+Fibre constraints and base
+Archived exact check (excerpt)
+
+PASS caps over five points omitting one type [6, 6, 6, 6]
+PASS stable sets [28, 38, 38, 38, 38] red caps [2, 4, 5, 6, 7, 7, 8, 9]
+n=564 part 0/1: no K9 in the graph, no K9 in the complement
+PASS [[0, 3, 6, 27, 30, 54, 260, 340], [1, 4, 7, 28, 31, 55, 261, 341], [2, 5, 8, 29, 32, 56, 262, 342], [9, 12, 15, 36, 39, 63, 269, 286]] K10_K25_n3980.g6 0c214729b4efc08d3a11c6645093f332241ffea9ad4623c1ee9717d8221f8750

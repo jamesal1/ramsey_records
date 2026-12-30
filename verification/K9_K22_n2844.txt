@@ -1,0 +1,6 @@
+K9_K22_n2844    R(K9, K22) ≥ 2845
+Graph6 SHA-256  81b52052d940c97c49cc844fa157d2f3e2df0dfb08f09e8d46733fc44ce65ff6
+Ordered double lift
+Construction replay
+
+PASS 2844 K9 K22 81b52052d940c97c49cc844fa157d2f3e2df0dfb08f09e8d46733fc44ce65ff6

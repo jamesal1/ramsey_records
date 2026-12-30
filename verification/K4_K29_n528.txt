@@ -1,0 +1,8 @@
+K4_K29_n528    R(K4, K29) ≥ 529
+Graph6 SHA-256  65ec2e0ebe43a51a9eacf623c2ccbc30225f84f02165dde245ca200d617a4fa6
+Core and tail projection
+Archived exact check (excerpt)
+
+Tail independent subsets incl empty 273 max 4
+n=528 part 0/1: no K4 in the graph, no K529 in the complement
+PASS K4_K29_n528.g6 529 65ec2e0ebe43a51a9eacf623c2ccbc30225f84f02165dde245ca200d617a4fa6

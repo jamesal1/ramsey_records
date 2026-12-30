@@ -1,0 +1,9 @@
+K4e_K67_n579    R(K4-e, K67) ≥ 580
+Graph6 SHA-256  903b7107aa44e7424c278ddd55a8ba95c8e2e7d5490deb0faa9652049ce1eeb5
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 78 contact types 3 union pairs 8
+PASS 579 J4 K67 903b7107aa44e7424c278ddd55a8ba95c8e2e7d5490deb0faa9652049ce1eeb5

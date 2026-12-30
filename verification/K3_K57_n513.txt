@@ -1,0 +1,9 @@
+K3_K57_n513    R(K3, K57) ≥ 514
+Graph6 SHA-256  7728306b338fa7e34b825ce72b9813e044caa818418c2aeb5030a28e44552d62
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 15 contact types 10 union pairs 130
+PASS 513 K3 K57 7728306b338fa7e34b825ce72b9813e044caa818418c2aeb5030a28e44552d62

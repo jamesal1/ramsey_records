@@ -1,0 +1,9 @@
+K8_K19_n1452    R(K8, K19) ≥ 1453
+Graph6 SHA-256  2c686a40a1aabdaf83be195fcb7f9a1b8a9abdcfdfd092e52c79a387b13ebd05
+Fibre constraints and base
+Archived exact check (excerpt)
+
+PASS caps over five points omitting one type [6, 6, 6, 6]
+PASS stable sets [28, 38, 38, 38, 38] red caps [2, 4, 5, 6, 7, 7, 8, 9]
+n=204 part 0/1: no K7 in the graph, no K7 in the complement
+PASS [[0, 2, 10, 12, 44, 181], [1, 3, 11, 13, 45, 182], [4, 6, 14, 16, 48, 185], [5, 7, 15, 17, 49, 186]] K8_K19_n1452.g6 2c686a40a1aabdaf83be195fcb7f9a1b8a9abdcfdfd092e52c79a387b13ebd05

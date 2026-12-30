@@ -1,0 +1,8 @@
+K4_K31_n553    R(K4, K31) ≥ 554
+Graph6 SHA-256  b13b469e2ef1efdac1eb00ba30411ca872a835606e8a0ba0b33af388da4f763c
+Core and tail projection
+Archived exact check (excerpt)
+
+n=553 part 0/1: no K4 in the graph, no K554 in the complement
+Tail independent subsets incl empty 31565 max 8
+PASS K4_K31_n553.g6 554 b13b469e2ef1efdac1eb00ba30411ca872a835606e8a0ba0b33af388da4f763c

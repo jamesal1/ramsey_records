@@ -1,0 +1,10 @@
+K10_K23_n3286    R(K10, K23) ≥ 3287
+Graph6 SHA-256  c5ee72212922ff0cec096a6b29d572eb6c936de070ec663c2a83030ae7de9e3e
+Double lift and projection
+Archived exact check (excerpt)
+
+PASS compressed 23 points 136 H edges 411 free blocks 12
+PASS K10_K23_n3286.g6 c5ee72212922ff0cec096a6b29d572eb6c936de070ec663c2a83030ae7de9e3e
+PASS empty base weighted cap 4
+PASS single states 76395 solutions 0
+PASS double states 8624221 solutions 0

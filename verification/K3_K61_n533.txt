@@ -1,0 +1,9 @@
+K3_K61_n533    R(K3, K61) ≥ 534
+Graph6 SHA-256  4c78ef1d530c580ffe808a1e035795c9d5b24b5f5e2f86b49bae417de7aabf62
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 35 contact types 10 union pairs 378
+PASS 533 K3 K61 4c78ef1d530c580ffe808a1e035795c9d5b24b5f5e2f86b49bae417de7aabf62

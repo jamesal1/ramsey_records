@@ -1,0 +1,6 @@
+K5_K15_n312    R(K5, K15) ≥ 313
+Graph6 SHA-256  0ae55a368414c398e23b3393c9e4a5ec320f82c76a7f12f481407dfe9cddc214
+Free directions and K5 search
+Construction replay
+
+PASS R(5,15) >= 313: 52 base points, 52 full, 0 pairs; stored graph matches True; base check exit 0; alpha(pairs) 0 <= 8; K5 check exit 0

@@ -1,0 +1,6 @@
+K5_K24_n720    R(K5, K24) ≥ 721
+Graph6 SHA-256  7cb7dbda0c47d8482dcbf0e47d0a0eb57131c8b5e5d5ee87433781e42f563945
+Ordered six-label lift
+Construction replay
+
+PASS 720 K5 K24 7cb7dbda0c47d8482dcbf0e47d0a0eb57131c8b5e5d5ee87433781e42f563945

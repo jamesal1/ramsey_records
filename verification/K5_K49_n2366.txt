@@ -1,0 +1,7 @@
+K5_K49_n2366    R(K5, K49) ≥ 2367
+Graph6 SHA-256  82667366729a8dd46b80820fdc1460263433e3380bdf898944b37cef7f4ad224
+Matched copies and donor
+Archived exact check (excerpt)
+
+PASS R(5,19) >= 487: 81 base points, 81 full, 0 pairs; directions consistent True; base check exit 0; alpha(pairs) 0 <= 12; K5 check exit 0
+PASS K5_K49_n2366.g6 ordinary 36 extras 12 distinct 12 core edges 0 bound 2367 sha256 82667366729a8dd46b80820fdc1460263433e3380bdf898944b37cef7f4ad224

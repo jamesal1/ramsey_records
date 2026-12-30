@@ -1,0 +1,9 @@
+K4e_K66_n573    R(K4-e, K66) ≥ 574
+Graph6 SHA-256  f581142f016e551f79f11bb598c50463f5154ad36afc5c00f525c2b275672c43
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 72 contact types 3 union pairs 8
+PASS 573 J4 K66 f581142f016e551f79f11bb598c50463f5154ad36afc5c00f525c2b275672c43

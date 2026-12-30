@@ -1,0 +1,9 @@
+K3_K59_n523    R(K3, K59) ≥ 524
+Graph6 SHA-256  ede7d10a87528c27de62658fa45471bd1ff0372e62f2218241d0dd49ecd068f5
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 25 contact types 10 union pairs 156
+PASS 523 K3 K59 ede7d10a87528c27de62658fa45471bd1ff0372e62f2218241d0dd49ecd068f5

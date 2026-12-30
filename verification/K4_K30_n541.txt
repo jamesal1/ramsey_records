@@ -1,0 +1,8 @@
+K4_K30_n541    R(K4, K30) ≥ 542
+Graph6 SHA-256  5bdb5086d3d190e10dba2d9764580b62ea71f8d528deeece695b6502cf2ab68f
+Core and tail projection
+Archived exact check (excerpt)
+
+n=541 part 0/1: no K4 in the graph, no K542 in the complement
+Tail independent subsets incl empty 3356 max 6
+PASS K4_K30_n541.g6 542 5bdb5086d3d190e10dba2d9764580b62ea71f8d528deeece695b6502cf2ab68f

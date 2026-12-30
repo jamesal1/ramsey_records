@@ -1,0 +1,8 @@
+K9e_K10e_n384    R(K9-e, K10-e) ≥ 385
+Graph6 SHA-256  a1912ac4b1953026f078b3bd9e092d4801f3bd870539e41f65c1412742112974
+Pair links in both colours
+Archived exact check (excerpt)
+
+6 384 203
+no J 9 links 127 102 140
+no J 10 links 127 78 116

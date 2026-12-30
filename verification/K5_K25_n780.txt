@@ -1,0 +1,6 @@
+K5_K25_n780    R(K5, K25) ≥ 781
+Graph6 SHA-256  622b817056223b41b77e5ef507de86296fee0fc47fa037ff5ee38882f766f7a1
+Ordered six-label lift
+Construction replay
+
+PASS 780 K5 K25 622b817056223b41b77e5ef507de86296fee0fc47fa037ff5ee38882f766f7a1

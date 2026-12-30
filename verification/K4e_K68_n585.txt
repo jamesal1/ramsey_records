@@ -1,0 +1,9 @@
+K4e_K68_n585    R(K4-e, K68) ≥ 586
+Graph6 SHA-256  d1d9493990925ffbd2ca5bec8df3717d983360a050a7f781ae8c549ab617a0ed
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 84 contact types 3 union pairs 8
+PASS 585 J4 K68 d1d9493990925ffbd2ca5bec8df3717d983360a050a7f781ae8c549ab617a0ed

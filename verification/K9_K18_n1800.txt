@@ -1,0 +1,7 @@
+K9_K18_n1800    R(K9, K18) ≥ 1801
+Graph6 SHA-256  d69d26cd83af79611b5552f85adef47dfb58aea589f2434f2bbe42e62aff0884
+Ordered double lift
+Construction replay
+
+PASS 839 K9 demands and independent-set cap
+PASS 1800 K9 K18 d69d26cd83af79611b5552f85adef47dfb58aea589f2434f2bbe42e62aff0884

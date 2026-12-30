@@ -1,0 +1,6 @@
+K5_K21_n594    R(K5, K21) ≥ 595
+Graph6 SHA-256  e777ba48ef2dcd4d04143bf6f30e82cccde9155d77dbd6a329d60fc9ef79c8e1
+Ordered six-label lift
+Construction replay
+
+PASS 594 K5 K21 e777ba48ef2dcd4d04143bf6f30e82cccde9155d77dbd6a329d60fc9ef79c8e1

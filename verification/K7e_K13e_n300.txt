@@ -1,0 +1,8 @@
+K7e_K13e_n300    R(K7-e, K13-e) ≥ 301
+Graph6 SHA-256  178b41a0a1f3a96b24686becaccb2dc82da2e14c8073eb970d0cc96f71c37529
+Pair links in both colours
+Archived exact check (excerpt)
+
+points 300 degree {116} digest 178b41a0a1f3a96b
+no J 7 links 299 orders 32 72
+no J 13 links 299 orders 98 138

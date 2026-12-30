@@ -1,0 +1,9 @@
+K4e_K60_n533    R(K4-e, K60) ≥ 534
+Graph6 SHA-256  ad97e8ffbb1129296c832b29104b5039209116adcaf0599cc03eeff3480a8ba8
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 34 contact types 9 union pairs 338
+PASS 533 J4 K60 ad97e8ffbb1129296c832b29104b5039209116adcaf0599cc03eeff3480a8ba8

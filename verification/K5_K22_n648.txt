@@ -1,0 +1,6 @@
+K5_K22_n648    R(K5, K22) ≥ 649
+Graph6 SHA-256  a98239d5fed52dd6a27dea5e410f099212de7815dc56f839c90bbf626a52863b
+Ordered six-label lift
+Construction replay
+
+PASS 648 K5 K22 a98239d5fed52dd6a27dea5e410f099212de7815dc56f839c90bbf626a52863b

@@ -1,0 +1,8 @@
+K9e_K12e_n512    R(K9-e, K12-e) ≥ 513
+Graph6 SHA-256  6800ca8268d071ac21fd4f536ac64e3310dd4a6eee693339dd90ef292a3bee78
+Pair links in both colours
+Archived exact check (excerpt)
+
+8 512 273
+no J 9 links 127 138 210
+no J 12 links 127 102 174

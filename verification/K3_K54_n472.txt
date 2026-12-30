@@ -1,0 +1,9 @@
+K3_K54_n472    R(K3, K54) ≥ 473
+Graph6 SHA-256  627b9e67071f3061d722f002a68905975d1e975933fef06d63b660afec74d3da
+Block replacement
+Construction replay
+
+Parent SHA256 d3a797f94507f190cc00116c7c4735e380cce7ecc9fa7a473d4582473d97c8da
+Assuming parent independence at most 52
+Block order 10 contact types 10 union pairs 64
+PASS 472 K3 K54 627b9e67071f3061d722f002a68905975d1e975933fef06d63b660afec74d3da

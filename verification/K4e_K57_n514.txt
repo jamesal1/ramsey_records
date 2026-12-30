@@ -1,0 +1,9 @@
+K4e_K57_n514    R(K4-e, K57) ≥ 515
+Graph6 SHA-256  90caec653731034565c56ae5581a8f4973951c3df7a4476d713421d153c4cdd9
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 16 contact types 16 union pairs 64
+PASS 514 J4 K57 90caec653731034565c56ae5581a8f4973951c3df7a4476d713421d153c4cdd9

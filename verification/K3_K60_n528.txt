@@ -1,0 +1,9 @@
+K3_K60_n528    R(K3, K60) ≥ 529
+Graph6 SHA-256  3d123e16a37b759fe1dd35db636f098ef7335d3d289a2d747600d9e95fe221ea
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 30 contact types 10 union pairs 221
+PASS 528 K3 K60 3d123e16a37b759fe1dd35db636f098ef7335d3d289a2d747600d9e95fe221ea

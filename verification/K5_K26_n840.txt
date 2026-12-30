@@ -1,0 +1,6 @@
+K5_K26_n840    R(K5, K26) ≥ 841
+Graph6 SHA-256  057f83648c48bcebd8e3d021c4f269c7391ef831e400e04c59fa3f3a69c8d4c8
+Ordered six-label lift
+Construction replay
+
+PASS 840 K5 K26 057f83648c48bcebd8e3d021c4f269c7391ef831e400e04c59fa3f3a69c8d4c8

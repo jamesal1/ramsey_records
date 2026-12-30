@@ -1,0 +1,6 @@
+K5_K17_n390    R(K5, K17) ≥ 391
+Graph6 SHA-256  f5d81cff85d5b51602c23e8091dc9a4a26e442e650aca6adf5b8c0ee1adc3801
+Ordered six-label lift
+Construction replay
+
+PASS 390 K5 K17 f5d81cff85d5b51602c23e8091dc9a4a26e442e650aca6adf5b8c0ee1adc3801

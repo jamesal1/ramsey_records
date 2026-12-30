@@ -1,6 +1,6 @@
 # New lower bounds for small Ramsey numbers
 
-Explicit graphs that improve lower bounds for two-colour Ramsey numbers R(A, B), where A and B are
+Explicit graphs that improve or match lower bounds for two-colour Ramsey numbers R(A, B), where A and B are
 complete graphs K_k or complete graphs minus one edge, K_k − e. They are compared with
 Radziszowski's dynamic survey *Small Ramsey Numbers* (Electron. J. Combin. DS1.18, 24 April 2026),
 Tables I, II and IIIa, and with later results we know of.
@@ -8,10 +8,13 @@ Tables I, II and IIIa, and with later results we know of.
 A graph G on n vertices with no A in G and no B in its complement proves R(A, B) ≥ n + 1.
 
 Each record has its own page, linked from the "How it was found" column, with the search that found
-the graph, what was tried around it, the graph's structure and its checks. "Before" is the best lower
-bound known without these graphs: the survey's value, or one derived from published results where the
-survey prints none or a derivation gives more (each page gives the source). One graph can prove
-several cells; it then appears once per cell.
+the graph, its structure and its checks. “Before” gives the earlier comparison bound
+and each page names its source. The December 29 update compares against the previous
+collection, the survey and later published bounds, including the
+[Ramsey Graph Repository](https://www.ramseygraphs.org/numbers). For a tie we link
+the matching bound separately and show the earlier, smaller comparison in “Before”.
+Historical entries may use the project bound at the time of the search. Dates refer to
+project discovery, verification or cataloguing and do not establish priority.
 
 If you’re looking for a starting point for your own search, see
 [Low-choice searches for Ramsey graphs](LOW_CHOICE.md). We explain how the
@@ -31,7 +34,7 @@ check an ordered lift from a small graph.
 | **R(K3, K26) ≥ 166** | 163 | – | [`K3_K26_n165.g6`](graphs/K3_K26_n165.g6) | [Cayley graph on SmallGroup(165,1)](records/K3_K26_n165.md) | 2026-12-01 |
 | **R(K3, K27) ≥ 177** | 172 | – | [`K3_K27_n176.g6`](graphs/K3_K27_n176.g6) | [Cayley graph on SmallGroup(176,11)](records/K3_K27_n176.md) | 2026-12-02 |
 | **R(K3, K30) ≥ 201** | 199 | – | [`K3_K30_n200.g6`](graphs/K3_K30_n200.g6) | [Cayley graph on SmallGroup(200,11)](records/K3_K30_n200.md) | 2026-12-01 |
-| **R(K3, K31) ≥ 211** | 210 | – | [`K3_K31_n210.g6`](graphs/K3_K31_n210.g6) | [Cayley graph on SmallGroup(210,2)](records/K3_K31_n210.md) | 2026-12-01 |
+| **R(K3, K31) ≥ 213** (checked once) | 211 | – | [`K3_K31_n212.g6`](graphs/K3_K31_n212.g6) | [Bicirculant with an order-four swap](records/K3_K31_n212.md) | 2026-12-28 |
 | **R(K3, K32) ≥ 221** | 219 | – | [`K3_K32_n220.g6`](graphs/K3_K32_n220.g6) | [Cayley graph on SmallGroup(220,1)](records/K3_K32_n220.md) | 2026-12-01 |
 | **R(K3, K34) ≥ 245** | 244 | – | [`K3_K34_n244.g6`](graphs/K3_K34_n244.g6) | [Cayley graph on SmallGroup(244,3)](records/K3_K34_n244.md) | 2026-12-16 |
 | **R(K3, K35) ≥ 254** | 253 | – | [`K3_K35_n253.g6`](graphs/K3_K35_n253.g6) | [Cayley graph on SmallGroup(253,1)](records/K3_K35_n253.md) | 2026-12-16 |
@@ -49,16 +52,20 @@ check an ordered lift from a small graph.
 | **R(K3, K47) ≥ 401** | 385 | – | [`K3_K47_n400.g6`](graphs/K3_K47_n400.g6) | [Cayley graph on (C₁₀ × C₅) ⋊ C₈](records/K3_K47_n400.md) | 2026-12-17 |
 | **R(K3, K48) ≥ 409** | 391 | – | [`K3_K48_n408.g6`](graphs/K3_K48_n408.g6) | [Cayley graph on A₄ × C₃₄](records/K3_K48_n408.md) | 2026-12-17 |
 | **R(K3, K49) ≥ 433** | 411 | – | [`K3_K49_n432.g6`](graphs/K3_K49_n432.g6) | [Cayley graph on (V₄ × C₁₈) ⋊ C₆](records/K3_K49_n432.md) | 2026-12-17 |
+| **R(K3, K50) ≥ 441** (checked once) | 436 | – | [`K3_K50_n440.g6`](graphs/K3_K50_n440.g6) | [Four layers on Z/11 × Z/5 × Z/8](records/K3_K50_n440.md) | 2026-12-29 |
+| **R(K3, K50) ≥ 441** (second witness) (checked once) | 436 | – | [`K3_K50_n440_b.g6`](graphs/K3_K50_n440_b.g6) | [Four layers on Z/22 × Z/5 × Z/4](records/K3_K50_n440_b.md) | 2026-12-29 |
 | **R(K3, K51) ≥ 445** (checked once) | 418 | – | [`K3_K51_n444.g6`](graphs/K3_K51_n444.g6) | [Cayley graph on A₄ × C37](records/K3_K51_n444.md) | 2026-12-22 |
 | **R(K3, K52) ≥ 457** (checked once) | 422 | – | [`K3_K52_n456.g6`](graphs/K3_K52_n456.g6) | [Cayley graph on A₄ × C38](records/K3_K52_n456.md) | 2026-12-22 |
 | **R(K3, K53) ≥ 469** (checked once) | 428 | – | [`K3_K53_n468.g6`](graphs/K3_K53_n468.g6) | [Cayley graph on A₄ × C39](records/K3_K53_n468.md) | 2026-12-22 |
+| **R(K3, K54) ≥ 473** (checked once) | 472 | – | [`K3_K54_n472.g6`](graphs/K3_K54_n472.g6) | [Independent contact sets](records/K3_K54_n472.md) | 2026-12-27 |
 | **R(K3, K55) ≥ 505** (checked once) | 439 | – | [`K3_K55_n504.g6`](graphs/K3_K55_n504.g6) | [Cayley graph on A₄ × C42](records/K3_K55_n504.md) | 2026-12-23 |
-| **R(K4, K11) ≥ 103** | 102 | 170 [AnM2/AnM3] | [`K4_K11_n102.g6`](graphs/K4_K11_n102.g6) | [Tabu search, AlphaEvolve R(4,13) method](records/K4_K11_n102.md) | 2026-12-10 |
-| **R(K4, K14) ≥ 152** | 148 | 307 [AnM2/AnM3] | [`K4_K14_n151.g6`](graphs/K4_K14_n151.g6) | [Simulated annealing](records/K4_K14_n151.md) | 2026-12-12 |
-| **R(K4, K15) ≥ 165** | 163 | 364 [AnM2/AnM3] | [`K4_K15_n164.g6`](graphs/K4_K15_n164.g6) | [Tabu search, adapted from AlphaEvolve](records/K4_K15_n164.md) | 2026-12-13 |
-| **R(K4, K18) ≥ 215** | 211 | – | [`K4_K18_n214.g6`](graphs/K4_K18_n214.g6) | [Tabu search](records/K4_K18_n214.md) | 2026-12-12 |
-| **R(K4, K19) ≥ 253** | 219 | – | [`K4_K19_n252.g6`](graphs/K4_K19_n252.g6) | [Circulant on Z252 (multiplier orbits)](records/K4_K19_n252.md) | 2026-12-02 |
-| **R(K4, K24) ≥ 371** | 324 | – | [`K4_K24_n370.g6`](graphs/K4_K24_n370.g6) | [Vertex and edge repair on the quartic graph](records/K4_K24_n370.md) | 2026-12-22 |
+| **R(K3, K56) ≥ 509** (checked once) | 508 | – | [`K3_K56_n508.g6`](graphs/K3_K56_n508.g6) | [Independent contact sets](records/K3_K56_n508.md) | 2026-12-27 |
+| **R(K3, K57) ≥ 514** (checked once) | 512 | – | [`K3_K57_n513.g6`](graphs/K3_K57_n513.g6) | [Neighbourhood types](records/K3_K57_n513.md) | 2026-12-27 |
+| **R(K3, K58) ≥ 519** (checked once) | 516 | – | [`K3_K58_n518.g6`](graphs/K3_K58_n518.g6) | [Neighbourhood types](records/K3_K58_n518.md) | 2026-12-27 |
+| **R(K3, K59) ≥ 524** (checked once) | 522 | – | [`K3_K59_n523.g6`](graphs/K3_K59_n523.g6) | [Neighbourhood types](records/K3_K59_n523.md) | 2026-12-27 |
+| **R(K3, K60) ≥ 529** (checked once) | 527 | – | [`K3_K60_n528.g6`](graphs/K3_K60_n528.g6) | [Neighbourhood types](records/K3_K60_n528.md) | 2026-12-27 |
+| **R(K3, K61) ≥ 534** (checked once) | 533 | – | [`K3_K61_n533.g6`](graphs/K3_K61_n533.g6) | [Neighbourhood types](records/K3_K61_n533.md) | 2026-12-27 |
+| **R(K3, K62) ≥ 540** (checked once) | 539 | – | [`K3_K62_n539.g6`](graphs/K3_K62_n539.g6) | [Neighbourhood types](records/K3_K62_n539.md) | 2026-12-27 |
 | **R(K4, K32) ≥ 572** (checked once) | 551 | – | [`K4_K32_n571.g6`](graphs/K4_K32_n571.g6) | [Fifth powers modulo 571](records/K4_K32_n571.md) | 2026-12-21 |
 | **R(K4, K33) ≥ 602** (checked once) | 565 | – | [`K4_K33_n601.g6`](graphs/K4_K33_n601.g6) | [Fifth powers modulo 601](records/K4_K33_n601.md) | 2026-12-21 |
 | **R(K4, K34) ≥ 632** (checked once) | 576 | – | [`K4_K34_n631.g6`](graphs/K4_K34_n631.g6) | [Fifth powers modulo 631](records/K4_K34_n631.md) | 2026-12-21 |
@@ -66,43 +73,36 @@ check an ordered lift from a small graph.
 | **R(K4, K40) ≥ 942** (checked once) | 671 | – | [`K4_K40_n941.g6`](graphs/K4_K40_n941.g6) | [Fifth powers modulo 941](records/K4_K40_n941.md) | 2026-12-22 |
 | **R(K5, K12) ≥ 225** | 203 | 672 [AnM3/AnM4] | [`K5_K12_n224.g6`](graphs/K5_K12_n224.g6) | [Cayley graph on Z16 × Z2 × Z7 (multiplier orbits)](records/K5_K12_n224.md) | 2026-11-24 |
 | **R(K5, K13) ≥ 241** (checked once) | 233 | 860 [AnM3/AnM4] | [`K5_K13_n240.g6`](graphs/K5_K13_n240.g6) | [Projective cubes over F79](records/K5_K13_n240.md) | 2026-12-22 |
-| **R(K5, K14) ≥ 271** (checked once) | 267 | 1081 [AnM3/AnM4] | [`K5_K14_n270.g6`](graphs/K5_K14_n270.g6) | [One ordered lift on 45 points](records/K5_K14_n270.md) | 2026-12-21 |
-| **R(K5, K16) ≥ 337** (checked once) | 323 | – | [`K5_K16_n336.g6`](graphs/K5_K16_n336.g6) | [One ordered lift on 56 points](records/K5_K16_n336.md) | 2026-12-21 |
-| **R(K5, K18) ≥ 421** (checked once) | 396 | – | [`K5_K18_n420.g6`](graphs/K5_K18_n420.g6) | [One ordered lift on 70 points](records/K5_K18_n420.md) | 2026-12-21 |
-| **R(K5, K19) ≥ 469** (checked once) | 411 | – | [`K5_K19_n468.g6`](graphs/K5_K19_n468.g6) | [One ordered lift on 78 points](records/K5_K19_n468.md) | 2026-12-21 |
-| **R(K5, K20) ≥ 505** (checked once) | 461 | – | [`K5_K20_n504.g6`](graphs/K5_K20_n504.g6) | [One ordered lift on 84 points](records/K5_K20_n504.md) | 2026-12-21 |
-| **R(K5, K21) ≥ 565** (checked once) | 501 | – | [`K5_K21_n564.g6`](graphs/K5_K21_n564.g6) | [One ordered lift on 94 points](records/K5_K21_n564.md) | 2026-12-21 |
-| **R(K5, K22) ≥ 601** (checked once) | 541 | – | [`K5_K22_n600.g6`](graphs/K5_K22_n600.g6) | [One ordered lift on 100 points](records/K5_K22_n600.md) | 2026-12-21 |
-| **R(K5, K23) ≥ 637** (checked once) | 551 | – | [`K5_K23_n636.g6`](graphs/K5_K23_n636.g6) | [One ordered lift on 106 points](records/K5_K23_n636.md) | 2026-12-21 |
-| **R(K5, K24) ≥ 685** (checked once) | 606 | – | [`K5_K24_n684.g6`](graphs/K5_K24_n684.g6) | [One ordered lift on 114 points](records/K5_K24_n684.md) | 2026-12-21 |
-| **R(K5, K25) ≥ 727** (checked once) | 651 | – | [`K5_K25_n726.g6`](graphs/K5_K25_n726.g6) | [One ordered lift on 121 points](records/K5_K25_n726.md) | 2026-12-21 |
-| **R(K5, K26) ≥ 757** (checked once) | 701 | – | [`K5_K26_n756.g6`](graphs/K5_K26_n756.g6) | [One ordered lift on 126 points](records/K5_K26_n756.md) | 2026-12-21 |
+| **R(K5, K14) ≥ 277** (checked once) (matches [Will Mitchell](https://www.ramseygraphs.org/graph/5-14-276-1)) | 271 | 1081 [AnM3/AnM4] | [`K5_K14_n276.g6`](graphs/K5_K14_n276.g6) | [Ordered six-label lift](records/K5_K14_n276.md) | 2026-12-23 |
+| **R(K5, K15) ≥ 313** (checked once) (matches [Will Mitchell](https://www.ramseygraphs.org/graph/5-15-312-1)) | 301 | 1341 [AnM3/AnM4] | [`K5_K15_n312.g6`](graphs/K5_K15_n312.g6) | [Six labels with free directions](records/K5_K15_n312.md) | 2026-12-24 |
+| **R(K5, K16) ≥ 361** (checked once) (matches [Will Mitchell](https://www.ramseygraphs.org/graph/5-16-360-1)) | 337 | – | [`K5_K16_n360.g6`](graphs/K5_K16_n360.g6) | [Ordered six-label lift](records/K5_K16_n360.md) | 2026-12-24 |
+| **R(K5, K17) ≥ 391** (checked once) (matches [Poojan Vachharajani](https://www.ramseygraphs.org/graph/5-17-390-1)) | 388 | – | [`K5_K17_n390.g6`](graphs/K5_K17_n390.g6) | [Ordered six-label lift](records/K5_K17_n390.md) | 2026-12-24 |
+| **R(K5, K18) ≥ 439** (checked once) (matches [Poojan Vachharajani](https://www.ramseygraphs.org/graph/5-18-438-1)) | 433 | – | [`K5_K18_n438.g6`](graphs/K5_K18_n438.g6) | [Ordered six-label lift](records/K5_K18_n438.md) | 2026-12-24 |
+| **R(K5, K19) ≥ 487** (checked once) (matches [Will Mitchell](https://www.ramseygraphs.org/graph/5-19-486-1)) | 481 | – | [`K5_K19_n486.g6`](graphs/K5_K19_n486.g6) | [Ordered six-label lift](records/K5_K19_n486.md) | 2026-12-24 |
+| **R(K5, K20) ≥ 541** (checked once) | 523 | – | [`K5_K20_n540.g6`](graphs/K5_K20_n540.g6) | [Ordered six-label lift](records/K5_K20_n540.md) | 2026-12-24 |
+| **R(K5, K21) ≥ 595** (checked once) | 589 | – | [`K5_K21_n594.g6`](graphs/K5_K21_n594.g6) | [Ordered six-label lift](records/K5_K21_n594.md) | 2026-12-24 |
+| **R(K5, K22) ≥ 649** (checked once) (matches [Will Mitchell](https://www.ramseygraphs.org/graph/5-22-648-1)) | 631 | – | [`K5_K22_n648.g6`](graphs/K5_K22_n648.g6) | [Ordered six-label lift](records/K5_K22_n648.md) | 2026-12-24 |
+| **R(K5, K23) ≥ 685** (checked once) | 661 | – | [`K5_K23_n684.g6`](graphs/K5_K23_n684.g6) | [Ordered six-label lift](records/K5_K23_n684.md) | 2026-12-24 |
+| **R(K5, K24) ≥ 721** (checked once) | 685 | – | [`K5_K24_n720.g6`](graphs/K5_K24_n720.g6) | [Ordered six-label lift](records/K5_K24_n720.md) | 2026-12-24 |
+| **R(K5, K25) ≥ 781** (checked once) | 727 | – | [`K5_K25_n780.g6`](graphs/K5_K25_n780.g6) | [Ordered six-label lift](records/K5_K25_n780.md) | 2026-12-24 |
+| **R(K5, K26) ≥ 841** (checked once) | 757 | – | [`K5_K26_n840.g6`](graphs/K5_K26_n840.g6) | [Ordered six-label lift](records/K5_K26_n840.md) | 2026-12-24 |
 | **R(K5, K27) ≥ 919** (checked once) | 751 | – | [`K5_K27_n918.g6`](graphs/K5_K27_n918.g6) | [Layer attachment over F457](records/K5_K27_n918.md) | 2026-12-22 |
 | **R(K5, K28) ≥ 937** (checked once) | 796 | – | [`K5_K28_n936.g6`](graphs/K5_K28_n936.g6) | [Projective fourth powers over F233](records/K5_K28_n936.md) | 2026-12-20 |
 | **R(K5, K29) ≥ 1129** (checked once) | 826 | – | [`K5_K29_n1128.g6`](graphs/K5_K29_n1128.g6) | [Projective fourth powers over F281](records/K5_K29_n1128.md) | 2026-12-20 |
 | **R(K5, K30) ≥ 1375** (checked once) | 881 | – | [`K5_K30_n1374.g6`](graphs/K5_K30_n1374.g6) | [Layer attachment over F457](records/K5_K30_n1374.md) | 2026-12-22 |
 | **R(K5, K31) ≥ 1833** (checked once) | 901 | – | [`K5_K31_n1832.g6`](graphs/K5_K31_n1832.g6) | [Projective fourth powers over F457](records/K5_K31_n1832.md) | 2026-12-21 |
 | **R(K6, K18) ≥ 772** (checked once) | 614 | – | [`K6_K18_n771.g6`](graphs/K6_K18_n771.g6) | [Projective cubes over F256](records/K6_K18_n771.md) | 2026-12-22 |
-| **R(K7, K14) ≥ 557** | 553 | 9260 [AnM2/AnM3] | [`K7_K14_n556.g6`](graphs/K7_K14_n556.g6) | [Tabu repair of a four-copy construction](records/K7_K14_n556.md) | 2026-12-13 |
-| **R(K7, K20) ≥ 1033** (checked once) | 961 | – | [`K7_K20_n1032.g6`](graphs/K7_K20_n1032.g6) | [Hermitian cubic graph over F49](records/K7_K20_n1032.md) | 2026-12-22 |
-| **R(K7, K22) ≥ 1501** (checked once) | 1226 | – | [`K7_K22_n1500.g6`](graphs/K7_K22_n1500.g6) | [Projective cubes over F499](records/K7_K22_n1500.md) | 2026-12-22 |
-| **R(K7, K24) ≥ 1763** (checked once) | 1273 | – | [`K7_K24_n1762.g6`](graphs/K7_K24_n1762.g6) | [Layer attachment over F877](records/K7_K24_n1762.md) | 2026-12-22 |
 | **R(K7, K25) ≥ 2635** (checked once) | 1385 | – | [`K7_K25_n2634.g6`](graphs/K7_K25_n2634.g6) | [Projective cubes over F877](records/K7_K25_n2634.md) | 2026-12-22 |
-| **R(K8, K23) ≥ 1778** (checked once) | 1677 | – | [`K8_K23_n1777.g6`](graphs/K8_K23_n1777.g6) | [Cubic residues modulo 1777](records/K8_K23_n1777.md) | 2026-12-18 |
+| **R(K8, K10) ≥ 349** (checked once) | 345 | 4402 [AnM3] | [`K8_K10_n348.g6`](graphs/K8_K10_n348.g6) | [Seven and eight labels](records/K8_K10_n348.md) | 2026-12-25 |
+| **R(K8, K19) ≥ 1453** (checked once) | 1429 | – | [`K8_K19_n1452.g6`](graphs/K8_K19_n1452.g6) | [Seven and eight labels](records/K8_K19_n1452.md) | 2026-12-25 |
 | **R(K8, K25) ≥ 2720** (checked once) | 2449 | – | [`K8_K25_n2719.g6`](graphs/K8_K25_n2719.g6) | [Cubic residues modulo 2719](records/K8_K25_n2719.md) | 2026-12-19 |
-| **R(K9, K15) ≥ 1153** (checked once) | 1125 | – | [`K9_K15_n1152.g6`](graphs/K9_K15_n1152.g6) | [Two ordered lifts on 32 points](records/K9_K15_n1152.md) | 2026-12-21 |
-| **R(K9, K16) ≥ 1369** (checked once) | 1165 | – | [`K9_K16_n1368.g6`](graphs/K9_K16_n1368.g6) | [Two ordered lifts on 38 points](records/K9_K16_n1368.md) | 2026-12-21 |
 | **R(K9, K17) ≥ 1621** (checked once) | 1411 | – | [`K9_K17_n1620.g6`](graphs/K9_K17_n1620.g6) | [Two ordered lifts on 45 points](records/K9_K17_n1620.md) | 2026-12-21 |
-| **R(K9, K18) ≥ 1729** (checked once) | 1549 | – | [`K9_K18_n1728.g6`](graphs/K9_K18_n1728.g6) | [Two ordered lifts on 48 points](records/K9_K18_n1728.md) | 2026-12-21 |
-| **R(K9, K19) ≥ 1945** (checked once) | 1581 | – | [`K9_K19_n1944.g6`](graphs/K9_K19_n1944.g6) | [Two ordered lifts on 54 points](records/K9_K19_n1944.md) | 2026-12-21 |
-| **R(K9, K20) ≥ 2197** (checked once) | 1641 | – | [`K9_K20_n2196.g6`](graphs/K9_K20_n2196.g6) | [Two ordered lifts on 61 points](records/K9_K20_n2196.md) | 2026-12-21 |
-| **R(K9, K21) ≥ 2449** (checked once) | 1841 | – | [`K9_K21_n2448.g6`](graphs/K9_K21_n2448.g6) | [Two ordered lifts on 68 points](records/K9_K21_n2448.md) | 2026-12-21 |
-| **R(K9, K22) ≥ 2809** (checked once) | 2001 | – | [`K9_K22_n2808.g6`](graphs/K9_K22_n2808.g6) | [Two ordered lifts on 78 points](records/K9_K22_n2808.md) | 2026-12-21 |
-| **R(K9, K23) ≥ 2881** (checked once) | 2161 | – | [`K9_K23_n2880.g6`](graphs/K9_K23_n2880.g6) | [Two ordered lifts on 80 points](records/K9_K23_n2880.md) | 2026-12-21 |
-| **R(K9, K24) ≥ 3133** (checked once) | 2201 | – | [`K9_K24_n3132.g6`](graphs/K9_K24_n3132.g6) | [Two ordered lifts on 87 points](records/K9_K24_n3132.md) | 2026-12-21 |
-| **R(K9, K25) ≥ 3313** (checked once) | 3265 | – | [`K9_K25_n3312.g6`](graphs/K9_K25_n3312.g6) | [Two ordered lifts on 92 points](records/K9_K25_n3312.md) | 2026-12-21 |
-| **R(K10, K23) ≥ 3025** (checked once) | 2913 | – | [`K10_K23_n3024.g6`](graphs/K10_K23_n3024.g6) | [Two ordered lifts on 84 points](records/K10_K23_n3024.md) | 2026-12-21 |
-| **R(K10, K24) ≥ 3385** (checked once) | 2937 | – | [`K10_K24_n3384.g6`](graphs/K10_K24_n3384.g6) | [Two ordered lifts on 94 points](records/K10_K24_n3384.md) | 2026-12-21 |
+| **R(K9, K18) ≥ 1801** (checked once) (matches [Poojan Vachharajani](https://www.ramseygraphs.org/graph/9-18-1800-1)) | 1729 | – | [`K9_K18_n1800.g6`](graphs/K9_K18_n1800.g6) | [Two ordered six-label lifts](records/K9_K18_n1800.md) | 2026-12-26 |
+| **R(K9, K21) ≥ 2593** (checked once) | 2521 | – | [`K9_K21_n2592.g6`](graphs/K9_K21_n2592.g6) | [Two ordered six-label lifts](records/K9_K21_n2592.md) | 2026-12-26 |
+| **R(K9, K22) ≥ 2845** (checked once) | 2809 | – | [`K9_K22_n2844.g6`](graphs/K9_K22_n2844.g6) | [Two ordered six-label lifts](records/K9_K22_n2844.md) | 2026-12-26 |
+| **R(K9, K23) ≥ 3061** (checked once) | 2917 | – | [`K9_K23_n3060.g6`](graphs/K9_K23_n3060.g6) | [Two ordered six-label lifts](records/K9_K23_n3060.md) | 2026-12-26 |
+| **R(K9, K24) ≥ 3349** (checked once) | 3133 | – | [`K9_K24_n3348.g6`](graphs/K9_K24_n3348.g6) | [Two ordered six-label lifts](records/K9_K24_n3348.md) | 2026-12-26 |
+| **R(K9, K25) ≥ 3565** (checked once) | 3529 | – | [`K9_K25_n3564.g6`](graphs/K9_K25_n3564.g6) | [Two ordered six-label lifts](records/K9_K25_n3564.md) | 2026-12-26 |
 
 ## Records involving K − e
 
@@ -152,12 +152,19 @@ check an ordered lift from a small graph.
 | **R(K4-e, K43) ≥ 365** (checked once) | 340 | – | [`K4e_K43_n364.g6`](graphs/K4e_K43_n364.g6) | [Extension with a diamond-free attachment](records/K4e_K43_n364.md) | 2026-12-21 |
 | **R(K4-e, K44) ≥ 373** (checked once) | 348 | – | [`K4e_K44_n372.g6`](graphs/K4e_K44_n372.g6) | [Extension with a diamond-free attachment](records/K4e_K44_n372.md) | 2026-12-21 |
 | **R(K4-e, K45) ≥ 377** (checked once) | 364 | – | [`K4e_K45_n376.g6`](graphs/K4e_K45_n376.g6) | [Extension with a diamond-free attachment](records/K4e_K45_n376.md) | 2026-12-21 |
+| **R(K4-e, K57) ≥ 515** (checked once) | 513 | – | [`K4e_K57_n514.g6`](graphs/K4e_K57_n514.g6) | [Independent contact sets](records/K4e_K57_n514.md) | 2026-12-27 |
+| **R(K4-e, K58) ≥ 521** (checked once) | 517 | – | [`K4e_K58_n520.g6`](graphs/K4e_K58_n520.g6) | [Neighbourhood types](records/K4e_K58_n520.md) | 2026-12-28 |
+| **R(K4-e, K59) ≥ 527** (checked once) | 523 | – | [`K4e_K59_n526.g6`](graphs/K4e_K59_n526.g6) | [Neighbourhood types](records/K4e_K59_n526.md) | 2026-12-28 |
+| **R(K4-e, K60) ≥ 534** (checked once) | 528 | – | [`K4e_K60_n533.g6`](graphs/K4e_K60_n533.g6) | [Neighbourhood types](records/K4e_K60_n533.md) | 2026-12-28 |
+| **R(K4-e, K61) ≥ 540** (checked once) | 534 | – | [`K4e_K61_n539.g6`](graphs/K4e_K61_n539.g6) | [Neighbourhood types](records/K4e_K61_n539.md) | 2026-12-28 |
+| **R(K4-e, K62) ≥ 546** (checked once) | 540 | – | [`K4e_K62_n545.g6`](graphs/K4e_K62_n545.g6) | [Neighbourhood types](records/K4e_K62_n545.md) | 2026-12-28 |
+| **R(K4-e, K63) ≥ 552** (checked once) | 549 | – | [`K4e_K63_n551.g6`](graphs/K4e_K63_n551.g6) | [Independent contact sets](records/K4e_K63_n551.md) | 2026-12-27 |
+| **R(K4-e, K64) ≥ 560** (checked once) | 554 | – | [`K4e_K64_n559.g6`](graphs/K4e_K64_n559.g6) | [Independent contact sets](records/K4e_K64_n559.md) | 2026-12-27 |
+| **R(K4-e, K65) ≥ 568** (checked once) | 562 | – | [`K4e_K65_n567.g6`](graphs/K4e_K65_n567.g6) | [Independent contact sets](records/K4e_K65_n567.md) | 2026-12-27 |
+| **R(K4-e, K66) ≥ 574** (checked once) | 569 | – | [`K4e_K66_n573.g6`](graphs/K4e_K66_n573.g6) | [Independent contact sets](records/K4e_K66_n573.md) | 2026-12-27 |
+| **R(K4-e, K67) ≥ 580** (checked once) | 578 | – | [`K4e_K67_n579.g6`](graphs/K4e_K67_n579.g6) | [Independent contact sets](records/K4e_K67_n579.md) | 2026-12-27 |
+| **R(K4-e, K68) ≥ 586** (checked once) | 585 | – | [`K4e_K68_n585.g6`](graphs/K4e_K68_n585.g6) | [Independent contact sets](records/K4e_K68_n585.md) | 2026-12-27 |
 | **R(K4, K13-e) ≥ 132** | 129 | – | [`K4_K13e_n131.g6`](graphs/K4_K13e_n131.g6) | [Tabu search (AlphaEvolve's R(4,13) method)](records/K4_K13e_n131.md) | 2026-12-05 |
-| **R(K4, K14-e) ≥ 141** | 139 | – | [`K4_K14e_n140.g6`](graphs/K4_K14e_n140.g6) | [Vertex ladder (AlphaEvolve's R(4,15) method)](records/K4_K14e_n140.md) | 2026-12-05 |
-| **R(K4, K17-e) ≥ 200** | 174 | – | [`K4_K17e_n199.g6`](graphs/K4_K17e_n199.g6) | [Circulant on Z199 (multiplier orbits)](records/K4_K17e_n199.md) | 2026-11-26 |
-| **R(K4, K18-e) ≥ 203** | 200 | – | [`K4_K18e_n202.g6`](graphs/K4_K18e_n202.g6) | [Z199 circulant plus three clones of a triangle](records/K4_K18e_n202.md) | 2026-12-05 |
-| **R(K4, K19-e) ≥ 217** | 211 | – | [`K4_K19e_n216.g6`](graphs/K4_K19e_n216.g6) | [Cayley graph on SmallGroup(216,46)](records/K4_K19e_n216.md) | 2026-12-02 |
-| **R(K4, K22-e) ≥ 282** | 257 | – | [`K4_K22e_n281.g6`](graphs/K4_K22e_n281.g6) | [Quartic-residue graph on Z281 (known graph, new cell)](records/K4_K22e_n281.md) | 2026-12-02 |
 | **R(K4, K25-e) ≥ 458** | 324 | – | [`K4_K25e_n457.g6`](graphs/K4_K25e_n457.g6) | [Lindsay–Cain quartic-residue graph on Z457 (known graph, new cell)](records/K4_K25e_n457.md) | 2026-12-02 |
 | **R(K5-e, K8-e) ≥ 68** | 66 | 91 [BZ3] | [`K5e_K8e_n67.g6`](graphs/K5e_K8e_n67.g6) | [SAT ladder from the 66-vertex record](records/K5e_K8e_n67.md) | 2026-11-20 |
 | **R(K5-e, K8) ≥ 73** | 69 | 117 [BZ3] | [`K5e_K8_n72.g6`](graphs/K5e_K8_n72.g6) | [SAT ladder from the 71-vertex record](records/K5e_K8_n72.md) | 2026-11-20 |
@@ -172,19 +179,6 @@ check an ordered lift from a small graph.
 | **R(K5-e, K13) ≥ 161** | 139 | – | [`K5e_K13_n160.g6`](graphs/K5e_K13_n160.g6) | [Cayley graph on SmallGroup(160,86)](records/K5e_K13_n160.md) | 2026-11-25 |
 | **R(K5-e, K14) ≥ 169** | 148 | – | [`K5e_K14_n168.g6`](graphs/K5e_K14_n168.g6) | [2-block voltage lift over SmallGroup(84,12)](records/K5e_K14_n168.md) | 2026-11-27 |
 | **R(K5-e, K15-e) ≥ 171** | 148 | – | [`K5e_K15e_n170.g6`](graphs/K5e_K15e_n170.g6) | [Circulant on Z170 (multiplier orbits)](records/K5e_K15e_n170.md) | 2026-11-27 |
-| **R(K5-e, K15) ≥ 177** | 163 | – | [`K5e_K15_n176.g6`](graphs/K5e_K15_n176.g6) | [Cayley graph on SmallGroup(176,20)](records/K5e_K15_n176.md) | 2026-11-25 |
-| **R(K5-e, K16) ≥ 193** | 174 | – | [`K5e_K16_n192.g6`](graphs/K5e_K16_n192.g6) | [Cayley graph on SmallGroup(192,1505)](records/K5e_K16_n192.md) | 2026-11-26 |
-| **R(K5-e, K17-e) ≥ 209** | 174 | – | [`K5e_K17e_n208.g6`](graphs/K5e_K17e_n208.g6) | [Cayley graph on SmallGroup(208,47)](records/K5e_K17e_n208.md) | 2026-11-28 |
-| **R(K5-e, K17) ≥ 217** | 200 | – | [`K5e_K17_n216.g6`](graphs/K5e_K17_n216.g6) | [Cayley graph on SmallGroup(216,79)](records/K5e_K17_n216.md) | 2026-12-02 |
-| **R(K5-e, K18) ≥ 229** | 211 | – | [`K5e_K18_n228.g6`](graphs/K5e_K18_n228.g6) | [Cayley graph on Z4 × Z3 × Z19 (multiplier orbits)](records/K5e_K18_n228.md) | 2026-12-02 |
-| **R(K5-e, K19-e) ≥ 241** | 211 | – | [`K5e_K19e_n240.g6`](graphs/K5e_K19e_n240.g6) | [Two-block voltage lift over SmallGroup(120,15)](records/K5e_K19e_n240.md) | 2026-12-05 |
-| **R(K5-e, K19) ≥ 257** | 219 | – | [`K5e_K19_n256.g6`](graphs/K5e_K19_n256.g6) | [Cayley graph on SmallGroup(256,26644)](records/K5e_K19_n256.md) | 2026-12-02 |
-| **R(K5-e, K20) ≥ 262** | 252 | – | [`K5e_K20_n261.g6`](graphs/K5e_K20_n261.g6) | [Circulant on Z261 (multiplier orbits)](records/K5e_K20_n261.md) | 2026-12-03 |
-| **R(K5-e, K21) ≥ 274** | 257 | – | [`K5e_K21_n273.g6`](graphs/K5e_K21_n273.g6) | [Circulant on Z273 (multiplier orbits)](records/K5e_K21_n273.md) | 2026-12-05 |
-| **R(K5-e, K22-e) ≥ 295** | 257 | – | [`K5e_K22e_n294.g6`](graphs/K5e_K22e_n294.g6) | [Cayley graph on the dihedral group D147](records/K5e_K22e_n294.md) | 2026-12-05 |
-| **R(K5-e, K22) ≥ 316** | 314 | – | [`K5e_K22_n315.g6`](graphs/K5e_K22_n315.g6) | [Circulant on Z315 (multiplier orbits)](records/K5e_K22_n315.md) | 2026-12-05 |
-| **R(K5-e, K23-e) ≥ 329** (checked once) | 314 | – | [`K5e_K23e_n328.g6`](graphs/K5e_K23e_n328.g6) | [Projective fourth powers over F81](records/K5e_K23e_n328.md) | 2026-12-20 |
-| **R(K5-e, K24) ≥ 382** | 324 | – | [`K5e_K24_n381.g6`](graphs/K5e_K24_n381.g6) | [Circulant on Z381 (multiplier orbits)](records/K5e_K24_n381.md) | 2026-12-04 |
 | **R(K5, K6-e) ≥ 49** | 43 | 59 [Ea1] | [`K5_K6e_n48.g6`](graphs/K5_K6e_n48.g6) | [Vertex ladder with tabu repair from an earlier graph](records/K5_K6e_n48.md) | 2026-12-04 |
 | **R(K5, K17-e) ≥ 385** (checked once) | 323 | – | [`K5_K17e_n384.g6`](graphs/K5_K17e_n384.g6) | [Projective cubes over F127](records/K5_K17e_n384.md) | 2026-12-22 |
 | **R(K6-e, K7-e) ≥ 71** | 66 | 124 [LidP] | [`K6e_K7e_n70.g6`](graphs/K6e_K7e_n70.g6) | [Vertex ladder with tabu repair from the previous record graph](records/K6e_K7e_n70.md) | 2026-12-05 |
@@ -198,15 +192,20 @@ check an ordered lift from a small graph.
 | **R(K6, K21-e) ≥ 884** | 878 | – | [`K6_K21e_n883.g6`](graphs/K6_K21e_n883.g6) | [Circulant on Z883, multiplier 8](records/K6_K21e_n883.md) | 2026-12-10 |
 | **R(K7-e, K7) ≥ 117** | 115 | 364 [BZ4] | [`K7e_K7_n116.g6`](graphs/K7e_K7_n116.g6) | [Circulant on Z116 (multiplier orbits)](records/K7e_K7_n116.md) | 2026-11-25 |
 | **R(K7-e, K8-e) ≥ 126** | 115 | 432 [BZ3] | [`K7e_K8e_n125.g6`](graphs/K7e_K8e_n125.g6) | [Cayley graph on GF(125)+ = Z5^3 (field orbits)](records/K7e_K8e_n125.md) | 2026-11-25 |
+| **R(K7-e, K9-e) ≥ 176** (checked once) | 146 | – | [`K7e_K9e_n175.g6`](graphs/K7e_K9e_n175.g6) | [Five labels on the Klein quadric](records/K7e_K9e_n175.md) | 2026-12-25 |
 | **R(K7-e, K9) ≥ 193** | 183 | 1053 [BZ3] | [`K7e_K9_n192.g6`](graphs/K7e_K9_n192.g6) | [2-block voltage lift over SmallGroup(96,160)](records/K7e_K9_n192.md) | 2026-11-27 |
+| **R(K7-e, K11-e) ≥ 206** (checked once) | 204 | – | [`K7e_K11e_n205.g6`](graphs/K7e_K11e_n205.g6) | [A partial sixth label](records/K7e_K11e_n205.md) | 2026-12-25 |
+| **R(K7-e, K13-e) ≥ 301** (checked once) | 295 | – | [`K7e_K13e_n300.g6`](graphs/K7e_K13e_n300.g6) | [Five labels on signed roots](records/K7e_K13e_n300.md) | 2026-12-25 |
 | **R(K7-e, K19) ≥ 853** (checked once) | 710 | – | [`K7e_K19_n852.g6`](graphs/K7e_K19_n852.g6) | [Projective cubes over F283](records/K7e_K19_n852.md) | 2026-12-22 |
 | **R(K7-e, K23) ≥ 1105** (checked once) | 1080 | – | [`K7e_K23_n1104.g6`](graphs/K7e_K23_n1104.g6) | [Projective cubes over F367](records/K7e_K23_n1104.md) | 2026-12-22 |
 | **R(K7, K13-e) ≥ 509** | 420 | – | [`K7_K13e_n508.g6`](graphs/K7_K13e_n508.g6) | [Circulant on Z508 (multiplier orbits)](records/K7_K13e_n508.md) | 2026-12-02 |
 | **R(K8-e, K9) ≥ 257** | 252 | 2293 [BZ3] | [`K8e_K9_n256.g6`](graphs/K8e_K9_n256.g6) | [Cayley graph on SmallGroup(256,5610)](records/K8e_K9_n256.md) | 2026-11-25 |
-| **R(K8-e, K22-e) ≥ 1238** (checked once) | 1214 | – | [`K8e_K22e_n1237.g6`](graphs/K8e_K22e_n1237.g6) | [Cubic residues modulo 1237](records/K8e_K22e_n1237.md) | 2026-12-18 |
 | **R(K8-e, K24) ≥ 1802** (checked once) | 1273 | – | [`K8e_K24_n1801.g6`](graphs/K8e_K24_n1801.g6) | [Cubic residues modulo 1801](records/K8e_K24_n1801.md) | 2026-12-18 |
 | **R(K8-e, K25-e) ≥ 1988** (checked once) | 1273 | – | [`K8e_K25e_n1987.g6`](graphs/K8e_K25e_n1987.g6) | [Cubic residues modulo 1987](records/K8e_K25e_n1987.md) | 2026-12-19 |
 | **R(K8, K25-e) ≥ 2270** (checked once) | 1950 | – | [`K8_K25e_n2269.g6`](graphs/K8_K25e_n2269.g6) | [Cubic residues modulo 2269](records/K8_K25e_n2269.md) | 2026-12-19 |
+| **R(K9-e, K10-e) ≥ 385** (checked once) | 329 | – | [`K9e_K10e_n384.g6`](graphs/K9e_K10e_n384.g6) | [Binary quadratic distance](records/K9e_K10e_n384.md) | 2026-12-25 |
+| **R(K9-e, K11-e) ≥ 449** (checked once) | 345 | – | [`K9e_K11e_n448.g6`](graphs/K9e_K11e_n448.g6) | [Binary quadratic distance](records/K9e_K11e_n448.md) | 2026-12-25 |
+| **R(K9-e, K12-e) ≥ 513** (checked once) | 465 | – | [`K9e_K12e_n512.g6`](graphs/K9e_K12e_n512.g6) | [Binary quadratic distance](records/K9e_K12e_n512.md) | 2026-12-25 |
 
 ## Records from gluing constructions
 
@@ -223,12 +222,10 @@ These witnesses combine smaller graphs. Each page gives the inputs and verificat
 | **R(K4-e, K71) ≥ 616** (checked once) | 609 | – | [`K4e_K71_n615.g6`](graphs/K4e_K71_n615.g6) | [Six layers and 15 optional vertices](records/K4e_K71_n615.md) | 2026-12-23 |
 | **R(K4-e, K74) ≥ 655** (checked once) | 641 | – | [`K4e_K74_n654.g6`](graphs/K4e_K74_n654.g6) | [Six layers and 6 optional vertices](records/K4e_K74_n654.md) | 2026-12-23 |
 | **R(K4-e, K75) ≥ 664** (checked once) | 645 | – | [`K4e_K75_n663.g6`](graphs/K4e_K75_n663.g6) | [Six layers and 15 optional vertices](records/K4e_K75_n663.md) | 2026-12-23 |
-| **R(K4, K20) ≥ 259** | 252 | – | [`K4_K20_n258.g6`](graphs/K4_K20_n258.g6) | [Z252 circulant plus a triangle and three clones](records/K4_K20_n258.md) | 2026-12-03 |
-| **R(K4, K23) ≥ 320** | 319 | – | [`K4_K23_n319.g6`](graphs/K4_K23_n319.g6) | [Lindsay–Cain Z313 quartic-residue graph plus 6 vertices](records/K4_K23_n319.md) | 2026-11-29 |
-| **R(K4, K28) ≥ 517** (checked once) | 516 | – | [`K4_K28_n516.g6`](graphs/K4_K28_n516.g6) | [3 copies and a 3-vertex donor on 510 vertices](records/K4_K28_n516.md) | 2026-12-23 |
-| **R(K4, K29) ≥ 525** (checked once) | 521 | – | [`K4_K29_n524.g6`](graphs/K4_K29_n524.g6) | [6 copies and a 8-vertex donor on 510 vertices](records/K4_K29_n524.md) | 2026-12-23 |
-| **R(K4, K30) ≥ 538** (checked once) | 531 | – | [`K4_K30_n537.g6`](graphs/K4_K30_n537.g6) | [10 copies and a 17-vertex donor on 510 vertices](records/K4_K30_n537.md) | 2026-12-23 |
-| **R(K4, K31) ≥ 549** (checked once) | 539 | – | [`K4_K31_n548.g6`](graphs/K4_K31_n548.g6) | [14 copies and a 24-vertex donor on 510 vertices](records/K4_K31_n548.md) | 2026-12-23 |
+| **R(K4, K28) ≥ 518** (checked once) | 517 | – | [`K4_K28_n517.g6`](graphs/K4_K28_n517.g6) | [Pentagonal fibres on a projective cover](records/K4_K28_n517.md) | 2026-12-23 |
+| **R(K4, K29) ≥ 529** (checked once) | 525 | – | [`K4_K29_n528.g6`](graphs/K4_K29_n528.g6) | [Asymmetric copies on a projective cover](records/K4_K29_n528.md) | 2026-12-23 |
+| **R(K4, K30) ≥ 542** (checked once) | 538 | – | [`K4_K30_n541.g6`](graphs/K4_K30_n541.g6) | [Pentagonal fibres on a projective cover](records/K4_K30_n541.md) | 2026-12-23 |
+| **R(K4, K31) ≥ 554** (checked once) | 549 | – | [`K4_K31_n553.g6`](graphs/K4_K31_n553.g6) | [Pentagonal fibres on a projective cover](records/K4_K31_n553.md) | 2026-12-23 |
 | **R(K4, K38) ≥ 776** (checked once) | 649 | – | [`K4_K38_n775.g6`](graphs/K4_K38_n775.g6) | [6 copies and a 8-vertex donor on 761 vertices](records/K4_K38_n775.md) | 2026-12-23 |
 | **R(K4, K39) ≥ 789** (checked once) | 661 | – | [`K4_K39_n788.g6`](graphs/K4_K39_n788.g6) | [10 copies and a 17-vertex donor on 761 vertices](records/K4_K39_n788.md) | 2026-12-23 |
 | **R(K4, K42) ≥ 956** (checked once) | 703 | – | [`K4_K42_n955.g6`](graphs/K4_K42_n955.g6) | [6 copies and a 8-vertex donor on 941 vertices](records/K4_K42_n955.md) | 2026-12-23 |
@@ -251,24 +248,14 @@ These witnesses combine smaller graphs. Each page gives the inputs and verificat
 | **R(K5, K41) ≥ 2048** (checked once) | 1401 | – | [`K5_K41_n2047.g6`](graphs/K5_K41_n2047.g6) | [Quartic core with a 182-vertex donor](records/K5_K41_n2047.md) | 2026-12-23 |
 | **R(K5, K42) ≥ 2092** (checked once) | 1471 | – | [`K5_K42_n2091.g6`](graphs/K5_K42_n2091.g6) | [Quartic core with a 224-vertex donor](records/K5_K42_n2091.md) | 2026-12-23 |
 | **R(K5, K43) ≥ 2103** (checked once) | 1521 | – | [`K5_K43_n2102.g6`](graphs/K5_K43_n2102.g6) | [Quartic core with a 240-vertex donor](records/K5_K43_n2102.md) | 2026-12-23 |
-| **R(K5, K44) ≥ 2141** (checked once) | 1581 | – | [`K5_K44_n2140.g6`](graphs/K5_K44_n2140.g6) | [Quartic core with a 270-vertex donor](records/K5_K44_n2140.md) | 2026-12-23 |
-| **R(K5, K45) ≥ 2163** (checked once) | 1631 | – | [`K5_K45_n2162.g6`](graphs/K5_K45_n2162.g6) | [Quartic core with a 291-vertex donor](records/K5_K45_n2162.md) | 2026-12-23 |
-| **R(K5, K46) ≥ 2210** (checked once) | 1696 | – | [`K5_K46_n2209.g6`](graphs/K5_K46_n2209.g6) | [Quartic core with a 336-vertex donor](records/K5_K46_n2209.md) | 2026-12-23 |
-| **R(K5, K47) ≥ 2250** (checked once) | 1736 | – | [`K5_K47_n2249.g6`](graphs/K5_K47_n2249.g6) | [Quartic core with a 384-vertex donor](records/K5_K47_n2249.md) | 2026-12-23 |
-| **R(K5, K48) ≥ 2299** (checked once) | 1816 | – | [`K5_K48_n2298.g6`](graphs/K5_K48_n2298.g6) | [Quartic core with a 420-vertex donor](records/K5_K48_n2298.md) | 2026-12-23 |
-| **R(K5, K49) ≥ 2347** (checked once) | 1851 | – | [`K5_K49_n2346.g6`](graphs/K5_K49_n2346.g6) | [Quartic core with a 468-vertex donor](records/K5_K49_n2346.md) | 2026-12-23 |
-| **R(K5, K50) ≥ 2383** (checked once) | 1921 | – | [`K5_K50_n2382.g6`](graphs/K5_K50_n2382.g6) | [Quartic core with a 504-vertex donor](records/K5_K50_n2382.md) | 2026-12-23 |
+| **R(K5, K48) ≥ 2317** (checked once) | 2307 | – | [`K5_K48_n2316.g6`](graphs/K5_K48_n2316.g6) | [Projective core with extra copies](records/K5_K48_n2316.md) | 2026-12-29 |
+| **R(K5, K49) ≥ 2367** (checked once) | 2356 | – | [`K5_K49_n2366.g6`](graphs/K5_K49_n2366.g6) | [Projective core with extra copies](records/K5_K49_n2366.md) | 2026-12-29 |
+| **R(K5, K50) ≥ 2423** (checked once) | 2392 | – | [`K5_K50_n2422.g6`](graphs/K5_K50_n2422.g6) | [Projective core with extra copies](records/K5_K50_n2422.md) | 2026-12-29 |
 | **R(K6, K24) ≥ 1101** | 1092 | – | [`K6_K24_n1100.g6`](graphs/K6_K24_n1100.g6) | [Xu–Shao–Radziszowski gluing of orders 1069 and 17](records/K6_K24_n1100.md) | 2026-12-15 |
 | **R(K6, K25) ≥ 1123** | 1110 | – | [`K6_K25_n1122.g6`](graphs/K6_K25_n1122.g6) | [Xu–Shao–Radziszowski gluing of orders 1069 and 35](records/K6_K25_n1122.md) | 2026-12-15 |
 | **R(K8, K14) ≥ 835** | 831 | – | [`K8_K14_n834.g6`](graphs/K8_K14_n834.g6) | [Four copies of H204 and three of K6 on a 7-cycle](records/K8_K14_n834.md) | 2026-12-06 |
-| **R(K8, K16) ≥ 923** | 891 | – | [`K8_K16_n922.g6`](graphs/K8_K16_n922.g6) | [Four layers of Mathon H204 with a split core](records/K8_K16_n922.md) | 2026-12-17 |
-| **R(K8, K22) ≥ 1635** | 1631 | – | [`K8_K22_n1634.g6`](graphs/K8_K22_n1634.g6) | [Four copies of the XXER (7,11;404) graph and three of K6 on a 7-cycle](records/K8_K22_n1634.md) | 2026-12-06 |
 | **R(K9, K13) ≥ 897** | 873 | 64864 [HW+] | [`K9_K13_n896.g6`](graphs/K9_K13_n896.g6) | [Four copies of the Z16 x Z2 x Z7 (5,12)-graph (XXER Theorem 9)](records/K9_K13_n896.md) | 2026-12-06 |
-| **R(K9, K14) ≥ 961** (checked once) | 929 | – | [`K9_K14_n960.g6`](graphs/K9_K14_n960.g6) | [Four copies of the 240-vertex cubic graph](records/K9_K14_n960.md) | 2026-12-23 |
-| **R(K10, K14) ≥ 1029** | 1023 | – | [`K10_K14_n1028.g6`](graphs/K10_K14_n1028.g6) | [Four copies of Kuznetsov's Z251 circulant (complement) and three of K8 on a 7-cycle](records/K10_K14_n1028.md) | 2026-12-06 |
 | **R(K10, K18) ≥ 2281** | 2275 | – | [`K10_K18_n2280.g6`](graphs/K10_K18_n2280.g6) | [Four copies of Mathon's (9,9;564) graph and three of K8 on a 7-cycle](records/K10_K18_n2280.md) | 2026-12-06 |
-| **R(K10, K19) ≥ 2336** | 2321 | – | [`K10_K19_n2335.g6`](graphs/K10_K19_n2335.g6) | [Four layers of Mathon H564 with a split core](records/K10_K19_n2335.md) | 2026-12-17 |
-| **R(K10, K20) ≥ 2415** | 2357 | – | [`K10_K20_n2414.g6`](graphs/K10_K20_n2414.g6) | [Four layers of Mathon H564 with a split appendix](records/K10_K20_n2414.md) | 2026-12-17 |
 
 <!-- records-table:end -->
 
@@ -371,8 +358,7 @@ For a construction this can mean checking the hypotheses of a lemma and
 the wiring of the graph. The files in `verification/` include both checker
 output and excerpts from archived runs. A matching file hash or a repeat
 of the same method does not count as a second independent check.
-Dates for the December 20–23 batch use the project’s dated verification or
-catalog entry. The [Ramsey Graph Repository](https://www.ramseygraphs.org/numbers)
+The [Ramsey Graph Repository](https://www.ramseygraphs.org/numbers)
 and the [survey](https://doi.org/10.37236/21) are comparison sources.
 
 Records up to 2026-11-29 were checked here with `checkers/check.c`, an earlier bitset clique search whose logs are

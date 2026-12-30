@@ -1,0 +1,6 @@
+K5_K14_n276    R(K5, K14) ≥ 277
+Graph6 SHA-256  ff215ec0336019071cea10bdfb498e4909b812444dafc0a178f0c0f282138df7
+Ordered six-label lift
+Construction replay
+
+PASS 276 K5 K14 ff215ec0336019071cea10bdfb498e4909b812444dafc0a178f0c0f282138df7

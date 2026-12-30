@@ -1,0 +1,6 @@
+K9_K20_n2232    R(K9, K20) ≥ 2233
+Graph6 SHA-256  6d50b254f138269bb3e4f39b7d1ef59173c8438f7aa53442434d6e7ebcabfbce
+Ordered double lift
+Construction replay
+
+PASS 2232 K9 K20 6d50b254f138269bb3e4f39b7d1ef59173c8438f7aa53442434d6e7ebcabfbce

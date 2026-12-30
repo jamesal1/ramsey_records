@@ -1,0 +1,8 @@
+K9e_K11e_n448    R(K9-e, K11-e) ≥ 449
+Graph6 SHA-256  9af46970b8bdc9c6ccf8618238cd362b32dce0d58e36d290efe594a06293b3ac
+Pair links in both colours
+Archived exact check (excerpt)
+
+7 448 238
+no J 9 links 127 120 175
+no J 11 links 127 90 145

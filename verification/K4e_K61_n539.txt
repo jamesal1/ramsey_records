@@ -1,0 +1,9 @@
+K4e_K61_n539    R(K4-e, K61) ≥ 540
+Graph6 SHA-256  9f04ce38cb22a1023f9f09a83013ddfebd0df39e4c0829a01b268a405385d7f3
+Block replacement
+Construction replay
+
+Parent SHA256 0bd57c5970375885b896632c4f42ae1d2c2150983a21a31f15c973383b5237f5
+Assuming parent independence at most 54
+Block order 40 contact types 9 union pairs 338
+PASS 539 J4 K61 9f04ce38cb22a1023f9f09a83013ddfebd0df39e4c0829a01b268a405385d7f3

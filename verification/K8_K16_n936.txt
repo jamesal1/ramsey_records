@@ -1,0 +1,9 @@
+K8_K16_n936    R(K8, K16) ≥ 937
+Graph6 SHA-256  1536a9e6a8955e8b055dbd591f63b65f0bdd354dc2d66a8aeb01f5f41dcd9ce4
+Split projection
+Archived exact check (excerpt)
+
+base n=204 part 0/1: no K7 in the graph, no K7 in the complement
+appendix and pairs n=120 part 0/1: no K121 in the graph, no K4 in the complement
+red n=936 part 0/1: no K8 in the graph, no K937 in the complement
+VERIFIED K8_K16_n936.g6 937 K8/K16

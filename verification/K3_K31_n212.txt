@@ -1,0 +1,11 @@
+K3_K31_n212    R(K3, K31) ≥ 213
+Graph6 SHA-256  df7950f77f087bc6e19dec13065967b9e900176bc7f5e87e0a67f0d1bb55e68b
+Bicirculant split search
+Archived exact check (excerpt)
+
+gap 2 cumulative tests 274838442
+gap 3 cumulative tests 278319491
+gap 4 cumulative tests 285014693
+gap 5 cumulative tests 288301871
+gap 6 cumulative tests 288301871
+PASS n=212 d=30 triangle-free alpha=30
